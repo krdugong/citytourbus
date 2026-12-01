@@ -4,13 +4,13 @@
  "parent": "new-york-big-bus",
  "cityKey": "new-york",
  "published": "2026-11-10",
- "updated": "2026-11-10",
+ "updated": "2026-12-01",
  "verified": "2026-11-10",
  "slug": "new-york-broadway",
  "keyword": "브로드웨이 뮤지컬 예매",
  "operator": "getyourguide",
- "title": "브로드웨이 뮤지컬 예매 방법·TKTS 할인·로터리·공식 예매처 총정리 (2026년 11월)",
- "description": "2026년 11월 기준 브로드웨이 뮤지컬 예매 방법(쇼 공식 사이트·박스오피스), 라이언 킹·위키드·알라딘·시카고 공식 예매처, TKTS 당일 할인(최대 50%), Broadway Direct 로터리 가격(US$35~US$55)과 규칙, 빅버스 정류장과 GetYourGuide 상품을 정리했습니다.",
+ "title": "브로드웨이 뮤지컬 예매 방법·TKTS 할인·로터리·공식 예매처 총정리 (2026년 12월)",
+ "description": "2026년 12월 기준 브로드웨이 뮤지컬 예매 방법(쇼 공식 사이트·박스오피스), 라이언 킹·위키드·알라딘·시카고 공식 예매처, TKTS 당일 할인(최대 50%), Broadway Direct 로터리 가격(US$35~US$55)과 규칙, 빅버스 정류장과 GetYourGuide 상품을 정리했습니다.",
  "h1Sub": "예매 방법·TKTS·로터리 총정리",
  "lead": "브로드웨이 뮤지컬은 쇼마다 공식 예매처가 달라서, 각 쇼 공식 사이트에서 연결되는 Broadway Direct·Ticketmaster·Telecharge 등으로 사거나 극장 박스오피스에서 사는 것이 기본입니다. 할인을 원하면 타임스스퀘어 TKTS 부스(당일 공연, 최대 50% 할인)나 공연 전날 응모하는 디지털 로터리(라이언 킹 US$35 등)를 노릴 수 있습니다. 인기 공연은 매진이 잦아 원하는 날짜와 좌석이 있다면 미리 정가로 예매하는 편이 확실합니다.",
  "booking": {
@@ -277,7 +277,7 @@
  "images": {
   "main": {
    "alt": "브로드웨이 뮤지컬 예매 TKTS 로터리",
-   "eyebrow": "2026년 11월 업데이트",
+   "eyebrow": "2026년 12월 업데이트",
    "title": "브로드웨이\n뮤지컬 예매",
    "sub": "예매 · TKTS · 로터리",
    "bg": "#4a1d3f"

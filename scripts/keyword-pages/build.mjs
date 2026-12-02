@@ -257,7 +257,13 @@ function render(p, all) {
   // Sight pages (spotCard) are linked from their own city's bus page, not from every page in the country/region.
   const sameCountry = others.filter(o => o.flag === p.flag && !o.spotCard).sort(byRank);
   const sameRegion = others.filter(o => o.flag !== p.flag && REGION[o.flag] === REGION[p.flag] && !o.spotCard).sort(byRank);
-  const family = others.filter(o => o.slug === p.parent || (p.parent && o.parent === p.parent) || o.parent === p.slug);
+  // Siblings start right after this page (alphabetical, wrapping around), so in cities with more than 12 child pages
+  // every child still gets links from its siblings. A fixed order linked only the first few and left the rest with
+  // one inbound link, and Google never crawled them.
+  const sibAll = p.parent ? all.filter(o => o.parent === p.parent).sort((a, b) => a.slug.localeCompare(b.slug)) : [];
+  const at = sibAll.indexOf(p);
+  const siblings = [...sibAll.slice(at + 1), ...sibAll.slice(0, Math.max(at, 0))];
+  const family = [...others.filter(o => o.slug === p.parent), ...siblings, ...others.filter(o => o.parent === p.slug)];
   const picks = [...new Set([...family, ...sameCountry, ...sameRegion])].slice(0, 12);
   const related = [
     ...(p.cityGuide ? [[p.cityGuide.url, p.cityGuide.label]] : []),

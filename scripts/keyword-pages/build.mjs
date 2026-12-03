@@ -30,6 +30,9 @@ const SITE = 'https://www.citytourbus.kr';
 const DATA_DIR = path.join(ROOT, 'data/keyword-pages');
 const RIDE_PICKS = fs.existsSync(path.join(DATA_DIR, '_ride-picks.json')) ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_ride-picks.json'), 'utf8')) : { cities: {}, kinds: {} };
 const GYG = JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_getyourguide.json'), 'utf8'));
+// "같이 많이 예약하는 것" block per city (data/keyword-pages/_together.json): this site's pages and GetYourGuide products
+// people book alongside the bus, started from the combos actually booked through the site.
+const TOGETHER = fs.existsSync(path.join(DATA_DIR, '_together.json')) ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_together.json'), 'utf8')) : { cities: {} };
 const cityKeyOf = (p) => p.cityKey || p.slug.replace(/-(big-bus|city-tour-bus)$/, '');
 const gygUrl = (p) => {
   const loc = GYG.cities[cityKeyOf(p)];
@@ -226,6 +229,28 @@ function render(p, all) {
 
   sec('booking', 'BOOKING', h2.booking, '예약 방법',
     `<ol class="kw-steps">${howToBook.map(s => `<li>${esc(s)}</li>`).join('')}</ol>${payTip(p)}${cta(p)}`);
+
+  // Things people book together in this city, right after this page's own booking steps. Skips this page, pages
+  // selling the same GetYourGuide product (Maeklong/floating markets) and products already listed on this page.
+  const tid = (u) => ((u || '').match(/-t(\d+)\//) || [])[1];
+  const ownIds = new Set([tid(p.booking.url), ...(p.gygPicks || []).map(x => tid(x.u))].filter(Boolean));
+  const tg = TOGETHER.cities[cityKeyOf(p)];
+  const tgItems = tg ? tg.items.map(x => {
+    if (x.slug) {
+      const o = all.find(q => q.slug === x.slug);
+      if (!o || o.slug === p.slug || ownIds.has(tid(o.booking.url))) return null;
+      const top = (o.gygPicks || [])[0];
+      return { href: `/${o.slug}`, ext: false, title: (o.spotCard || o.rideCard || o.childCard || {}).title || o.keyword, tag: x.tag, why: x.why,
+        meta: [x.meta || (o.spotCard || o.rideCard || {}).desc, top ? `GetYourGuide ★ ${top.r} · 후기 ${Number(top.c).toLocaleString('en-US')}개` : ''].filter(Boolean).join(' · ') };
+    }
+    if (ownIds.has(tid(x.u))) return null;
+    return { href: `https://www.getyourguide.com${x.u}?${GYG.partner}&cmp=citytourbuskr-${p.slug}-together`, ext: true, title: x.n, tag: x.tag, why: x.why,
+      meta: `GetYourGuide ★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개${x.d ? ` · ${x.d}` : ''}` };
+  }).filter(Boolean).slice(0, 4) : [];
+  if (tgItems.length) sec('together', 'BOOKED TOGETHER', `${p.city}에서 같이 많이 예약하는 것`, '같이 예약',
+    `<p>${esc(tg.intro)}</p><div class="kw-kids">` +
+    tgItems.map(x => `<a class="kw-kid" href="${esc(x.href)}"${x.ext ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}><small class="kw-tag">${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.why)}</span><span class="kw-meta">${esc(x.meta)}</span><em>${x.ext ? 'GetYourGuide에서 가격 보기 →' : '가격·예약 자세히 →'}</em></a>`).join('') +
+    `</div><p class="small">후기 수·평점은 ${esc(TOGETHER.checked)} GetYourGuide 기준이며 GetYourGuide 링크는 제휴 링크입니다.</p>`);
 
   // Sight pages of this city (Sagrada Familia, Alcázar...) right above the GetYourGuide tours button.
   if (spots.length) sec('spots', 'SIGHTS', `${k}로 가는 ${p.city} 인기 명소`, '인기 명소',

@@ -1,5 +1,5 @@
 // Builds keyword landing pages (e.g. /hong-kong-big-bus) from data/keyword-pages/*.json.
-// Usage (from repo root): node scripts/keyword-pages/build.mjs
+// Usage (from repo root): node scripts/keyword-pages/build.mjs  (then node scripts/site-pages/build.mjs for /about, /guide…)
 // Card images are made separately by scripts/keyword-pages/make-cards.sh (macOS).
 //
 // Page JSON fields (optional ones marked ?):

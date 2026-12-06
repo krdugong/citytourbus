@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { TAG, PRECONNECT, fontLinks, ICONS } from '../head-bits.mjs';
+import { withSid } from '../cj-sid.mjs';
 
 const SITE = 'https://www.citytourbus.kr';
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -73,7 +74,7 @@ for (const [key, c] of Object.entries(cities)) {
   out[key] = {
     key, ko: c.ko, en: c.en, brand: c.brand, operator: base.operator, source: base.source, verified: base.verified,
     center: base.center, zoom: base.zoom, bounds: base.bounds, startStop: c.startStop,
-    page: { url: `/${c.slug}`, title: page.keyword || page.title, booking: tp.booking, tickets, routeCheck: fs.existsSync(`${key}-route-check.html`) ? `/${key}-route-check` : null, affiliate: page.affiliate !== false },
+    page: { url: `/${c.slug}`, title: page.keyword || page.title, booking: tp.booking && { ...tp.booking, url: withSid(tp.booking.url, `${key}-bus-simulator`, 'ticket') }, tickets, routeCheck: fs.existsSync(`${key}-route-check.html`) ? `/${key}-route-check` : null, affiliate: page.affiliate !== false },
     routes, pois,
     links: (c.links || []).map(l => ({ from: l.from, to: l.to, min: l.min, icon: l.icon || '🚇', label: l.label })),
   };

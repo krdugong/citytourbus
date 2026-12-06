@@ -58,6 +58,7 @@ wcs_add['wa'] = '1b9fef917767ec0';
       link_domain: dest,
       link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
       link_url: u.href.slice(0, 300),
+      cj_sid: CJ.test(host) ? (u.searchParams.get('sid') || '') : '', // 'ctb-<page>-<button>', same as the CJ report
       page_path: location.pathname,
       transport_type: 'beacon'
     });

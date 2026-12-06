@@ -325,6 +325,8 @@ function searchGo(){
   if(hit)pick(hit,null);
 }
 
+// CJ 링크는 버튼마다 SID를 'ctb-compare-<도시>-<위치>'로 바꿉니다 (scripts/cj-sid.mjs 와 같은 규칙).
+const cjSid=(u,pos)=>/^https?:\/\/www\.(jdoqocy|dpbolvw|anrdoezrs|kqzyfj|tkqlhce)\.(com|net)\/click-/.test(u||'')&&/[?&]sid=/.test(u)?u.replace(/([?&]sid=)[^&]*/,'$1'+('ctb-compare-'+active+'-'+pos).slice(0,64)):u;
 function render(k){
   const C=CITIES[k];if(!C)return;
   active=k;
@@ -339,7 +341,7 @@ function render(k){
     const label=isCS?'City Sightseeing':'Big Bus Tours';
     if(!d)return `<div class="ob ob-${brand} ob-na"><div class="ob-l"><div class="ob-brand">${label}</div><div class="ob-name">${label}</div><div class="ob-feats"><span class="ob-feat">${C.name} 미운영</span></div></div><div class="ob-r"><div class="ob-price">—</div></div></div>`;
     const isLow=low===brand;
-    return `<a class="ob ob-${brand}" href="${d.link}" target="_blank" rel="sponsored noopener">
+    return `<a class="ob ob-${brand}" href="${cjSid(d.link,brand)}" target="_blank" rel="sponsored noopener">
       <div class="ob-l">
         <div class="ob-brand">${isCS?'글로벌 1위 · 공식 홈페이지':'프리미엄 브랜드 · 공식 홈페이지'}</div>
         <div class="ob-name">${label}</div>
@@ -355,11 +357,11 @@ function render(k){
     </a>`;
   }
 
-  function tr(t){
+  function tr(t,i){
     const link=t.directLink||(t.id?gTour(t.id,C.gygSlug):gCat(C.gygSlug));
     const isAll=t.prov.includes('전체');
     const isOfficial=t.directLink&&(t.directLink.includes('jdoqocy')||t.directLink.includes('dpbolvw')||t.directLink.includes('anrdoezrs')||t.directLink.includes('bigbustours.com'));
-    return `<a class="tr${t.pop?' pop':''} anim" href="${link}" target="_blank" rel="sponsored noopener" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:16px">
+    return `<a class="tr${t.pop?' pop':''} anim" href="${cjSid(link,'list'+(i+1))}" target="_blank" rel="sponsored noopener" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:16px">
       <div class="tr-accent" style="background:${t.color}"></div>
       <div class="tr-main">
         <div class="tr-top">
@@ -380,7 +382,7 @@ function render(k){
   }
 
   function ul(u){
-    return `<a class="ul-row anim" href="${u.link}" target="_blank" rel="sponsored noopener" style="text-decoration:none;color:inherit">
+    return `<a class="ul-row anim" href="${cjSid(u.link,'extra')}" target="_blank" rel="sponsored noopener" style="text-decoration:none;color:inherit">
       <div class="ul-ico">${u.ico}</div>
       <div class="ul-main">
         <div class="ul-cat">${u.cat}</div>
@@ -418,7 +420,7 @@ function render(k){
       if(aA&&!bA)return 1;if(!aA&&bA)return -1;
       const n=s=>parseFloat((s||'').replace(/[^0-9.]/g,''))||9999;
       return n(a.price)-n(b.price);
-    }).map(t=>tr(t)).join('')}</div>
+    }).map((t,i)=>tr(t,i)).join('')}</div>
     ${C.upsell?.length?`<div class="upsell-hd anim"><div class="upsell-hd-t">이런 투어는 어떨까요?</div><div class="upsell-hd-sub">${C.name}에서 즐길 수 있는 크루즈 · 야경 · 럭셔리 투어</div></div><div class="upsell-list anim">${C.upsell.map(u=>ul(u)).join('')}</div>`:''}
   `;
 }

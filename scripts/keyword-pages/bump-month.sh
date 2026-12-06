@@ -15,7 +15,7 @@ import json, sys
 d = sys.argv[1]
 slugs = set(open(f'{d}/.cache/bumped.txt').read().split())
 specs = [s for s in json.load(open(f'{d}/.cache/cards.json'))
-         if s['out'].split('/')[1] in slugs and s['eyebrow'].endswith('업데이트')]
+         if s['out'].split('/')[1] in slugs and s['eyebrow'].endswith(('업데이트', '정보 확인'))]
 # English/Japanese pages: their hero eyebrow follows the Korean updated date, so rebuild them all
 # and redraw the cards of the ones whose eyebrow moved (en/<slug>, ja/<slug> in bumped.txt).
 specs += [s for s in json.load(open('scripts/i18n/.cache/cards.json'))

@@ -109,6 +109,22 @@ const BRAND = { bigbus: '빅버스', 'city-sightseeing': '시티 사이트싱' }
 const bookLabel = (p) => BRAND[p.operator] ? `${BRAND[p.operator]} 공식 예약하기` : p.booking.label;
 // pos: hero / book (see scripts/cj-sid.mjs) — CJ links get a per-page, per-button SID
 const bookHref = (p, pos) => withSid(p.booking.url, p.slug, pos);
+// Bus pages open with one ticket to start from (the first, basic ticket in the data) with its price, what it is for and
+// what it includes, one booking button and a link down to the other tickets: one pick with its reason first, the
+// full comparison below. Sight and ride pages keep the two plain buttons.
+const heroPick = (p) => {
+  if (p.spotCard || p.rideCard || !p.tickets.length) return '';
+  const t = p.tickets[0], more = p.tickets.length - 1;
+  const inc = (t.includes || []).slice(0, 3).join(', ');
+  const why = [t.for, inc && `포함: ${inc}`].filter(Boolean).join(' · ');
+  const [price, ...note] = String(t.price).split(' (');
+  const showValidity = t.validity && !String(t.name).includes(t.validity);
+  return `<div class="kw-pick"><p class="kw-pick-k">처음이라면 이 티켓부터 보세요</p>`
+    + `<div class="kw-pick-row"><b>${esc(t.name)}</b>${showValidity ? `<span>${esc(t.validity)}</span>` : ''}</div>`
+    + `<p class="kw-pick-price">${esc(price)}${note.length ? `<small>(${esc(note.join(' ('))}</small>` : ''}</p>${why ? `<p class="kw-pick-why">${esc(why)}</p>` : ''}`
+    + cta(p, 'pick')
+    + `<div class="kw-pick-links">${more ? `<a href="#price">다른 티켓 ${more}개와 비교 ↓</a>` : ''}${gygUrl(p) ? `<a href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide ${esc(p.city)} 투어 →</a>` : ''}</div></div>`;
+};
 const cta = (p, pos) => `<a class="button kw-cta" href="${esc(bookHref(p, pos))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(bookLabel(p))} →</a>`;
 // Stop-order diagram per route (metro-map style list; transfers = stops shared by 2+ routes)
 function routeDiagram(p) {
@@ -343,22 +359,26 @@ ${PRECONNECT}${fontLinks()}
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a>${langLinks(p.slug, 'ko')}</nav></div></header>
 <main><div class="wrap">
 <nav class="breadcrumbs" aria-label="이동 경로"><a href="/">홈</a><span>›</span>${parent ? `<a href="/${parent.slug}">${esc(parent.keyword)}</a><span>›</span>` : ''}<span>${esc(k)}</span></nav>
-<section class="hero kw-hero"><div><p class="eyebrow">${p.flag} ${esc(p.city)} · ${y}년 ${Number(m)}월 업데이트</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p><div class="hero-actions">${cta(p, 'hero')}${gygUrl(p) ? `<a class="button kw-alt" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}</div><p class="small kw-verified">${p.tickets.length ? '공식 정보' : 'GetYourGuide 상품'} 확인일 ${esc(p.verified)}</p><button type="button" class="kw-share" id="kw-share" data-title="${esc(p.title)}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>동행에게 공유하기</span></button></div>${figure(p, 'main')}</section>
+<section class="hero kw-hero${heroPick(p) ? ' kw-hero-pick' : ''}"><div><p class="eyebrow">${p.flag} ${esc(p.city)} · ${esc(p.verified)} 정보 확인</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p>${heroPick(p) || `<div class="hero-actions">${cta(p, 'hero')}${gygUrl(p) ? `<a class="button kw-alt" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}</div>`}<button type="button" class="kw-share" id="kw-share" data-title="${esc(p.title)}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>동행에게 공유하기</span></button></div>${figure(p, 'main')}</section>
 <nav class="kw-toc" aria-label="목차">${toc.join('')}</nav>
 <div class="grid"><article class="main-content">
 ${sections.join('\n')}
 </article><aside><div class="aside-card"><strong>${esc(k)} 예약</strong><p>${esc(p.asideNote)}</p><a class="aside-link kw-aside-book" href="${esc(bookHref(p, 'aside'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(bookLabel(p))} →</a>${gygUrl(p) ? `<a class="aside-link" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}${p.routeCheck ? `<a class="aside-link" href="${esc(p.routeCheck.url)}">정류장 지도 보기 →</a>` : p.routes.length ? `<a class="aside-link" href="#route">노선·정류장 보기 →</a>` : ''}${SIM[p.slug] ? `<a class="aside-link" href="${SIM[p.slug].url}">하루 코스 시뮬레이터 →</a>` : ''}${asideSpots}${asideRides}</div></aside></div>
 </div></main><footer><div class="wrap"><a href="/">CITYTOURBUS.KR</a><p>전 세계 시티투어버스를 비교합니다. ${p.affiliate === false ? '예약 버튼은 운영사 공식 사이트로 연결되며, GetYourGuide 링크는 제휴 링크라 예약 시 수수료를 받을 수 있습니다.' : '이 페이지의 예약 링크는 제휴 링크라 예약 시 수수료를 받을 수 있으며, 이용자가 내는 금액은 같습니다.'}</p><p>문의·제휴 <a href="mailto:contact@citytourbus.kr">contact@citytourbus.kr</a></p><a href="/terms">이용약관</a> · <a href="/privacy">개인정보처리방침</a></div></footer>
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets.length ? p.tickets[0].price : `GetYourGuide 인기 상품 ${(p.gygPicks || []).length}개`)}</small></div><a class="button kw-cta" href="${esc(bookHref(p, 'sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${BRAND[p.operator] ? esc(BRAND[p.operator]) + ' 예약' : '예약하기'} →</a></div>
-<script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();
+<script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.kw-pick,.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();
 (function(){var b=document.getElementById('kw-share');if(!b)return;b.addEventListener('click',function(){var u=location.origin+location.pathname,t=b.getAttribute('data-title');if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){var l=b.querySelector('span'),o=l.textContent;l.textContent='링크를 복사했어요';setTimeout(function(){l.textContent=o},1800)})}})})();</script>
 </body></html>
 `;
 }
 
+// A dated card eyebrow ("2026년 11월 업데이트") shows the month the page's facts were checked (verified), the same
+// date as the page eyebrow, so the picture and the page never disagree.
+const checkedLabel = (p) => { const [y, m] = String(p.verified || p.updated).split('-'); return `${y}년 ${Number(m)}월 정보 확인`; };
+const datedEyebrow = (p, im) => /^\d{4}년 \d{1,2}월 업데이트$/.test(im.eyebrow || '') ? { ...im, eyebrow: checkedLabel(p) } : im;
 function cardSpec(p) {
-  const out = Object.entries(p.images).map(([key, im]) => ({ out: `img/${p.slug}/${p.slug}-${key}.jpg`, w: 1080, h: 1080, ...im }));
-  const main = p.images.main;
+  const out = Object.entries(p.images).map(([key, im]) => ({ out: `img/${p.slug}/${p.slug}-${key}.jpg`, w: 1080, h: 1080, ...datedEyebrow(p, im) }));
+  const main = datedEyebrow(p, p.images.main);
   out.push({ out: `img/${p.slug}/${p.slug}-og.jpg`, w: 1200, h: 630, ...main, title: main.title.replace('\n', ' ') });
   return out;
 }

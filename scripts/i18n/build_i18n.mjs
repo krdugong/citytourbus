@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { TAG, ICONS, PRECONNECT, fontLinks } from '../head-bits.mjs';
 import { alternates, langLinks } from './links.mjs';
+import { withSid } from '../cj-sid.mjs';
 
 const ROOT = process.cwd();
 const SITE = 'https://www.citytourbus.kr';
@@ -101,7 +102,8 @@ function render(lang, p, all) {
   const L = LANGS[lang];
   const url = `${SITE}/${lang}/${p.slug}`;
   const k = p.keyword;
-  const cta = `<a class="button kw-cta" href="${esc(p.booking.url)}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(p.booking.label)} →</a>`;
+  const bookHref = (pos) => withSid(p.booking.url, `${lang}-${p.slug}`, pos); // per-button CJ SID, see scripts/cj-sid.mjs
+  const cta = (pos) => `<a class="button kw-cta" href="${esc(bookHref(pos))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(p.booking.label)} →</a>`;
   const kv = (rows, cls = '') => `<div class="table-scroll"><table${cls ? ` class="${cls}"` : ''}><tbody>${rows.map(([a, b]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`;
   const sections = [], toc = [];
   let n = 0;
@@ -117,8 +119,8 @@ function render(lang, p, all) {
   if (p.night) sec('night', 'NIGHT TOUR', `${k}: ${L.night}`, L.night,
     `<p>${esc(p.night.text)}</p><ul>${[p.night.time, p.night.start, p.night.duration, p.night.price].map((v, i) => `<li><b>${L.nightLbl[i]}</b> ${esc(v)}</li>`).join('')}</ul>`);
   sec('price', 'PRICE', `${k}: ${L.price}`, L.price,
-    `<div class="table-scroll"><table><thead><tr>${L.th.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${p.tickets.map(t => `<tr><th scope="row">${esc(t.name)}</th><td>${esc(t.validity)}</td><td>${esc(t.price)}</td><td>${t.includes.map(esc).join('<br>')}</td><td>${esc(t.for)}</td></tr>`).join('')}</tbody></table></div><p class="small">${esc(p.priceNote)}</p>${cta}`);
-  sec('booking', 'BOOKING', `${k}: ${L.booking}`, L.booking, `<ol class="kw-steps">${p.howToBook.map(s => `<li>${esc(s)}</li>`).join('')}</ol>${cta}`);
+    `<div class="table-scroll"><table><thead><tr>${L.th.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${p.tickets.map(t => `<tr><th scope="row">${esc(t.name)}</th><td>${esc(t.validity)}</td><td>${esc(t.price)}</td><td>${t.includes.map(esc).join('<br>')}</td><td>${esc(t.for)}</td></tr>`).join('')}</tbody></table></div><p class="small">${esc(p.priceNote)}</p>${cta('table')}`);
+  sec('booking', 'BOOKING', `${k}: ${L.booking}`, L.booking, `<ol class="kw-steps">${p.howToBook.map(s => `<li>${esc(s)}</li>`).join('')}</ol>${cta('book')}`);
   sec('ride', 'HOW TO RIDE', `${k}: ${L.ride}`, L.ride, `<ol class="kw-steps">${p.howToRide.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`);
   if (p.topics && p.topics.length) sec('answers', 'QUICK ANSWERS', `${k}: ${L.topics}`, L.topics, `<p class="small">${esc(L.topicsNote)}</p>` +
     p.topics.map(t => `<div class="kw-topic"><h3>${esc(t.h3)}</h3><p>${esc(t.a)} <a href="${t.anchor.startsWith('/') ? esc(t.anchor) : `#${esc(t.anchor)}`}">${esc(t.label)} →</a></p></div>`).join(''));
@@ -159,13 +161,13 @@ ${PRECONNECT}${fontLinks()}
 <header class="site-header"><div class="header-inner"><a class="logo" href="/${lang}"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="${L.menu}"><a href="/${lang}">${L.home}</a>${langLinks(p.slug, lang)}</nav></div></header>
 <main><div class="wrap">
 <nav class="breadcrumbs" aria-label="${L.crumbs}"><a href="/${lang}">${L.home}</a><span>›</span><span>${esc(k)}</span></nav>
-<section class="hero kw-hero"><div><p class="eyebrow">${esc(L.eyebrow(p))}</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p><div class="hero-actions">${cta}${loc ? `<a class="text-link" href="https://www.getyourguide.com/${L.gyg}${loc}/?${esc(GYG.partner)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.more(p))} →</a>` : ''}</div><p class="small kw-verified">${esc(L.verified(p))}</p></div><figure class="kw-figure"><img src="${imgBase(lang, p.slug)}-main.jpg" alt="${esc(p.images.main.alt)}" width="1080" height="1080" loading="eager" fetchpriority="high" decoding="async"><figcaption>${esc(p.images.main.alt)}</figcaption></figure></section>
+<section class="hero kw-hero"><div><p class="eyebrow">${esc(L.eyebrow(p))}</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p><div class="hero-actions">${cta('hero')}${loc ? `<a class="text-link" href="https://www.getyourguide.com/${L.gyg}${loc}/?${esc(GYG.partner)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.more(p))} →</a>` : ''}</div><p class="small kw-verified">${esc(L.verified(p))}</p></div><figure class="kw-figure"><img src="${imgBase(lang, p.slug)}-main.jpg" alt="${esc(p.images.main.alt)}" width="1080" height="1080" loading="eager" fetchpriority="high" decoding="async"><figcaption>${esc(p.images.main.alt)}</figcaption></figure></section>
 <nav class="kw-toc" aria-label="${L.toc}">${toc.join('')}</nav>
 <div class="grid"><article class="main-content">
 ${sections.join('\n')}
-</article><aside><div class="aside-card"><strong>${esc(L.asideBook(p))}</strong><p>${esc(p.asideNote)}</p>${cta}<a class="aside-link" href="#route">${L.asideRoute}</a></div></aside></div>
+</article><aside><div class="aside-card"><strong>${esc(L.asideBook(p))}</strong><p>${esc(p.asideNote)}</p>${cta('aside')}<a class="aside-link" href="#route">${L.asideRoute}</a></div></aside></div>
 </div></main><footer><div class="wrap"><a href="/${lang}">CITYTOURBUS</a><p>${L.footer}</p><a href="/" hreflang="ko" lang="ko">한국어</a></div></footer>
-<div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets[0].price)}</small></div><a class="button kw-cta" href="${esc(p.booking.url)}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${L.book}</a></div>
+<div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets[0].price)}</small></div><a class="button kw-cta" href="${esc(bookHref('sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${L.book}</a></div>
 <script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();</script>
 </body></html>
 `;

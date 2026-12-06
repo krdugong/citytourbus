@@ -359,7 +359,7 @@ ${PRECONNECT}${fontLinks()}
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a>${langLinks(p.slug, 'ko')}</nav></div></header>
 <main><div class="wrap">
 <nav class="breadcrumbs" aria-label="이동 경로"><a href="/">홈</a><span>›</span>${parent ? `<a href="/${parent.slug}">${esc(parent.keyword)}</a><span>›</span>` : ''}<span>${esc(k)}</span></nav>
-<section class="hero kw-hero"><div><p class="eyebrow">${p.flag} ${esc(p.city)} · ${esc(p.verified)} 정보 확인</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p>${heroPick(p) || `<div class="hero-actions">${cta(p, 'hero')}${gygUrl(p) ? `<a class="button kw-alt" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}</div>`}<button type="button" class="kw-share" id="kw-share" data-title="${esc(p.title)}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>동행에게 공유하기</span></button></div>${figure(p, 'main')}</section>
+<section class="hero kw-hero${heroPick(p) ? ' kw-hero-pick' : ''}"><div><p class="eyebrow">${p.flag} ${esc(p.city)} · ${esc(p.verified)} 정보 확인</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p>${heroPick(p) || `<div class="hero-actions">${cta(p, 'hero')}${gygUrl(p) ? `<a class="button kw-alt" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}</div>`}<button type="button" class="kw-share" id="kw-share" data-title="${esc(p.title)}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>동행에게 공유하기</span></button></div>${figure(p, 'main')}</section>
 <nav class="kw-toc" aria-label="목차">${toc.join('')}</nav>
 <div class="grid"><article class="main-content">
 ${sections.join('\n')}
@@ -372,9 +372,13 @@ ${sections.join('\n')}
 `;
 }
 
+// A dated card eyebrow ("2026년 11월 업데이트") shows the month the page's facts were checked (verified), the same
+// date as the page eyebrow, so the picture and the page never disagree.
+const checkedLabel = (p) => { const [y, m] = String(p.verified || p.updated).split('-'); return `${y}년 ${Number(m)}월 정보 확인`; };
+const datedEyebrow = (p, im) => /^\d{4}년 \d{1,2}월 업데이트$/.test(im.eyebrow || '') ? { ...im, eyebrow: checkedLabel(p) } : im;
 function cardSpec(p) {
-  const out = Object.entries(p.images).map(([key, im]) => ({ out: `img/${p.slug}/${p.slug}-${key}.jpg`, w: 1080, h: 1080, ...im }));
-  const main = p.images.main;
+  const out = Object.entries(p.images).map(([key, im]) => ({ out: `img/${p.slug}/${p.slug}-${key}.jpg`, w: 1080, h: 1080, ...datedEyebrow(p, im) }));
+  const main = datedEyebrow(p, p.images.main);
   out.push({ out: `img/${p.slug}/${p.slug}-og.jpg`, w: 1200, h: 630, ...main, title: main.title.replace('\n', ' ') });
   return out;
 }

@@ -62,3 +62,5 @@
 .kw-pick .kw-cta{display:block;text-align:center;width:100%;box-sizing:border-box}
 .kw-pick-links{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:13px}.kw-pick-links a{color:#48484a;font-weight:700;text-decoration:none}.kw-pick-links a:first-child{color:var(--accent)}
 .kw-pick-price small{display:block;margin-top:2px;font-size:12px;font-weight:600;color:#6e6e73}
+/* phones: the ticket card comes right after the title, the lead follows it */
+@media(max-width:760px){.kw-hero-pick>div{display:flex;flex-direction:column}.kw-hero-pick>div>*{order:5}.kw-hero-pick .eyebrow{order:1}.kw-hero-pick h1{order:2}.kw-hero-pick .kw-pick{order:3;margin-top:4px}.kw-hero-pick .lead{order:4;margin-top:18px}.kw-hero-pick .kw-share{align-self:flex-start}}

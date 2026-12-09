@@ -1,0 +1,257 @@
+{
+  "kind": "spot",
+  "keyword": "Gyeongbokgung Palace Tickets",
+  "city": "Seoul",
+  "verified": "2026-12-09",
+  "title": "Gyeongbokgung Palace 2026: Tickets, Free Hanbok Entry, Hours",
+  "description": "Gyeongbokgung Palace, checked Dec 2026: KRW 3,000 adult ticket, free entry in hanbok, 09:00–17:00 winter hours, closed Tuesdays, free English tours.",
+  "h1Sub": "Tickets, free hanbok entry, hours and free guided tours",
+  "lead": "Gyeongbokgung is the main royal palace of the Joseon dynasty, entered through Gwanghwamun Gate in central Seoul. An adult ticket costs KRW 3,000 and you buy it at the gate with no booking. Anyone wearing hanbok gets in free, foreign visitors included, and the palace is closed every Tuesday.",
+  "booking": {
+    "label": "Book a Gyeongbokgung palace tour"
+  },
+  "aka": [
+    "Gyeongbok Palace",
+    "Gyeongbokgung",
+    "Kyungbok Palace",
+    "Gyeongbokgung Palace hanbok free entry",
+    "Gyeongbokgung changing of the guard"
+  ],
+  "summary": [
+    ["Ticket", "Adult KRW 3,000 (foreign visitors aged 19–64) · groups of 10+ KRW 2,400"],
+    ["Free entry", "Anyone in hanbok · foreign visitors aged 18 and under or 65 and over (show your passport)"],
+    ["Hours (Nov–Feb)", "09:00–17:00 · last entry 16:00"],
+    ["Closed", "Every Tuesday (if Tuesday is a public holiday, it opens and closes the next weekday)"],
+    ["Free guided tours", "English 11:00 · 13:30 · 15:30 / Japanese 10:00 · 14:30 (not Tuesdays)"],
+    ["Guard ceremony", "Changing of the guard 10:00 · 14:00 (about 20 min)"]
+  ],
+  "tickets": [
+    {
+      "name": "General admission (adult)",
+      "validity": "One entry on the day",
+      "price": "KRW 3,000 (free for foreign visitors aged 18 and under or 65 and over)",
+      "includes": [
+        "General viewing area of Gyeongbokgung",
+        "Free regular guided tours (no booking for under 10 people)"
+      ],
+      "for": "Most visitors"
+    },
+    {
+      "name": "Group admission",
+      "validity": "One entry on the day",
+      "price": "KRW 2,400 (10 people or more)",
+      "includes": [
+        "Group rate · cannot be combined with other discounts"
+      ],
+      "for": "Groups of 10 or more"
+    },
+    {
+      "name": "Free entry in hanbok",
+      "validity": "On the day",
+      "price": "Free",
+      "includes": [
+        "Traditional or modern hanbok with both a jeogori top and a skirt or trousers",
+        "Korean and foreign visitors alike"
+      ],
+      "for": "Visitors wearing hanbok"
+    },
+    {
+      "name": "Integrated Palace Ticket",
+      "validity": "6 months from purchase",
+      "price": "KRW 6,000",
+      "includes": [
+        "One entry each to Gyeongbokgung, Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo Shrine",
+        "Does not include the Changdeokgung Secret Garden (Huwon)"
+      ],
+      "for": "Visiting several palaces"
+    }
+  ],
+  "priceNote": "Prices and hours were checked on the official Royal Palaces and Tombs Center site on 9 December 2026. Free entry by age needs proof, so carry your passport. The Wednesday 'Culture Day' free entry does not apply to Gyeongbokgung. The Integrated Palace Ticket is sold at the ticket offices of the four palaces and Jongmyo, and cannot be refunded once you have used it at one place.",
+  "visitor": {
+    "h2": "Gyeongbokgung for foreign visitors",
+    "paras": [
+      "You do not need to book. Buy your ticket at the ticket office on the day. The palace added unmanned ticket machines in 2026 and now has 15, including new ones at the Gwanghwamun ticket office.",
+      "Foreign visitors pay the adult price from age 19 to 64. If you are 18 or under, or 65 or over, entry is free, but staff may ask for proof of age, so keep your passport with you.",
+      "Wearing hanbok gets you in free whatever your nationality. Rental shops around the palace are common, but the outfit must include both a jeogori top and a skirt or trousers to count.",
+      "Free guided tours run in English at 11:00, 13:30 and 15:30 and in Japanese at 10:00 and 14:30, except Tuesdays. They start in front of the information office inside Heungnyemun Gate. Visit Korea also lists French tours on Wednesdays and Thursdays and Spanish tours on Fridays and Saturdays.",
+      "Night openings run only in set spring and autumn periods. In autumn 2026 foreign visitors could buy up to two tickets each on the day at the Gwanghwamun ticket office (300 a day, passport or other ID needed), while online tickets were sold through NOL Ticket.",
+      "For help in English, Japanese or Chinese, the 1330 Korea Travel Helpline (+82-2-1330) answers questions about palaces and transport."
+    ],
+    "table": [
+      ["Booking", "Not needed · buy at the ticket office or machines"],
+      ["Proof of age", "Passport for free entry under 19 or 65+"],
+      ["English tours", "11:00 · 13:30 · 15:30 (not Tuesdays)"],
+      ["Japanese tours", "10:00 · 14:30 (not Tuesdays)"],
+      ["Night opening", "Spring and autumn only · same-day tickets for foreigners in autumn 2026"]
+    ]
+  },
+  "howToBook": [
+    "General admission needs no booking. Go to the ticket office or a ticket machine at the palace and buy your ticket on the day.",
+    "If you are in hanbok, under 19 or 65 and over, go straight to the entrance. Show your passport for free entry by age; staff check that hanbok meets the guidelines.",
+    "For a free guided tour, be in front of the information office inside Heungnyemun Gate at the start time. It takes 1 to 1.5 hours and groups under 10 people need no booking.",
+    "Night openings happen only in set spring and autumn periods. Check the official site for the next dates; same-day online booking is not possible."
+  ],
+  "onsite": {
+    "text": "Gyeongbokgung tickets are sold at the palace ticket offices. In December the last entry is 16:00 and the palace closes at 17:00, with closing announcements from 30 minutes before. The free opening for the Korea Grand Festival (29 October to 15 November 2026) has ended, so the normal KRW 3,000 adult price applies again.",
+    "compare": [
+      ["Ticket office", "Adult KRW 3,000 · no booking"],
+      ["In hanbok", "Free · top and bottom that meet the guidelines"],
+      ["Integrated Palace Ticket", "KRW 6,000 · at the four palaces and Jongmyo"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Gyeongbokgung opening hours and closing days",
+      "paras": [
+        "The palace closes every Tuesday. If Tuesday is a public holiday or substitute holiday, it opens and closes on the next weekday instead.",
+        "Hours can be shortened or changed for operational reasons, and closing announcements start 30 minutes before closing time."
+      ],
+      "table": [
+        ["Jan–Feb · Nov–Dec", "09:00–17:00 (last entry 16:00)"],
+        ["Mar–May · Sep–Oct", "09:00–18:00 (last entry 17:00)"],
+        ["Jun–Aug", "09:00–18:30 (last entry 17:30)"],
+        ["Closed", "Every Tuesday"]
+      ]
+    },
+    {
+      "id": "hanbok",
+      "label": "HANBOK",
+      "h2": "Free entry in hanbok: what counts",
+      "paras": [
+        "Both traditional and modern hanbok qualify, and foreign visitors in hanbok get in free too. You must wear a jeogori (top) together with a skirt or trousers.",
+        "These do not count: only a durumagi overcoat, a jeogori with jeans, hanbok trousers or a skirt with a T-shirt, or a one-piece hanbok dress without a jeogori. Modern hanbok tops worn like a T-shirt are not accepted either."
+      ],
+      "table": [
+        ["Jeogori (top)", "Wrap-over collar · any tie or knot style"],
+        ["Trousers", "Accepted if close to the traditional sapok cut (zip or no ankle ties is fine)"],
+        ["Skirt", "Any style · with a waist-tie skirt the jeogori must reach the waist"],
+        ["Please", "Dress in a way that suits a royal palace (no revealing outfits)"]
+      ]
+    },
+    {
+      "id": "guard",
+      "label": "CEREMONY",
+      "h2": "Changing of the guard times",
+      "paras": [
+        "The Royal Guard Changing Ceremony is a free daily event around Gwanghwamun and Heungnyemun gates, except Tuesdays. After the ceremonies, guards stand duty at Gwanghwamun every hour.",
+        "When taking photos with the guards, do not touch their equipment or talk to them, and do not walk between the guards during the ceremony."
+      ],
+      "table": [
+        ["Changing of the guard", "10:00 · 14:00 (about 20 min)"],
+        ["Gwanghwamun guard duty ceremony", "11:00 · 13:00 (about 10 min)"],
+        ["Open guard training", "09:35 · 13:35 (about 15 min)"],
+        ["Royal guard patrol", "Mar–May and Sep–Nov, weekends and holidays 15:00–16:00 (Sat inside the palace · Sun Gwanghwamun to Insadong)"]
+      ]
+    },
+    {
+      "id": "night",
+      "label": "NIGHT",
+      "h2": "Gyeongbokgung night opening",
+      "paras": [
+        "The autumn 2026 night opening ran from 2 September to 2 October (closed Mondays and Tuesdays), 19:00–21:30 with last entry at 20:30. There is no night opening in December, so check the official site for the next season.",
+        "Last season the ticket was KRW 3,000 and NOL Ticket sold up to four per person, with no same-day online sales. Foreign visitors could buy up to two tickets on the day at the Gwanghwamun ticket office, limited to 300 a day, with a passport or other ID. Visitors in hanbok, those aged 65 and over and children aged 6 and under got in free without booking."
+      ],
+      "table": [
+        ["Autumn 2026", "2 Sep – 2 Oct (ended)"],
+        ["Hours", "19:00–21:30 (last entry 20:30)"],
+        ["Ticket", "KRW 3,000 · NOL Ticket or same-day at Gwanghwamun for foreigners"],
+        ["Open areas", "Gwanghwamun, Heungnyemun, Geunjeongjeon, Gyeonghoeru, Sajeongjeon, Gangnyeongjeon, Gyotaejeon, Amisan"]
+      ]
+    },
+    {
+      "id": "tips",
+      "label": "TIPS",
+      "h2": "Guided tours and palace rules",
+      "paras": [
+        "Regular guided tours start in front of the information office inside Heungnyemun Gate. English tours run at 11:00, 13:30 and 15:30, Japanese at 10:00 and 14:30 and Chinese at 10:30 and 15:00, except Tuesdays. Korean tours run several times a day. Koreans can join a foreign-language tour only when accompanying foreign visitors.",
+        "Pets (except assistance dogs), alcohol and camping gear such as tents and mats may be refused at the gate, and smoking is banned everywhere in the palace. Packed food can only be eaten in designated areas."
+      ]
+    }
+  ],
+  "busTip": "From the Seoul City Tour Bus stop 'Sejong Center / Gwanghwamun Square' it is about 400 m, a 5-minute walk, to Gwanghwamun Gate. The 'Gyeongbokgung Palace / National Folk Museum' stop is on the east side of the palace, about 600 m from Gwanghwamun. Buses leave Gwanghwamun every 25 minutes from 09:20, so see the palace first in the morning (guard ceremony at 10:00), then board around lunchtime for Bukchon and Namsan. That way the 16:00 last entry in winter is not a problem. The bus ticket does not include palace admission.",
+  "gygPicks": [
+    "Seoul: Gyeongbokgung Palace, Hanok Village and Gwangjang Market Tour",
+    "City Highlights Half-Day Tour & Royal Palace Tour with Hanbok Rental",
+    "Seoul Highlights: Gyeongbokgung, Insadong and N Seoul Tower",
+    "Seoul: Hanbok Rental with Gyeongbokgung Palace Entry"
+  ],
+  "topics": [
+    {
+      "h3": "Gyeongbokgung ticket price",
+      "a": "Adults pay KRW 3,000. Foreign visitors aged 18 and under or 65 and over get in free with proof of age.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Free entry in hanbok",
+      "a": "Traditional and modern hanbok both count if you wear a top and a skirt or trousers. Foreign visitors qualify too.",
+      "anchor": "hanbok",
+      "label": "Hanbok rules"
+    },
+    {
+      "h3": "Free English and Japanese tours",
+      "a": "English 11:00, 13:30 and 15:30; Japanese 10:00 and 14:30. No booking for small groups, not on Tuesdays.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Opening hours",
+      "a": "November to February 09:00–17:00 with last entry at 16:00. Closed every Tuesday.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "Changing of the guard",
+      "a": "The changing of the guard is at 10:00 and 14:00 (about 20 minutes), and the Gwanghwamun guard duty ceremony at 11:00 and 13:00.",
+      "anchor": "guard",
+      "label": "Ceremony times"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is a Gyeongbokgung ticket?",
+      "a": "KRW 3,000 for adults and KRW 2,400 each for groups of 10 or more. Foreign visitors pay the adult price from age 19 to 64."
+    },
+    {
+      "q": "Can foreigners get in free wearing hanbok?",
+      "a": "Yes. Anyone in hanbok gets in free, whatever their nationality. You need both a jeogori top and a skirt or trousers; a hanbok top with jeans does not count."
+    },
+    {
+      "q": "Do I need to book Gyeongbokgung tickets online?",
+      "a": "No. Buy the ticket at the palace ticket office or ticket machines on the day. Only night openings need advance booking, through NOL Ticket."
+    },
+    {
+      "q": "Do I need my passport?",
+      "a": "Not for a normal adult ticket. Bring it if you want free entry as a visitor aged 18 and under or 65 and over, because staff may ask for proof of age."
+    },
+    {
+      "q": "Are there free guided tours in English or Japanese?",
+      "a": "Yes. English tours start at 11:00, 13:30 and 15:30 and Japanese tours at 10:00 and 14:30, in front of the information office inside Heungnyemun Gate. They do not run on Tuesdays."
+    },
+    {
+      "q": "Which day is Gyeongbokgung closed?",
+      "a": "Every Tuesday. If Tuesday is a public holiday, the palace opens and closes on the next weekday."
+    },
+    {
+      "q": "Is there a night opening in December?",
+      "a": "No. The autumn 2026 night opening ended on 2 October. Check the official site for the next season."
+    }
+  ],
+  "h2": {
+    "price": "Gyeongbokgung ticket prices (official)",
+    "booking": "How to buy Gyeongbokgung tickets",
+    "onsite": "Buying tickets at the palace",
+    "topics": "Gyeongbokgung quick answers",
+    "faq": "Gyeongbokgung FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Gyeongbokgung Palace tickets, free hanbok entry and opening hours",
+      "title": "Gyeongbokgung",
+      "sub": "Tickets · hanbok · hours"
+    }
+  },
+  "asideNote": "Adult KRW 3,000 · free in hanbok · last entry 16:00 in winter"
+}

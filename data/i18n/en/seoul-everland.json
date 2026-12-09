@@ -1,0 +1,281 @@
+{
+  "kind": "spot",
+  "keyword": "Everland Tickets",
+  "city": "Seoul",
+  "verified": "2026-12-09",
+  "title": "Everland Tickets 2026: December Prices, Q-Pass, Hours, Getting There",
+  "description": "Everland in December 2026: gate pass KRW 55,000, the official booking site for foreigners (1+1 pass KRW 41,900), Q-Pass, hours and getting there.",
+  "h1Sub": "Tickets, Q-Pass and how to get there",
+  "lead": "Everland, in Yongin south of Seoul, is Korea's most visited theme park, with rides, a safari and Panda World. The all-day pass price changes by month, and in December 2026 it is KRW 55,000 for adults at the gate. Foreign visitors cannot easily use the Korean booking site, but Everland runs a separate booking site for international visitors in English and Japanese with lower prices, foreign cards and no Korean phone needed.",
+  "booking": {
+    "label": "Book an Everland round-trip shuttle bus"
+  },
+  "aka": [
+    "Everland Resort",
+    "Everland Seoul",
+    "Everland theme park",
+    "Everland Yongin",
+    "Everland Q-Pass",
+    "에버랜드"
+  ],
+  "summary": [
+    [
+      "All-day pass (December)",
+      "Adult and youth KRW 55,000 · child and 65+ KRW 45,000 (same in January and February)"
+    ],
+    [
+      "International booking site",
+      "1+1 all-day pass for two KRW 41,900 · afternoon pass KRW 29,500 · English, Japanese, foreign cards"
+    ],
+    [
+      "Age groups",
+      "Child 36 months to 12 · youth 13–18 · senior 65+ · under 36 months free with proof of age"
+    ],
+    [
+      "Shorter queues",
+      "Q-Pass from KRW 11,000 on the international site · smart queue in the app after entry"
+    ],
+    [
+      "Hours",
+      "Mid-December 2026: 10:00–20:00, Fri–Sat 10:00–21:00 · posted weekly on the official site"
+    ],
+    [
+      "Getting there",
+      "Suin-Bundang Line to Giheung, Everline to the last stop, free shuttle · bus 4105 or 5002 from Seoul"
+    ]
+  ],
+  "tickets": [
+    {
+      "name": "All-day pass (gate price)",
+      "validity": "Day of visit",
+      "price": "KRW 55,000 (December · child and senior KRW 45,000)",
+      "includes": [
+        "Park entry",
+        "Rides (games, rentals and special exhibitions cost extra)"
+      ],
+      "for": "Buying at the gate"
+    },
+    {
+      "name": "1+1 Special All-Day Pass (international site)",
+      "validity": "Until 31 December 2026",
+      "price": "KRW 41,900 for 2 people",
+      "includes": [
+        "All-day entry for two on one QR code",
+        "Both must enter together · no partial refund"
+      ],
+      "for": "Couples and friends"
+    },
+    {
+      "name": "Afternoon Pass (international site)",
+      "validity": "Entry from 15:00 · until 31 December 2026",
+      "price": "KRW 29,500",
+      "includes": [
+        "Afternoon entry until closing"
+      ],
+      "for": "Half a day"
+    },
+    {
+      "name": "Group All-Day Pass (international site)",
+      "validity": "Until 31 December 2026",
+      "price": "2 people from KRW 72,900 · 3 from KRW 109,900 · 4 from KRW 144,900",
+      "includes": [
+        "All-day entry for the group"
+      ],
+      "for": "Families and groups"
+    },
+    {
+      "name": "Q-Pass (international site)",
+      "validity": "Until 31 December 2026",
+      "price": "From KRW 11,000 (Monimo Rush or Safari World KRW 16,500)",
+      "includes": [
+        "Faster entry to a ride or ride group",
+        "Admission not included"
+      ],
+      "for": "Popular rides"
+    }
+  ],
+  "priceNote": "Gate prices were checked on the official Everland price page, and international-site prices on the official booking site for international visitors, on 9 December 2026. The all-day gate price changes by month (KRW 71,000 in October, KRW 65,000 in November, KRW 55,000 from December to February). The Korean smart reservation site has a December deal at KRW 32,000 for adults, but it needs an identity-verified Everland membership. Under 36 months go free with proof of age such as a passport. Everland's priority discounts (disability, veterans and similar) do not apply to foreigners.",
+  "visitor": {
+    "h2": "Everland for foreign visitors",
+    "paras": [
+      "Everland's Korean smart reservation site is for website members only, and buying there needs a full membership with Korean identity verification (a phone in your own name or i-PIN). Most foreign visitors cannot use it, so its December deal (adult KRW 32,000) is out of reach.",
+      "Instead, use the official booking site for international visitors. The Buy Ticket button on the English Everland site links to it, and it calls itself the official booking channel for international visitors. It works in English, Japanese, Korean and Chinese. You enter your name, email and nationality, with no Korean phone number or membership, and get a QR code by email.",
+      "Payment on the international site takes Visa, Mastercard, JCB and UnionPay cards, plus Alipay and Samsung Pay. Refunds take 5 to 7 business days, and cancellation rules differ by product, so check them before paying.",
+      "There is no separate foreigner price at the gate. The international site's December products are simply cheaper than the KRW 55,000 gate price, for example the 1+1 all-day pass for two at KRW 41,900 or the afternoon pass at KRW 29,500. Everland's own priority discounts (disability, veterans, three-child families and similar) do not apply to foreigners.",
+      "Carry your passport. Children under 36 months need proof of age, and a passport is one of the accepted documents. The international site's FAQ also says that if someone else uses your QR code, they must show their own ID at the entrance.",
+      "The everland.com site itself has only Korean and English. The Everland app is available in English, and you need it after entry for the smart queue and same-day Q-Pass."
+    ],
+    "table": [
+      [
+        "Korean smart reservation",
+        "Members with Korean ID check · December adult deal KRW 32,000"
+      ],
+      [
+        "International booking site",
+        "Name, email, nationality · foreign cards · English and Japanese"
+      ],
+      [
+        "Gate",
+        "December KRW 55,000 · no foreigner discount"
+      ]
+    ]
+  },
+  "howToBook": [
+    "Open the official Everland English site and tap Buy Ticket, which goes to the booking site for international visitors. Choose a ticket and date, enter your name, email and nationality, and pay by card, Alipay or Samsung Pay.",
+    "Your QR voucher arrives by email. Show it printed or on your phone at the entrance.",
+    "If you want shorter queues, add a Q-Pass on the same site (admission not included). After entry you can also use the smart queue in the Everland app.",
+    "To get there without the train, compare the GetYourGuide round-trip shuttle bus below."
+  ],
+  "onsite": {
+    "text": "Everland sells tickets at the gate, but in December 2026 the all-day gate price is KRW 55,000 for adults, more than the international booking site. Tickets that need document checks for Korean priority discounts are sold only at the gate and do not apply to foreigners.",
+    "compare": [
+      [
+        "Gate",
+        "Monthly price (December KRW 55,000)"
+      ],
+      [
+        "International booking site",
+        "1+1 pass, afternoon pass, group passes, Q-Pass"
+      ],
+      [
+        "App (after entry)",
+        "Smart queue · same-day Q-Pass"
+      ]
+    ]
+  },
+  "extra": [
+    {
+      "id": "queue",
+      "label": "Q-PASS",
+      "h2": "Everland Q-Pass, Plan-it and smart queue",
+      "paras": [
+        "Smart queue: after you enter the park, use the smart queue tab under Info/Map in the Everland app. It does not work before entry, and you can book as many places as there are entered tickets in the app. Rides are split into groups A and B, with one booking at a time in each group.",
+        "When smart queue slots are gone, some rides take a normal line after 14:00, but rides that are smart-queue-only cannot be used after it closes.",
+        "Q-Pass: international visitors can buy a Q-Pass in advance on the international booking site, from KRW 11,000 for an attraction group or KRW 16,500 for Monimo Rush or Safari World. It does not include admission. Inside the park, a same-day Q-Pass is sold from a banner in the app once your entered ticket is registered.",
+        "Plan-it: a timed ride reservation sold on the Korean smart reservation site (Plan-it 3 from KRW 32,000, Plan-it 5 from KRW 55,000). It does not include admission, must be registered in the app and needs a Korean-verified membership, so most foreign visitors use Q-Pass instead."
+      ]
+    },
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Everland opening hours and re-entry",
+      "paras": [
+        "Hours change by date and are posted weekly on the official daily operation page. From 9 to 16 December 2026 the park opens 10:00–20:00, and 10:00–21:00 on Friday and Saturday. Safari World keeps shorter hours (10:30–16:30 on 9 December).",
+        "Rides can stop in heavy rain, strong wind or cold weather, and ride closures are posted week by week.",
+        "To re-enter, ask the staff at the exit for a hand stamp. You can come back in the same day while the park is open. If the stamp rubs off, you cannot get back in."
+      ]
+    },
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "How to get to Everland (subway, bus, shuttle)",
+      "paras": [
+        "Subway: take the Suin-Bundang Line to Giheung Station, change to the Everline light rail and ride to the last stop, then take the free shuttle bus to Everland. The shuttle runs every 5 to 10 minutes from 07:30 until 1 hour after the park closes.",
+        "Everland does not run its own shuttle from Seoul. Its shuttles only link the car parks inside the resort, and shuttles from Seoul are run by tour companies, so ask them directly. The official transport page lists these buses from Seoul."
+      ],
+      "table": [
+        [
+          "Bus 5002",
+          "Via Sinnonhyeon, Gangnam and Yangjae stations"
+        ],
+        [
+          "Bus 4105",
+          "Via Myeong-dong, Seoul Station, Sungnyemun and Haebangchon"
+        ],
+        [
+          "Bus 5700",
+          "Via Gangbyeon, Jamsil, Songpa and Suseo stations"
+        ],
+        [
+          "Bus 1500-2",
+          "Via Sadang, Nambu Bus Terminal, Pangyo and Seohyeon stations"
+        ],
+        [
+          "Everline hours",
+          "05:30–23:30"
+        ]
+      ]
+    }
+  ],
+  "busTip": "Everland is in Yongin, Gyeonggi-do, more than 30 km from the Seoul City Tour Bus stops. It takes a whole day from opening to evening, so keep it for a different day from the bus tour. Bus 4105 on the official transport list passes Myeong-dong, Seoul Station and Sungnyemun, so if you stay downtown, that bus or the Everline from Giheung is the easiest way.",
+  "gygPicks": [
+    "Seoul: Everland Theme Park Round-Trip Shuttle Bus"
+  ],
+  "topics": [
+    {
+      "h3": "Everland ticket price",
+      "a": "The December 2026 gate price is KRW 55,000 for adults. On the international booking site, the 1+1 all-day pass for two is KRW 41,900.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Booking as a foreigner",
+      "a": "Use the official booking site for international visitors: English or Japanese, name and email only, foreign cards accepted.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Everland Q-Pass",
+      "a": "Buy it in advance on the international site from KRW 11,000, or in the app after entry. Admission is extra.",
+      "anchor": "queue",
+      "label": "See Q-Pass"
+    },
+    {
+      "h3": "Everland shuttle bus",
+      "a": "A free shuttle runs from the last Everline stop (from 07:30, every 5 to 10 min). Everland runs no shuttle from Seoul.",
+      "anchor": "access",
+      "label": "Getting there"
+    },
+    {
+      "h3": "Everland opening hours",
+      "a": "In mid-December 2026, 10:00–20:00 and 10:00–21:00 on Friday and Saturday. Check the weekly schedule.",
+      "anchor": "hours",
+      "label": "See hours"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is an Everland ticket in December 2026?",
+      "a": "The all-day gate price is KRW 55,000 for adults and youths and KRW 45,000 for children and seniors. The same prices apply in January and February."
+    },
+    {
+      "q": "Can foreigners book Everland tickets online?",
+      "a": "Yes, on Everland's official booking site for international visitors. It works in English and Japanese, needs only your name, email and nationality, and takes foreign cards, Alipay and Samsung Pay."
+    },
+    {
+      "q": "Is there a discount for foreign tourists?",
+      "a": "There is no foreigner price at the gate. The international booking site sells cheaper products, such as a 1+1 all-day pass for two at KRW 41,900 or an afternoon pass at KRW 29,500 until 31 December 2026."
+    },
+    {
+      "q": "Do I need my passport?",
+      "a": "Bring it. Children under 36 months need proof of age, and the passport is accepted. If someone else uses your QR code, they must show their own ID."
+    },
+    {
+      "q": "Is there an Everland shuttle bus from Seoul?",
+      "a": "Everland runs none. Take the subway to Giheung, the Everline and the free shuttle, or bus 4105 or 5002. Tour company shuttles are booked with the company."
+    },
+    {
+      "q": "Can I leave and come back in?",
+      "a": "Yes. Ask the exit staff for a hand stamp and you can re-enter the same day during opening hours."
+    },
+    {
+      "q": "Does the city tour bus go to Everland?",
+      "a": "No. Everland is in Yongin and the Seoul City Tour Bus does not go there. Plan it for another day."
+    }
+  ],
+  "h2": {
+    "price": "Everland ticket prices (December 2026)",
+    "booking": "How to book Everland tickets from abroad",
+    "onsite": "Buying Everland tickets at the gate",
+    "topics": "Everland quick answers",
+    "faq": "Everland FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Everland ticket prices, Q-Pass and how to get there",
+      "title": "Everland",
+      "sub": "Tickets · Q-Pass · Getting there"
+    }
+  },
+  "asideNote": "December gate KRW 55,000 · international site 1+1 KRW 41,900 · separate day from the bus"
+}

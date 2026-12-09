@@ -1,0 +1,271 @@
+{
+  "kind": "spot",
+  "keyword": "Seoul Sky Tickets",
+  "city": "Seoul",
+  "verified": "2026-12-09",
+  "title": "SEOUL SKY Tickets 2026: Lotte World Tower Prices, Hours, Sky Bridge",
+  "description": "SEOUL SKY, checked December 2026: tickets KRW 33,000, Aquarium combo and Fast Pass KRW 62,000, hours to 22:00 or 23:00, Sky Bridge winter closure.",
+  "h1Sub": "Tickets, hours, booking and the Sky Bridge",
+  "lead": "SEOUL SKY is the observatory at the top of the 123-floor, 555 m Lotte World Tower in Jamsil. It runs from the 117th floor to a lounge on the 123rd, with the glass-floored Sky Deck at 478 m and an outdoor terrace on the 120th floor. A general ticket is KRW 33,000 for adults, the price is the same for foreign visitors, and you can buy it online or at the ticket office on the day.",
+  "booking": {
+    "label": "Book SEOUL SKY observatory tickets"
+  },
+  "aka": [
+    "Seoul Sky Observatory",
+    "Lotte World Tower Observatory",
+    "Lotte Tower observatory",
+    "Seoul Sky Lotte Tower",
+    "Seoul Sky Jamsil",
+    "서울스카이"
+  ],
+  "summary": [
+    [
+      "General ticket",
+      "Adult (13+) KRW 33,000 · child (36 months to 12) KRW 29,000 · under 36 months free"
+    ],
+    [
+      "Combo and Fast Pass",
+      "SEOUL SKY + Aquarium adult KRW 62,000 · Fast Pass KRW 62,000 (all ages)"
+    ],
+    [
+      "Hours (December 2026)",
+      "Sun–Thu 10:30–22:00 · Fri–Sat 10:30–23:00 · 24, 25 and 31 Dec to 23:59 · last entry 1 h before closing"
+    ],
+    [
+      "Foreign visitors",
+      "Same prices for everyone · no official foreigner discount · ticket office sells on the day"
+    ],
+    [
+      "Sky Bridge",
+      "KRW 130,000 with admission · closed for winter 30 Nov 2026 to 28 Feb 2027"
+    ],
+    [
+      "Getting there",
+      "Jamsil Station, Line 2 exits 1–2 or Line 8 exits 10–11 · not on the city tour bus route"
+    ]
+  ],
+  "tickets": [
+    {
+      "name": "General ticket",
+      "validity": "Day of visit",
+      "price": "KRW 33,000 (child KRW 29,000)",
+      "includes": [
+        "SEOUL SKY observatory",
+        "Sky Deck at 478 m · Sky Terrace on 120F"
+      ],
+      "for": "Most visitors"
+    },
+    {
+      "name": "SEOUL SKY + Aquarium combo",
+      "validity": "Both on the same day",
+      "price": "KRW 62,000 (child or 65+ KRW 56,000)",
+      "includes": [
+        "SEOUL SKY entry",
+        "Lotte World Aquarium entry"
+      ],
+      "for": "Families with children"
+    },
+    {
+      "name": "Fast Pass",
+      "validity": "Day of visit",
+      "price": "KRW 62,000 (all ages)",
+      "includes": [
+        "Go straight in without a time slot"
+      ],
+      "for": "Skipping the wait"
+    },
+    {
+      "name": "Sky Bridge (with admission)",
+      "validity": "Set time slot · about 1 hour",
+      "price": "KRW 130,000",
+      "includes": [
+        "Observatory ticket",
+        "Sky Bridge tour",
+        "2 photos"
+      ],
+      "for": "Walking the 541 m bridge"
+    },
+    {
+      "name": "Sky Bridge tour only",
+      "validity": "Set time slot · about 1 hour",
+      "price": "KRW 106,000",
+      "includes": [
+        "Sky Bridge tour",
+        "2 photos",
+        "Sold at the 117F Sky Station"
+      ],
+      "for": "If you already have a ticket"
+    }
+  ],
+  "priceNote": "Prices were checked on the official SEOUL SKY site on 9 December 2026. The general ticket rose from KRW 31,000 to KRW 33,000 on 1 April 2026, so older guides may show the old price. Children under 36 months go free with a guardian but need proof of age. The Aquarium combo must be used on one day, and there is no partial refund after you use one part. Copies and screenshots of tickets are not accepted.",
+  "visitor": {
+    "h2": "SEOUL SKY for foreign visitors",
+    "paras": [
+      "Foreign visitors pay the same KRW prices as Koreans. The official site has no foreigner price and no foreigner-only discount. Its monthly offers are almost all tied to Korean credit cards, Korean phone carriers or Korean payment apps, so most travellers cannot use them.",
+      "The official site has English, Japanese and Chinese versions (use the language menu at the top). Its booking site lets you book as a non-member with email verification (age 16 and over) or with an L.POINT account.",
+      "When we checked in December 2026, the English and Japanese views of the booking site showed no tickets for the dates we tried, while the Korean view did. If that happens to you, buy at the ticket office on the day. General tickets are sold there until 1 hour before closing.",
+      "Some travel booking sites sell SEOUL SKY tickets for foreign passport holders only. Their listings say you must show your passport with the voucher at the counter, and Korean passport holders are refused without a refund.",
+      "Children under 36 months enter free, but staff ask for proof of age, so bring the child's passport. Keep your mobile ticket safe: a deleted ticket cannot be reissued or refunded."
+    ]
+  },
+  "howToBook": [
+    "On the official SEOUL SKY site, open the booking page and choose a general ticket, the Aquarium combo or the Fast Pass. Pick the date and time and pay. You must arrive by your time slot.",
+    "Tickets for each month go on sale from the 1st of that month. If the English or Japanese view shows no tickets, try the Korean view or buy at the ticket office.",
+    "Sky Bridge tickets open online 1 month ahead and cannot be bought online for the same day. It is closed from 30 November 2026 to 28 February 2027.",
+    "To compare other ways to book, see the GetYourGuide ticket below."
+  ],
+  "onsite": {
+    "text": "You can buy SEOUL SKY tickets at the ticket office without booking. Web tickets and paper tickets work the same, and ticket sales and entry close 1 hour before closing time. In Sky Bridge season, only same-day tour tickets left over after online sales are sold on site, at the B1 ticket office and the 117F Sky Station.",
+    "compare": [
+      [
+        "Online or mobile",
+        "General KRW 33,000 · choose date and time"
+      ],
+      [
+        "Ticket office",
+        "Same price · sales close 1 h before closing"
+      ],
+      [
+        "Fast Pass",
+        "KRW 62,000 · go straight in"
+      ]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "SEOUL SKY opening hours (December 2026)",
+      "paras": [
+        "Hours are listed by date on the official calendar. Ticket sales and entry close 1 hour before closing. The times below are from the December 2026 calendar."
+      ],
+      "table": [
+        [
+          "Sun–Thu",
+          "10:30–22:00"
+        ],
+        [
+          "Fri–Sat",
+          "10:30–23:00"
+        ],
+        [
+          "Last entry",
+          "1 hour before closing"
+        ],
+        [
+          "24, 25 and 31 December",
+          "10:30–23:59"
+        ]
+      ]
+    },
+    {
+      "id": "skybridge",
+      "label": "SKY BRIDGE",
+      "h2": "SEOUL SKY Sky Bridge: price, times and rules",
+      "paras": [
+        "The Sky Bridge is a tour of about 1 hour across the bridge at the very top of the tower, 541 m above the ground, with up to 12 people per slot. From the 121st floor you climb about 50 m of stairs, the height of a 20-storey building.",
+        "You must be 12 or older, at least 140 cm tall and under 120 kg. Under-14s need consent from a parent or guardian. Drinking, pregnancy and some heart or spine conditions rule you out, and you can only bring a phone for photos.",
+        "The Sky Bridge is closed for winter from 30 November 2026 to 28 February 2027. Fees are not refunded unless the tour is cancelled for maintenance or bad weather."
+      ],
+      "table": [
+        [
+          "Mon–Thu",
+          "13:00 · 15:00 · 17:00 · 19:00"
+        ],
+        [
+          "Fri–Sun and holidays",
+          "Hourly from 13:00 (check the official site)"
+        ],
+        [
+          "With admission (B1 ticket office)",
+          "KRW 130,000"
+        ],
+        [
+          "Tour only (117F Sky Station)",
+          "KRW 106,000"
+        ]
+      ]
+    }
+  ],
+  "busTip": "SEOUL SKY is off the Seoul City Tour Bus route, about 10 km from the nearest stop at Grand Hyatt Seoul. Ride the bus round the palaces and Namsan by day, get off at DDP / Dongdaemun Market, and take Line 2 from Dongdaemun History & Culture Park Station straight to Jamsil without changing. On Fridays and Saturdays it stays open until 23:00, so it makes a good night view after the bus tour.",
+  "gygPicks": [
+    "Seoul: Lotte World Tower SEOUL SKY Observatory Ticket"
+  ],
+  "topics": [
+    {
+      "h3": "SEOUL SKY ticket price",
+      "a": "Adults KRW 33,000 and children KRW 29,000. The Aquarium combo and the Fast Pass are KRW 62,000.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Is there a foreigner discount?",
+      "a": "Not on the official site. Everyone pays the same price, and the monthly offers mostly need Korean cards or phones.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "SEOUL SKY opening hours",
+      "a": "In December 2026, Sun–Thu 10:30–22:00 and Fri–Sat 10:30–23:00. Last entry is 1 hour before closing.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "SEOUL SKY Sky Bridge",
+      "a": "KRW 130,000 with admission or KRW 106,000 for the tour only. Closed for winter from 30 November 2026 to 28 February 2027.",
+      "anchor": "skybridge",
+      "label": "See the Sky Bridge"
+    },
+    {
+      "h3": "Buying tickets on the day",
+      "a": "Yes, the ticket office sells general tickets until 1 hour before closing.",
+      "anchor": "onsite",
+      "label": "Buying on site"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is a SEOUL SKY ticket?",
+      "a": "A general ticket is KRW 33,000 for adults (13 and over) and KRW 29,000 for children (36 months to 12). Under 36 months is free with a guardian and proof of age."
+    },
+    {
+      "q": "Is there a discount for foreign tourists?",
+      "a": "The official site has no foreigner price or foreigner-only discount. Some travel booking sites sell tickets for foreign passport holders only, and those need your passport at the counter."
+    },
+    {
+      "q": "Can I buy a ticket at the door?",
+      "a": "Yes. The ticket office sells tickets until 1 hour before closing, so by 21:00 Sun–Thu and 22:00 Fri–Sat in December 2026."
+    },
+    {
+      "q": "The booking site shows no tickets in English. What can I do?",
+      "a": "When we checked in December 2026, the English and Japanese views showed no tickets while the Korean view did. Switch the site to Korean or buy at the ticket office on the day."
+    },
+    {
+      "q": "Is the Sky Bridge open in winter?",
+      "a": "No. It is closed from 30 November 2026 to 28 February 2027. In season, online booking opens 1 month before the date."
+    },
+    {
+      "q": "Can I visit SEOUL SKY and Lotte World on the same day?",
+      "a": "Yes. Both are at Jamsil Station. The official combo ticket is SEOUL SKY + Aquarium (adult KRW 62,000)."
+    },
+    {
+      "q": "Does the city tour bus go to SEOUL SKY?",
+      "a": "No. Get off at DDP / Dongdaemun Market and take Line 2 from Dongdaemun History & Culture Park Station to Jamsil without changing."
+    }
+  ],
+  "h2": {
+    "price": "SEOUL SKY ticket prices (official)",
+    "booking": "How to book SEOUL SKY tickets",
+    "onsite": "Buying SEOUL SKY tickets on site",
+    "topics": "SEOUL SKY quick answers",
+    "faq": "SEOUL SKY FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "SEOUL SKY Lotte World Tower observatory ticket prices and hours",
+      "title": "SEOUL SKY",
+      "sub": "Tickets · Hours · Sky Bridge"
+    }
+  },
+  "asideNote": "Ticket KRW 33,000 · same price for foreigners · Sky Bridge closed in winter"
+}

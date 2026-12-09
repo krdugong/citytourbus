@@ -1,0 +1,204 @@
+{
+  "kind": "spot",
+  "keyword": "E-World Daegu",
+  "city": "Daegu",
+  "verified": "2026-12-09",
+  "title": "E-World Daegu 2026: Ticket Prices, Night Pass, Hours, 83 Tower",
+  "description": "E-World Daegu, Dec 2026: Free Pass KRW 49,000, night pass from 17:00 KRW 35,000, December hours, 83 Tower KRW 18,000 and tips for foreign visitors.",
+  "h1Sub": "Free Pass, night pass and opening hours",
+  "lead": "E-World is Daegu's amusement park in Duryu Park, run together with the 83 Tower observatory. A full-day Free Pass with entry and rides is KRW 49,000 for adults, and the night pass from 17:00 is KRW 35,000. In December it opens 10:00–21:00 on weekdays and until 22:00 on weekends. The official site is in Korean, so buying at the gate is the simplest option for foreign visitors.",
+  "booking": {
+    "label": "See Daegu tours on GetYourGuide"
+  },
+  "aka": [
+    "Eworld",
+    "E World Daegu",
+    "Daegu E-World",
+    "83 Tower",
+    "Daegu 83 Tower",
+    "E-World night ticket"
+  ],
+  "summary": [
+    ["Full-day Free Pass", "Adult KRW 49,000 · youth KRW 44,000 · child KRW 39,000"],
+    ["Night Free Pass", "17:00 to closing · adult KRW 35,000 · youth and child KRW 33,000"],
+    ["Hours (December)", "Mon–Fri 10:00–21:00 · Sat, Sun and 25 Dec 10:00–22:00"],
+    ["83 Tower observatory", "77th floor · adult KRW 18,000 · 50% off for Free Pass holders"],
+    ["Getting there", "Duryu Station (Metro Line 2) exit 15, about 5 min walk"],
+    ["Foreign visitors", "No foreigner rate on the official list · Korean-only booking · bring your passport"]
+  ],
+  "tickets": [
+    {
+      "name": "Full-day Free Pass",
+      "validity": "Same day",
+      "price": "KRW 49,000 (youth 14–19 KRW 44,000 · child 36 months–13 KRW 39,000)",
+      "includes": [
+        "Entry and rides",
+        "Weekday discounts at the 83 Tower observatory and ice rink"
+      ],
+      "for": "A full day"
+    },
+    {
+      "name": "Night Free Pass",
+      "validity": "17:00 to closing",
+      "price": "KRW 35,000 (youth and child KRW 33,000)",
+      "includes": [
+        "Unlimited rides from 17:00 to closing",
+        "Cannot be combined with other discounts"
+      ],
+      "for": "Evenings"
+    },
+    {
+      "name": "83 Tower observatory (77F)",
+      "validity": "1 visit",
+      "price": "KRW 18,000 (child 36 months–13 and 65+ KRW 14,000)",
+      "includes": [
+        "77th-floor observatory and 76th-floor exhibition",
+        "50% off for the Free Pass holder (adult rate)"
+      ],
+      "for": "Daegu night views"
+    }
+  ],
+  "priceNote": "Prices from the official E-World price list, re-checked on 9 December 2026. Child is 36 months to 13 and youth is 14 to 19, based on the age on your ID, so bring a passport for children and teens. Under 36 months enter free. Pregnant visitors and seniors pay KRW 25,000 for the day Free Pass with documents. Parking, coin rides, some 83 Tower facilities and seasonal attractions cost extra.",
+  "visitor": {
+    "h2": "E-World for foreign visitors",
+    "paras": [
+      "The official E-World site is in Korean. Its language menu is a machine translation, and online booking needs an E-World membership login (Kakao and Apple sign-in are offered). Buying at the ticket booth is the simplest option.",
+      "The official price list has no foreigner rate. Some overseas travel booking sites sell E-World tickets for international visitors only, bundled with the 83 Tower observatory. These need a passport to prove you are a foreign visitor, so check the site's price and rules before you buy.",
+      "Bring your passport either way. Child and youth fares need a document that shows age.",
+      "E-World opens every day of the year. In the rain some rides keep running, such as the Ghost House, bumper cars and carousel. Outdoor rides reopen 30 minutes to an hour after the rain stops, and heavy rain can close the park early.",
+      "If you come on the Daegu City Tour bus, foreign visitors get 20% off the bus fare with a passport."
+    ],
+    "table": [
+      ["English or Japanese site", "No (Korean, machine-translation menu only)"],
+      ["Official online booking", "E-World membership login needed"],
+      ["Foreigner rate", "Not on the official price list"],
+      ["Passport", "Bring it for age checks and foreigner-only tickets"]
+    ]
+  },
+  "howToBook": [
+    "The easiest way is the ticket booth at the gate: KRW 49,000 for the full day, or KRW 35,000 for the night pass from 17:00.",
+    "Official online booking is in Korean and needs an E-World membership login. Online offers change by season, so check the payment screen.",
+    "If you buy a foreigner-only ticket from a travel platform, bring your passport and show the mobile voucher at the park.",
+    "The night pass works from 17:00 to closing on weekdays and weekends, and cannot be combined with other discounts.",
+    "Buy 83 Tower observatory tickets at the tower's 4th-floor ticket office. Show your Free Pass for 50% off (adult rate)."
+  ],
+  "onsite": {
+    "text": "You can buy Free Passes at the gate. If you only plan to come in the evening, the night pass from 17:00 (KRW 35,000) is KRW 14,000 cheaper than the full-day pass.",
+    "compare": [
+      ["Ticket booth", "Full day KRW 49,000 · night KRW 35,000"],
+      ["Official online", "Korean membership login · seasonal offers"],
+      ["GetYourGuide", "Daegu tours and tickets"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "E-World and 83 Tower opening hours (December 2026)",
+      "paras": [
+        "In December E-World opens every day: 10:00–21:00 Monday to Friday, and 10:00–22:00 on Saturday, Sunday and Christmas Day (25 December). Ride closures are listed on the official site.",
+        "The 83 Tower observatory (77th floor) opens 11:00–21:00 Monday to Friday and 11:00–22:00 on Saturday and Sunday. Entry and ticket sales end 30 minutes before closing."
+      ],
+      "table": [
+        ["Mon–Fri", "10:00–21:00"],
+        ["Sat, Sun, 25 Dec", "10:00–22:00"],
+        ["Night Free Pass", "17:00 to closing"],
+        ["83 Tower observatory", "Mon–Fri 11:00–21:00 · Sat–Sun 11:00–22:00"]
+      ]
+    },
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "Getting to E-World (Duryu Station)",
+      "paras": [
+        "Take Daegu Metro Line 2 to Duryu Station, exit 15, then walk about 5 minutes. From Dongdaegu or Daegu Station, take Line 1 toward Daegok and change at Banwoldang to Line 2 toward Munyang.",
+        "The address is 200 Duryugongwon-ro, Dalseo-gu, Daegu. Parking is crowded on weekends and holidays, so public transport is better. Personal sleds, electric ride-on cars, scooters, kick scooters and dogs are not allowed inside."
+      ]
+    }
+  ],
+  "busTip": "The Daegu City Tour City Circle course stops at Duryu Park / E-World, about 850 m (just over 10 minutes on foot) from the park. The bus runs Tuesday to Sunday every hour (09:30–15:30 from Dongdaegu Station). Tour Seomun Market and the Modern Culture Alley by bus during the day, get off at Duryu Park / E-World in the afternoon and use the night pass from 17:00. The bus day pass is KRW 10,000 for adults, with 20% off for foreign visitors. To go back, use Duryu Station on Line 2.",
+  "gygPicks": [],
+  "topics": [
+    {
+      "h3": "E-World ticket prices",
+      "a": "Full day KRW 49,000 adult, KRW 44,000 youth, KRW 39,000 child. Pregnant visitors and seniors pay KRW 25,000 with documents.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Night pass",
+      "a": "From 17:00 to closing: KRW 35,000 adult, KRW 33,000 youth and child. Weekdays in December close at 21:00.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "December hours",
+      "a": "Weekdays 10:00–21:00, Saturday, Sunday and 25 December 10:00–22:00. The 83 Tower opens at 11:00.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "83 Tower observatory",
+      "a": "The 77th-floor observatory is KRW 18,000 for adults, 50% off with your Free Pass.",
+      "anchor": "hours",
+      "label": "83 Tower hours"
+    },
+    {
+      "h3": "Booking as a foreigner",
+      "a": "The official site is Korean with a membership login, so buying at the gate is simplest. Bring your passport.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Getting there",
+      "a": "Duryu Station on Metro Line 2, exit 15, then about 5 minutes on foot.",
+      "anchor": "access",
+      "label": "Getting there"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is an E-World Free Pass?",
+      "a": "The full-day Free Pass is KRW 49,000 for adults, KRW 44,000 for youth and KRW 39,000 for children. The night pass from 17:00 is KRW 35,000 for adults."
+    },
+    {
+      "q": "What time does the night pass start?",
+      "a": "17:00 until closing, on weekdays and weekends. It cannot be combined with other discounts."
+    },
+    {
+      "q": "Can I book online in English?",
+      "a": "Not on the official site. It is in Korean and needs an E-World membership login. You can buy at the gate, or use a travel platform that sells tickets in English."
+    },
+    {
+      "q": "Is there a discount for foreigners?",
+      "a": "The official price list has no foreigner rate. Some travel platforms sell foreigner-only tickets that need a passport, so compare before you buy."
+    },
+    {
+      "q": "Is the 83 Tower included in the Free Pass?",
+      "a": "No. The observatory is KRW 18,000 for adults, and Free Pass holders get 50% off (adult rate)."
+    },
+    {
+      "q": "What are the December hours?",
+      "a": "10:00–21:00 on weekdays and 10:00–22:00 on Saturday, Sunday and 25 December."
+    },
+    {
+      "q": "Can I get there on the Daegu City Tour bus?",
+      "a": "Yes. Get off at the Duryu Park / E-World stop on the City Circle course. The bus runs hourly from Tuesday to Sunday."
+    }
+  ],
+  "h2": {
+    "price": "E-World ticket prices (official)",
+    "booking": "How to buy E-World tickets",
+    "onsite": "Buying at the E-World gate",
+    "topics": "E-World quick answers",
+    "faq": "E-World FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "E-World Daegu Free Pass, night pass prices and opening hours",
+      "title": "E-World",
+      "sub": "Free Pass · Night pass · Hours"
+    }
+  },
+  "asideNote": "Full day KRW 49,000 · night pass from 17:00 KRW 35,000 · Duryu Station 5 min"
+}

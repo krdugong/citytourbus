@@ -1,0 +1,253 @@
+{
+  "kind": "spot",
+  "keyword": "Gyeongju World Tickets",
+  "city": "Gyeongju",
+  "verified": "2026-12-09",
+  "title": "Gyeongju World 2026: Ticket Prices, Foreigner Discount & Hours",
+  "description": "Gyeongju World (checked Dec 2026): all-day KRW 54,000, foreigners KRW 38,000 with passport, afternoon KRW 39,000, open 10:00–18:00, bus routes.",
+  "h1Sub": "Tickets, foreigner discount and opening hours",
+  "lead": "Gyeongju World is the theme park in Gyeongju's Bomun area, best known for Draken, a dive coaster that drops 90 degrees from 63 m. The all-day pass is KRW 54,000, but foreign visitors who show a passport pay KRW 38,000. In December 2026 the park opens 10:00–18:00, and seat buses 700, 710 and 1150 run straight from Gyeongju Station.",
+  "booking": {
+    "label": "See Gyeongju tours on GetYourGuide"
+  },
+  "aka": [
+    "Gyeongju World amusement park",
+    "Gyeongju World theme park",
+    "Gyeongju World Draken",
+    "Gyeongju World foreigner discount",
+    "Gyeongju World hours",
+    "Kyongju World"
+  ],
+  "summary": [
+    [
+      "All-day pass",
+      "Adult KRW 54,000 · youth KRW 47,000 · child KRW 39,000"
+    ],
+    [
+      "Foreigner price",
+      "With passport: adult KRW 38,000 · youth KRW 33,000 · child KRW 27,000 (all-day pass only)"
+    ],
+    [
+      "Afternoon pass",
+      "From 15:00 · adult KRW 39,000 (no discounts)"
+    ],
+    [
+      "Hours (Dec 2026)",
+      "Daily 10:00–18:00 · closed 1 Dec · 7 Dec until 16:30"
+    ],
+    [
+      "Getting there",
+      "Seat bus 700, 710 or 1150 from Gyeongju Station → Gyeongju World / California Beach stop, 3 min walk"
+    ],
+    [
+      "Free",
+      "Under 36 months (with proof of age, eligible rides only)"
+    ]
+  ],
+  "tickets": [
+    {
+      "name": "All-day pass",
+      "validity": "Same day",
+      "price": "KRW 54,000 (youth KRW 47,000 · child KRW 39,000) · foreigners with passport KRW 38,000 (youth KRW 33,000 · child KRW 27,000)",
+      "includes": [
+        "Entry and rides",
+        "Free use of the snow sledding hill when open"
+      ],
+      "for": "A full day"
+    },
+    {
+      "name": "Afternoon pass (weekday 3 pm / holiday 4 pm pass)",
+      "validity": "From 15:00 (15:00–18:00 in Dec–Feb)",
+      "price": "KRW 39,000 (youth KRW 35,000 · child KRW 29,000)",
+      "includes": [
+        "Entry and rides",
+        "No discounts, including the foreigner rate"
+      ],
+      "for": "A short afternoon"
+    },
+    {
+      "name": "Online member all-day pass (Smart Ticketing)",
+      "validity": "Same day",
+      "price": "KRW 34,400–40,400 (youth KRW 30,400–36,400 · child KRW 25,400–31,400)",
+      "includes": [
+        "Online discount for site members",
+        "Not sold at the ticket office"
+      ],
+      "for": "Booking ahead with a site account"
+    }
+  ],
+  "priceNote": "Prices from the official Gyeongju World price and discount pages, re-checked on 9 December 2026. Youth means middle and high school students; child means 36 months to primary school. Discounts apply to the all-day pass only. The foreigner rate needs a passport or alien registration card. Senior (60+) and pregnancy discounts need Korean documents, and partner card or limited-time deals change often.",
+  "visitor": {
+    "h2": "Gyeongju World for foreign visitors",
+    "paras": [
+      "Foreign visitors get the park's biggest standard discount. Show your passport (or alien registration card) and the all-day pass drops from KRW 54,000 to KRW 38,000 for adults, KRW 33,000 for youth and KRW 27,000 for children. The discount does not apply to afternoon passes.",
+      "The official site has English and Japanese pages, and the Smart Ticketing booking site can be switched to English or Japanese. The online member price needs a site account, and every sign-up route starts with mobile phone identity verification, which normally needs a Korean phone number. Without one, buy at the ticket office with your passport; the foreigner price is close to the member price anyway.",
+      "In winter the big coasters only run when the weather allows. Draken, Skoll & Hati and Valkyrie need at least 3°C, Phaethon at least 5°C, and wind under 10 m/s for all four. On a cold morning, check the ride status before you pay.",
+      "Timerider has been out of service since July 2026 and will stay closed until its safety is confirmed. Ride closures are reset every week, so check Today's Park on the English site before you go.",
+      "The Snow Park sledding area for the 2026/27 season is due to open in late December, and park ticket holders can use the sledding hill free."
+    ],
+    "table": [
+      [
+        "Foreigner price (all-day)",
+        "Adult KRW 38,000 · youth KRW 33,000 · child KRW 27,000"
+      ],
+      [
+        "Proof",
+        "Passport or alien registration card"
+      ],
+      [
+        "Afternoon pass",
+        "No foreigner discount"
+      ],
+      [
+        "Languages",
+        "Official site and booking site in English and Japanese"
+      ],
+      [
+        "Online member price",
+        "Needs mobile phone identity verification"
+      ]
+    ]
+  },
+  "howToBook": [
+    "Foreign visitors: buy an all-day pass at the ticket office and show your passport to get the foreigner price (KRW 38,000 for adults).",
+    "The official Smart Ticketing site (English and Japanese available) sells member-price all-day passes from KRW 34,400 for adults. You need a site account with mobile phone identity verification, and this price is online only.",
+    "Afternoon passes start at 15:00 (15:00–18:00 from December to February) and get no discounts.",
+    "Ride closures change every week. Check the ride status page on the official site for the rides you want before you go."
+  ],
+  "onsite": {
+    "text": "You can buy passes at the ticket office on the day. The list price for an adult all-day pass is KRW 54,000, but foreign visitors pay KRW 38,000 by showing a passport, which is usually the best deal for a visitor.",
+    "compare": [
+      [
+        "Ticket office with passport",
+        "All-day KRW 38,000 for foreign adults"
+      ],
+      [
+        "Ticket office, standard",
+        "All-day KRW 54,000"
+      ],
+      [
+        "Smart Ticketing (members)",
+        "From KRW 34,400 · needs identity verification"
+      ]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Gyeongju World opening hours (December 2026)",
+      "paras": [
+        "In December 2026 the park opens 10:00–18:00 every day, weekends included. It is closed on 1 December (a regular closure day) and closes at 16:30 on 7 December. Afternoon passes are used 15:00–18:00.",
+        "Ride closures are reset every week, and rides can stop without notice for weather or park reasons. Under a July 2026 official notice, Timerider stays closed until its safety is confirmed."
+      ],
+      "table": [
+        [
+          "Most days in December",
+          "10:00–18:00 · afternoon pass 15:00–18:00"
+        ],
+        [
+          "1 December",
+          "Closed (regular closure day)"
+        ],
+        [
+          "7 December",
+          "10:00–16:30"
+        ],
+        [
+          "Afternoon pass, Dec–Feb",
+          "15:00–18:00"
+        ]
+      ]
+    },
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "Getting to Gyeongju World (bus and parking)",
+      "paras": [
+        "From the Gyeongju Station bus stop (about 2 minutes on foot from the station), seat buses 700, 710 and 1150 go straight to the Gyeongju World / California Beach stop. From there it is about a 3-minute walk.",
+        "From the Gyeongju Intercity and Express Bus Terminals, walk about 4 minutes to the terminal bus stop and take seat bus 10, 100-1 or 150-1, or regular bus 10 or 16. The ride takes about 28 minutes.",
+        "The address is 544 Bomun-ro, Gyeongju. Parking lots 3 and 4 are free. Lots 1 and 2 cost KRW 2,000 a day paid in the Kakao T app, KRW 3,000 at the kiosk or KRW 5,000 at the exit."
+      ]
+    }
+  ],
+  "busTip": "The Gyeongju City Tour is a guided package tour on a fixed route, and it does not stop at Gyeongju World (its nearest stop, Bunhwangsa Temple, is about 4.4 km away). The tour does pick up at Bomun Lake hotels, so spend one day on the World Heritage Tour (adult KRW 25,000, admission extra) for Bulguksa and Seokguram, and another day at Gyeongju World. In the evening there is also the Gyeongju Night Tour (daily 18:30–22:00, adult KRW 20,000 including admission). Commentary on the city tours is in Korean only.",
+  "gygPicks": [],
+  "topics": [
+    {
+      "h3": "Gyeongju World ticket price",
+      "a": "All-day pass KRW 54,000 for adults, KRW 47,000 for youth and KRW 39,000 for children. The afternoon pass is KRW 39,000 for adults.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Foreigner discount",
+      "a": "Show a passport and the all-day pass is KRW 38,000 for adults, KRW 33,000 for youth and KRW 27,000 for children.",
+      "anchor": "visitor",
+      "label": "See foreigner tips"
+    },
+    {
+      "h3": "Gyeongju World hours",
+      "a": "In December 2026 the park opens 10:00–18:00 daily, except 1 December (closed) and 7 December (until 16:30).",
+      "anchor": "hours",
+      "label": "See opening hours"
+    },
+    {
+      "h3": "Getting to Gyeongju World",
+      "a": "Seat buses 700, 710 and 1150 from Gyeongju Station, and seat buses 10, 100-1 and 150-1 from the bus terminals, stop outside the park.",
+      "anchor": "access",
+      "label": "How to get there"
+    },
+    {
+      "h3": "Online booking",
+      "a": "Smart Ticketing has English and Japanese screens, but the member price needs mobile phone identity verification.",
+      "anchor": "booking",
+      "label": "How to book"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is a Gyeongju World ticket?",
+      "a": "The all-day pass is KRW 54,000 for adults, KRW 47,000 for youth (middle and high school) and KRW 39,000 for children (36 months to primary school). The afternoon pass is KRW 39,000 for adults."
+    },
+    {
+      "q": "Is there a foreigner discount at Gyeongju World?",
+      "a": "Yes. Show a passport or alien registration card and the all-day pass costs KRW 38,000 for adults, KRW 33,000 for youth and KRW 27,000 for children. It does not apply to afternoon passes."
+    },
+    {
+      "q": "Can foreigners book Gyeongju World online?",
+      "a": "The Smart Ticketing site has English and Japanese screens, but the member price needs an account with mobile phone identity verification. Most visitors simply buy at the ticket office with their passport."
+    },
+    {
+      "q": "What are the hours in December?",
+      "a": "In December 2026 the park opens 10:00–18:00 every day. It is closed on 1 December and closes at 16:30 on 7 December. Check the official site for ride closures."
+    },
+    {
+      "q": "Does Draken run in winter?",
+      "a": "Only when it is warm enough. Draken, Skoll & Hati and Valkyrie need at least 3°C and Phaethon at least 5°C, with wind under 10 m/s."
+    },
+    {
+      "q": "How do I get there from Gyeongju Station?",
+      "a": "Take seat bus 700, 710 or 1150 from the Gyeongju Station stop, get off at Gyeongju World / California Beach and walk about 3 minutes."
+    },
+    {
+      "q": "Do children under 36 months pay?",
+      "a": "No. Under 36 months is free with proof of age, and they can only use the rides that allow them."
+    }
+  ],
+  "h2": {
+    "price": "Gyeongju World ticket prices (official)",
+    "booking": "How to buy Gyeongju World tickets",
+    "onsite": "Buying tickets at the gate",
+    "topics": "Gyeongju World quick answers",
+    "faq": "Gyeongju World FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Gyeongju World ticket prices foreigner discount and opening hours",
+      "title": "Gyeongju World",
+      "sub": "Tickets · Foreigner price · Hours"
+    }
+  },
+  "asideNote": "All-day KRW 54,000 · foreigners KRW 38,000 with passport · afternoon KRW 39,000"
+}

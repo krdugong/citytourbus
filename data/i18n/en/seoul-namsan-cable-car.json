@@ -1,0 +1,214 @@
+{
+  "kind": "spot",
+  "keyword": "Namsan Cable Car",
+  "city": "Seoul",
+  "title": "Namsan Cable Car 2026: Prices, Hours, Getting There, N Seoul Tower",
+  "description": "Namsan Cable Car: KRW 15,000 return, KRW 12,000 one way, tickets on site only, 10:00–23:00 daily, from Myeong-dong, plus N Seoul Tower (KRW 29,000).",
+  "h1Sub": "Prices, where to board and N Seoul Tower",
+  "lead": "The Namsan Cable Car climbs from a station near Myeong-dong to the top of Namsan, where N Seoul Tower stands, in about 3 minutes. A return ticket is KRW 15,000 and one way KRW 12,000, sold only at the station, so there is nothing to book. The N Seoul Tower observatory needs a separate ticket (adult KRW 29,000), and it is due to close for renovation from January to March 2027.",
+  "booking": {
+    "label": "Book a Seoul tour with N Seoul Tower"
+  },
+  "aka": [
+    "Namsan Cablecar",
+    "Namsan Tower cable car",
+    "N Seoul Tower cable car",
+    "Seoul cable car",
+    "Namsan Seoul Tower"
+  ],
+  "summary": [
+    ["Cable car", "Adult return KRW 15,000 · one way KRW 12,000 / child return KRW 11,500 · one way KRW 9,000"],
+    ["Tickets", "Sold at the station only · no booking needed"],
+    ["Hours", "Daily 10:00–23:00 · last ticket 22:30 (return) · 22:45 (one way)"],
+    ["Where", "83 Sopa-ro, Jung-gu · 7–10 min walk from Myeong-dong Station exit 3"],
+    ["N Seoul Tower observatory", "Adult KRW 29,000 · child and 65+ KRW 23,000 · closing for renovation Jan–Mar 2027"],
+    ["City tour bus", "'Myeong-dong' stop about 400 m from the station · 'N Seoul Tower' stop at the tower"]
+  ],
+  "tickets": [
+    {
+      "name": "Cable car return",
+      "validity": "One return trip",
+      "price": "KRW 15,000 (child KRW 11,500 · 65 and over KRW 11,500)",
+      "includes": [
+        "Lower station to Namsan summit and back",
+        "About 3 minutes each way"
+      ],
+      "for": "Up and down"
+    },
+    {
+      "name": "Cable car one way",
+      "validity": "One trip",
+      "price": "KRW 12,000 (child KRW 9,000 · 65 and over KRW 9,000)",
+      "includes": [
+        "Lower station to summit, or summit to lower station"
+      ],
+      "for": "Walk or bus the other way"
+    },
+    {
+      "name": "N Seoul Tower observatory",
+      "validity": "Day of visit",
+      "price": "KRW 29,000 (child KRW 23,000 · 65 and over KRW 23,000)",
+      "includes": [
+        "Entry to the N Seoul Tower observatory"
+      ],
+      "for": "The view from the top"
+    }
+  ],
+  "priceNote": "Cable car fares are from the official Namsan Cable Car site (checked 10 November 2026) and match the Visit Korea and Visit Seoul English pages. Observatory prices and hours are from the official N Seoul Tower English site, checked 9 December 2026. On the cable car, children are 36 months to 12 years, and seniors, veterans and people with disabilities pay the child fare with proof. At the observatory, children are 3 to 12, people aged 65 and over pay the child price, and under-36-month-olds go free (one per adult). Groups of 30 or more get a separate discount.",
+  "visitor": {
+    "h2": "Namsan Cable Car for foreign visitors",
+    "paras": [
+      "There is no official online booking. The operator sells tickets only at the station ticket office, so you simply turn up. On weekends and in peak season expect a queue; mornings are usually quieter.",
+      "We found no official discount for foreign visitors. The child and senior fares apply to everyone by age, and you may need to prove it, so carry your passport if you want the senior fare.",
+      "Online travel sites sell cable car and observatory combo tickets in English and Japanese. These are vouchers, so read where and when to swap them for a real ticket before you go.",
+      "N Seoul Tower is due to close for renovation from January to March 2027, as reported in December 2026, and the official English site shows an 'observatory temporarily closed' notice. Restaurants in the plaza at the foot of the tower stay open. Check the tower's official site before paying for an observatory ticket.",
+      "If you skip the cable car, the Namsan circulation buses 01A and 01B (KRW 1,500) go up to the tower. Pay with a transport card such as T-money.",
+      "The cable car can stop for a while in strong wind or heavy rain. The operator posts service updates on its official website and Instagram."
+    ],
+    "table": [
+      ["Booking", "None · buy at the station"],
+      ["Foreigner discount", "None found · child and senior fares by age"],
+      ["Observatory", "Closing for renovation Jan–Mar 2027"],
+      ["Namsan buses 01A · 01B", "KRW 1,500 · transport card"]
+    ]
+  },
+  "howToBook": [
+    "Go to the cable car station and buy your ticket at the ticket office. The official site says tickets are sold on site only.",
+    "Choose return or one way and buy before the last ticket time (22:30 return, 22:45 one way).",
+    "The N Seoul Tower observatory is not included in the cable car fare. Buy a separate ticket (adult KRW 29,000) and enter at least 30 minutes before closing. Check that it is open if you visit from January 2027.",
+    "If you want a guided day with the cable car or observatory included, compare the GetYourGuide tours below."
+  ],
+  "onsite": {
+    "text": "Namsan Cable Car tickets are sold on site only. The official FAQ says you buy at the ticket office with no booking and may have to wait in peak season and at weekends. Ticket sales end at 22:30 for return and 22:45 for one way, and may close earlier depending on conditions.",
+    "compare": [
+      ["Station ticket office", "Return KRW 15,000 · one way KRW 12,000"],
+      ["Online booking", "No official booking"],
+      ["Last ticket", "Return 22:30 · one way 22:45"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "How to get to the Namsan Cable Car from Myeong-dong",
+      "paras": [
+        "The lower station is at 83 Sopa-ro (Yejang-dong), Jung-gu. The official site gives three ways to get there.",
+        "The Namsan Oreumi inclined elevator does not run 09:00–14:00 on Mondays for maintenance. Parking at the cable car is tight, so use a nearby car park."
+      ],
+      "table": [
+        ["On foot", "Myeong-dong Station exit 3 → 7-Eleven alley → road between Pacific Hotel and GS25, about 7–10 min"],
+        ["Namsan Oreumi", "Myeong-dong Station exit 4 → left at Hoehyeon junction → inclined elevator (09:00–23:00)"],
+        ["Free shuttle", "In front of Myeong-dong Station exit 1 · about every 10 min (check the official site for hours by day)"]
+      ]
+    },
+    {
+      "id": "tower",
+      "label": "N SEOUL TOWER",
+      "h2": "N Seoul Tower observatory tickets and hours",
+      "paras": [
+        "N Seoul Tower normally opens every day of the year, with last entry to the observatory 30 minutes before closing. It is due to close for renovation from January to March 2027, so check the official site for exact dates. Private cars cannot drive up Namsan, so apart from the cable car you can take Namsan circulation bus 01A or 01B (KRW 1,500, 06:30–23:00) or walk."
+      ],
+      "table": [
+        ["Observatory ticket", "Adult KRW 29,000 · child (3–12) and 65+ KRW 23,000"],
+        ["Weekdays", "10:00–22:30"],
+        ["Weekends and holidays", "10:00–23:00"],
+        ["Under 36 months", "Free (one per adult)"],
+        ["Renovation", "Closing Jan–Mar 2027"]
+      ]
+    },
+    {
+      "id": "tips",
+      "label": "TIPS",
+      "h2": "Namsan Cable Car tips",
+      "paras": [
+        "Service can stop for a while in strong wind, heavy rain or other bad weather. Check the official website and Instagram.",
+        "Strollers and wheelchairs can board, and pets can ride in a carrier. Each cabin holds up to about 48 people.",
+        "The official site says mornings are quieter than afternoons, and a ride after dark gives you Seoul's night view."
+      ]
+    }
+  ],
+  "busTip": "From the Seoul City Tour Bus 'Myeong-dong' stop it is about 400 m uphill, a 5–10 minute walk, to the cable car station. You can also ride the bus up to the 'N Seoul Tower' stop, see the tower, then take the one-way cable car (KRW 12,000) down to the Myeong-dong side. The night course stops at N Seoul Tower for only about 25 minutes, which is too short for the observatory.",
+  "gygPicks": [
+    "Seoul Highlights: Gyeongbokgung, Insadong and N Seoul Tower",
+    "Seoul: N Seoul Tower Observatory & Cable Car Combo Ticket",
+    "Seoul: N Seoul Tower Observatory Ticket",
+    "Seoul: Gyeongbokgung, N Seoul Tower and Local Market City Tour"
+  ],
+  "topics": [
+    {
+      "h3": "Namsan Cable Car price",
+      "a": "Adults pay KRW 15,000 return or KRW 12,000 one way. Children and seniors pay KRW 11,500 return or KRW 9,000 one way.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Can I book online?",
+      "a": "No official booking. Buy at the station; last tickets are 22:30 (return) and 22:45 (one way).",
+      "anchor": "onsite",
+      "label": "Buying on site"
+    },
+    {
+      "h3": "Where to board",
+      "a": "A 7–10 minute walk from Myeong-dong Station exit 3. There is also the Namsan Oreumi elevator and a free shuttle from exit 1.",
+      "anchor": "access",
+      "label": "Getting there"
+    },
+    {
+      "h3": "N Seoul Tower observatory",
+      "a": "Adults KRW 29,000, child and 65+ KRW 23,000. It is due to close for renovation from January to March 2027.",
+      "anchor": "tower",
+      "label": "Observatory info"
+    },
+    {
+      "h3": "Tips for foreign visitors",
+      "a": "No foreigner discount and no official online booking. Bring your passport for the senior fare and check the observatory renovation dates.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to book the Namsan Cable Car?",
+      "a": "No. Buy your ticket at the station ticket office. The official site says tickets are sold on site only."
+    },
+    {
+      "q": "How much is the Namsan Cable Car?",
+      "a": "Adults (13 and over) pay KRW 15,000 return and KRW 12,000 one way. Children (36 months to 12 years) pay KRW 11,500 return and KRW 9,000 one way. Seniors pay the child fare with proof."
+    },
+    {
+      "q": "Is there a discount for foreigners?",
+      "a": "We found no official foreigner discount. Child and senior fares apply by age, so bring your passport if you are 65 or over."
+    },
+    {
+      "q": "What time does it run until?",
+      "a": "Daily 10:00–23:00. Last tickets are 22:30 for return and 22:45 for one way."
+    },
+    {
+      "q": "Does the cable car ticket include N Seoul Tower?",
+      "a": "No. The observatory is a separate ticket: adult KRW 29,000, child and 65+ KRW 23,000."
+    },
+    {
+      "q": "Is N Seoul Tower open in early 2027?",
+      "a": "It is due to close for renovation from January to March 2027, as reported in December 2026. The plaza restaurants stay open. Check the official site for exact dates before you go."
+    },
+    {
+      "q": "Can I get there on the city tour bus?",
+      "a": "Yes. The Seoul City Tour Bus 'Myeong-dong' stop is about 400 m from the station, and the 'N Seoul Tower' stop is right in front of the tower."
+    }
+  ],
+  "h2": {
+    "price": "Namsan Cable Car and N Seoul Tower prices (official)",
+    "booking": "How to ride the Namsan Cable Car",
+    "onsite": "Booking or buying on site",
+    "topics": "Namsan Cable Car quick answers",
+    "faq": "Namsan Cable Car FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Namsan Cable Car prices, where to board and N Seoul Tower observatory",
+      "title": "Namsan\nCable Car",
+      "sub": "Prices · where to board · hours"
+    }
+  },
+  "asideNote": "Return KRW 15,000 · tickets on site only · runs until 23:00"
+}

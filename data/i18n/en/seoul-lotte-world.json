@@ -1,0 +1,265 @@
+{
+  "kind": "spot",
+  "keyword": "Lotte World Tickets",
+  "city": "Seoul",
+  "verified": "2026-12-09",
+  "title": "Lotte World Adventure Tickets 2026: Prices, After4, Magic Pass, Hours",
+  "description": "Lotte World Adventure, checked December 2026: 1-Day KRW 67,000, After4 KRW 55,000, Magic Pass from KRW 54,000, hours and foreign visitor tips.",
+  "h1Sub": "Day pass, After4, Magic Pass and hours",
+  "lead": "Lotte World Adventure in Jamsil has two parts: the indoor Adventure under a glass dome and the outdoor Magic Island on Seokchon Lake. A 1-Day pass with the Folk Museum is KRW 67,000 for adults and the After4 ticket from 4 pm is KRW 55,000. There is no official foreigner discount, and the English booking view showed no tickets when we checked, so many visitors buy at the gate or through a travel booking site.",
+  "booking": {
+    "label": "Book Lotte World Adventure tickets"
+  },
+  "aka": [
+    "Lotte World",
+    "Lotte World Seoul",
+    "Lotte World theme park",
+    "Lotte World Magic Island",
+    "Lotte World After4",
+    "롯데월드"
+  ],
+  "summary": [
+    [
+      "Universal Pass (park + Folk Museum)",
+      "1-Day adult KRW 67,000 · After4 KRW 55,000"
+    ],
+    [
+      "Park Ticket (no Folk Museum)",
+      "1-Day adult KRW 64,000 · After4 KRW 52,000"
+    ],
+    [
+      "Age groups",
+      "Adult 19+ · youth 13–18 · child 36 months to 12 · 65+ pay the child price · under 12 months free"
+    ],
+    [
+      "Magic Pass",
+      "5 rides from KRW 54,000 · Lotte World app only · admission not included"
+    ],
+    [
+      "Hours (December 2026)",
+      "Sun–Thu 10:00–21:00 · Fri–Sat 10:00–22:00 · 31 Dec to 23:59 · sales and entry close 1 h before"
+    ],
+    [
+      "Foreign visitors",
+      "Same prices for everyone · no official foreigner discount · ticket office on site"
+    ],
+    [
+      "Getting there",
+      "Jamsil Station (Lines 2 and 8) exit 4 · not on the city tour bus route"
+    ]
+  ],
+  "tickets": [
+    {
+      "name": "Universal Pass 1-Day",
+      "validity": "Opening hours on the day",
+      "price": "KRW 67,000 (youth KRW 58,000 · child KRW 50,000)",
+      "includes": [
+        "Rides in Adventure and Magic Island",
+        "Folk Museum (last entry 18:00)"
+      ],
+      "for": "A full day"
+    },
+    {
+      "name": "Universal Pass After4",
+      "validity": "Entry from 16:00",
+      "price": "KRW 55,000 (youth KRW 47,000 · child KRW 39,000)",
+      "includes": [
+        "Rides in Adventure and Magic Island",
+        "Folk Museum (last entry 18:00)"
+      ],
+      "for": "Afternoon and evening"
+    },
+    {
+      "name": "Park Ticket 1-Day",
+      "validity": "Opening hours on the day",
+      "price": "KRW 64,000 (youth KRW 56,000 · child KRW 49,000)",
+      "includes": [
+        "Rides in Adventure and Magic Island"
+      ],
+      "for": "Skipping the Folk Museum"
+    },
+    {
+      "name": "Park Ticket After4",
+      "validity": "Entry from 16:00",
+      "price": "KRW 52,000 (youth KRW 45,000 · child KRW 38,000)",
+      "includes": [
+        "Rides in Adventure and Magic Island"
+      ],
+      "for": "Cheapest option"
+    },
+    {
+      "name": "Magic Pass (5 rides)",
+      "validity": "The day you book",
+      "price": "From KRW 54,000 (Light KRW 54,000 · Standard A/B KRW 65,000 · Premium KRW 80,000)",
+      "includes": [
+        "5 rides through a separate fast line",
+        "Rides covered differ by type"
+      ],
+      "for": "Shorter queues (admission extra)"
+    }
+  ],
+  "priceNote": "Prices are the standard prices on the official Lotte World Adventure site, checked on 9 December 2026. They are higher than earlier in 2026 (the adult 1-Day pass was KRW 62,000), so older guides may show the old price. Babies (12 to 36 months) pay KRW 17,000 for any ticket type and under 12 months go free. Age-based rates need an original ID or document showing age. Monthly offers on the official site are mostly for Korean cards, phone carriers and students.",
+  "visitor": {
+    "h2": "Lotte World for foreign visitors",
+    "paras": [
+      "Foreign visitors pay the same KRW prices as Koreans. The official site has no foreigner price and no foreigner-only discount, and its monthly offers are almost all tied to Korean credit cards, phone carriers or student status.",
+      "The official site has English, Japanese and Chinese versions (choose from the language menu at the top). When we checked in December 2026, the English and Japanese views of the official booking site showed no tickets for the dates we tried, and the Korean view listed only deals for Korean cards. In practice, buy at the ticket office on the day or through a travel booking site.",
+      "Several travel booking sites sell discounted tickets for non-Korean passport holders only. Their listings say your passport is checked at the gate, and you get no refund if you are refused.",
+      "Bring your passport. The official FAQ accepts a passport as proof of age for baby, child, youth and senior rates, and it must be the original. Photos and screenshots of tickets or documents may be refused.",
+      "Magic Pass is sold only in the Lotte World app, not at the ticket office, and you still need an admission ticket. Visit Korea lists an English version of the app. Popular rides like the Spanish pirate ship use time slots booked at kiosks by the ride entrance, not on your phone."
+    ]
+  },
+  "howToBook": [
+    "Decide between the Universal Pass (with the Folk Museum) and the Park Ticket, and between 1-Day and After4 (entry from 16:00).",
+    "Buy at the ticket office on the day, or book through a travel booking site such as the GetYourGuide ticket below. The official booking site works best in its Korean view.",
+    "If you want Magic Pass, install the Lotte World app. Premium can be bought from 2 days before your visit, and all types go on sale in the app from 08:30 on the day. Daily numbers are limited.",
+    "Have your passport ready at the gate if you use a child, youth or senior rate or a foreigner-only ticket."
+  ],
+  "onsite": {
+    "text": "Lotte World Adventure sells tickets at the ticket office on the day. Ticket sales and entry close 1 hour before closing, so in December 2026 arrive by 20:00 Sun–Thu or 21:00 Fri–Sat. Magic Pass is not sold at the ticket office, only in the Lotte World app.",
+    "compare": [
+      [
+        "Ticket office",
+        "Standard price · sales close 1 h before closing"
+      ],
+      [
+        "Official booking",
+        "Choose date and ticket · deals mostly for Korean cards"
+      ],
+      [
+        "Magic Pass",
+        "Lotte World app only · up to 4 per person per day"
+      ]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Lotte World Adventure opening hours (December 2026)",
+      "paras": [
+        "Lotte World Adventure is open every day of the year, and the official calendar lists hours by date. The times below are from the December 2026 calendar. Some rides close on certain dates for maintenance.",
+        "The indoor Adventure works in any weather. On outdoor Magic Island, some rides stop below 0°C, above 30°C, in strong wind or in rain of 0.2 mm or more, which is common on cold December days."
+      ],
+      "table": [
+        [
+          "Sun–Thu",
+          "10:00–21:00"
+        ],
+        [
+          "Fri–Sat (and 25 Dec)",
+          "10:00–22:00"
+        ],
+        [
+          "Ticket sales and entry close",
+          "1 hour before closing"
+        ],
+        [
+          "31 December",
+          "10:00–23:59"
+        ]
+      ]
+    },
+    {
+      "id": "magicpass",
+      "label": "MAGIC PASS",
+      "h2": "Lotte World Magic Pass: prices and how to buy",
+      "paras": [
+        "Magic Pass gives 5 rides through a separate fast line. Light is KRW 54,000, Standard A and B are KRW 65,000 and Premium is KRW 80,000. Each type covers different rides, so check the list first. Admission (Universal Pass, Park Ticket or annual pass) is sold separately.",
+        "It is sold only in the Lotte World app. Only Premium can be bought early, from 00:00 two days before to 23:59 the day before your visit. On the day, every type goes on sale at 08:30. The limit is 4 per person per day, and passes cannot be gifted or transferred. A single-ride ticket (KRW 18,000) is also sold after 18:00.",
+        "Atlantis, Comet Express, French Revolution, Flume Ride and Pharaoh's Fury can each be ridden only once with Magic Pass, and some rides such as Kong X Godzilla The Ride and Lotty Train are not covered. Advance purchases can be cancelled until 23:30 the day before, and same-day purchases are refunded in full only within 2 hours."
+      ]
+    },
+    {
+      "id": "tips",
+      "label": "TIPS",
+      "h2": "Lotte World ride reservations, single rider and re-entry",
+      "paras": [
+        "Ride reservations: the Spanish Pirate Ship, French Revolution, the children's fairy-tale theatre and Kidstoria use time slots booked at kiosks in front of each ride. You cannot book them on your phone, and slots go first come, first served. For the Spanish Pirate Ship and French Revolution, booking opens at 10:00, 13:00 and 17:00.",
+        "Single rider: if you ride alone, use the single rider line to fill empty seats faster. No booking needed.",
+        "Re-entry: once you leave, you normally cannot come back in. The only exceptions are the ice rink, the Folk Museum (via the 3F folk gate) and a hospital visit referred by the first-aid room."
+      ]
+    }
+  ],
+  "busTip": "Lotte World is off the Seoul City Tour Bus route, about 9 km from the nearest stop at Grand Hyatt Seoul. The last daytime bus leaves Gwanghwamun at 16:50, so ride round the palaces and Namsan by day, get off at DDP / Dongdaemun Market, and take Line 2 from Dongdaemun History & Culture Park Station straight to Jamsil. Spend the evening on an After4 ticket from 16:00.",
+  "gygPicks": [
+    "Seoul: Lotte World Adventure Entry Ticket"
+  ],
+  "topics": [
+    {
+      "h3": "Lotte World ticket price",
+      "a": "The Universal Pass is KRW 67,000 for a full day and KRW 55,000 for After4. The Park Ticket without the Folk Museum is KRW 3,000 cheaper.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Is there a foreigner discount?",
+      "a": "Not on the official site. Some travel booking sites sell foreigner-only tickets that need your passport at the gate.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Lotte World Magic Pass",
+      "a": "Four types of 5-ride pass from KRW 54,000 to KRW 80,000, sold only in the Lotte World app. Admission is extra.",
+      "anchor": "magicpass",
+      "label": "See Magic Pass"
+    },
+    {
+      "h3": "Lotte World opening hours",
+      "a": "In December 2026, Sun–Thu 10:00–21:00 and Fri–Sat 10:00–22:00. Ticket sales close 1 hour before.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "Buying tickets at the gate",
+      "a": "Yes, the ticket office sells tickets until 1 hour before closing. Magic Pass is app only.",
+      "anchor": "onsite",
+      "label": "Buying on site"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is a Lotte World ticket?",
+      "a": "The Universal Pass (park + Folk Museum) is KRW 67,000 for adults, KRW 58,000 for youths (13–18) and KRW 50,000 for children. The Park Ticket is KRW 64,000 for adults."
+    },
+    {
+      "q": "Is there a discount for foreign tourists?",
+      "a": "The official site has no foreigner price or foreigner-only discount. Several travel booking sites sell discounted tickets for non-Korean passport holders, and your passport is checked at the gate."
+    },
+    {
+      "q": "Do I need my passport?",
+      "a": "Bring it. Child, youth and senior rates need an original document showing age, and the official FAQ accepts a passport. Foreigner-only tickets from travel sites also need it."
+    },
+    {
+      "q": "What time does After4 start?",
+      "a": "After4 tickets let you in from 16:00. In December 2026 the park is open until 21:00 Sun–Thu and 22:00 Fri–Sat."
+    },
+    {
+      "q": "Where can I buy Magic Pass?",
+      "a": "Only in the Lotte World app, from 08:30 on the day (Premium from 2 days before). Numbers are limited and you need a separate admission ticket."
+    },
+    {
+      "q": "Is it open when it rains or snows?",
+      "a": "Yes, every day of the year. The indoor Adventure is not affected by weather. Some outdoor rides on Magic Island stop in rain, wind or below 0°C."
+    },
+    {
+      "q": "Does the city tour bus go to Lotte World?",
+      "a": "No. Get off at DDP / Dongdaemun Market and take Line 2 from Dongdaemun History & Culture Park Station to Jamsil without changing."
+    }
+  ],
+  "h2": {
+    "price": "Lotte World ticket prices (official)",
+    "booking": "How to buy Lotte World tickets",
+    "onsite": "Buying Lotte World tickets at the gate",
+    "topics": "Lotte World quick answers",
+    "faq": "Lotte World FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Lotte World Adventure ticket prices, After4 and Magic Pass",
+      "title": "Lotte World",
+      "sub": "Day pass · Magic Pass · Hours"
+    }
+  },
+  "asideNote": "1-Day KRW 67,000 · After4 KRW 55,000 · Magic Pass app only"
+}

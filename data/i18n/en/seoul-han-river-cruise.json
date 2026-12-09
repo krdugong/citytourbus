@@ -1,0 +1,245 @@
+{
+  "kind": "spot",
+  "keyword": "Han River Cruise Seoul",
+  "city": "Seoul",
+  "title": "Han River Cruise Seoul 2026: E-Land Prices, Timetable, Booking",
+  "description": "E-Land Han River cruise from Yeouido: day cruise KRW 19,900 (18,900 online), Moonlight Music KRW 32,900, Saturday fireworks, passport needed to board.",
+  "h1Sub": "Prices, timetable, booking and passport rules",
+  "lead": "E-Land Cruise runs the Han River cruises from Yeouido and Jamsil piers, and in winter only Yeouido operates (Jamsil runs April to October). The daytime Hangang Tour Cruise is the cheapest at KRW 19,900 (KRW 18,900 online), with sunset, Moonlight Music and Starlight cruises in the evening and a fireworks cruise every Saturday. Even with a booking you must fill in a boarding form and collect a paper ticket at the pier, so foreign adults need their passport.",
+  "booking": {
+    "label": "Book a Han River cruise tour"
+  },
+  "aka": [
+    "E-Land Cruise",
+    "Eland Cruise",
+    "Hangang River Cruise",
+    "Han River ferry cruise",
+    "Yeouido cruise"
+  ],
+  "summary": [
+    ["Piers", "Yeouido all year · Jamsil only April–October 2026"],
+    ["Price (list → official online)", "Hangang Tour KRW 19,900 → 18,900 · Sunset and Starlight KRW 25,900 → 23,900 · Moonlight Music KRW 32,900 → 30,900"],
+    ["December evenings", "Moonlight Music 19:30 · Starlight 21:00 · Saturday Fireworks Music 19:30"],
+    ["Fireworks", "Every Saturday from November · KRW 47,900"],
+    ["Boarding", "Boarding form at the ticket office (passport for foreign adults) → paper ticket → board from 10 min before"],
+    ["Getting there", "Yeouinaru Station (Line 5) exit 3, 10 min walk · not on the city tour bus route"]
+  ],
+  "tickets": [
+    {
+      "name": "Hangang Tour Cruise",
+      "validity": "Daily, daytime (Nov weekdays 14:00, 15:00, 16:00)",
+      "price": "KRW 19,900 (official online KRW 18,900)",
+      "includes": [
+        "Yeouido to Seogang Bridge and back",
+        "Seagull feeding on fine days"
+      ],
+      "for": "The river by day"
+    },
+    {
+      "name": "Sunset Cruise",
+      "validity": "Nov 17:00 (extra 18:00 on Saturdays)",
+      "price": "KRW 25,900 (official online KRW 23,900)",
+      "includes": [
+        "Yeouido to Seogang Bridge and back",
+        "The river at dusk"
+      ],
+      "for": "Sunset"
+    },
+    {
+      "name": "Moonlight Music Cruise",
+      "validity": "Nov 19:00 · 20:30 (Dec 19:30)",
+      "price": "KRW 32,900 (official online KRW 30,900)",
+      "includes": [
+        "Yeouido to Banpo Bridge and back",
+        "Live performance on board"
+      ],
+      "for": "Night views with music"
+    },
+    {
+      "name": "Starlight Cruise",
+      "validity": "Nov 22:00 (Dec 21:00)",
+      "price": "KRW 25,900 (official online KRW 23,900)",
+      "includes": [
+        "Yeouido to Seogang Bridge and back",
+        "Yeouido night views · live music"
+      ],
+      "for": "Late-night views"
+    },
+    {
+      "name": "Fireworks Music Cruise",
+      "validity": "Saturdays (Nov 20:30 · Dec 19:30)",
+      "price": "KRW 47,900 (official online KRW 45,900)",
+      "includes": [
+        "Fireworks seen from the boat",
+        "Live performance"
+      ],
+      "for": "Fireworks"
+    },
+    {
+      "name": "Dinner Cruise",
+      "validity": "Set dates (Sunset 16:50 · Moonlight 19:30 · Fireworks Sat 19:30)",
+      "price": "From KRW 99,000 (Moonlight KRW 139,000 · Fireworks KRW 149,000)",
+      "includes": [
+        "Cruise with a meal"
+      ],
+      "for": "Special occasions"
+    }
+  ],
+  "priceNote": "Prices are adult fares from the official E-Land Cruise site and its official booking page, checked on 10 November 2026. Primary school, age 3–7, senior and disability fares are chosen separately on the booking screen. Same-day bookings cannot be cancelled or changed, and there is no refund or exchange if you are late because of traffic. A sailing may be cancelled with fewer than 20 passengers; you then get a full refund or a date change.",
+  "visitor": {
+    "h2": "Han River cruise for foreign visitors",
+    "paras": [
+      "The official E-Land Cruise site has a booking page, but we could not confirm that it works in English or takes foreign cards. Some international travel booking sites also sell E-Land Cruise tickets in English or Japanese. Compare their price with the official online price.",
+      "A booking alone does not get you on board. At the Yeouido ticket office every adult fills in a boarding declaration and shows ID; foreign visitors show their passport. You then receive a paper ticket, so a phone voucher is not enough.",
+      "You can also buy any cruise at the Yeouido ticket office (10:00–22:00) on the day. Saturday evenings get busy, so book ahead for the fireworks cruise.",
+      "Some products sold on travel sites are for non-Korean passport holders only, and most cannot be changed or refunded after purchase. Read the conditions before you pay.",
+      "Boarding starts 10 minutes before departure and late arrivals get no refund. Allow time to find the ticket office in Yeouido Hangang Park. For help in English or Japanese, the 1330 Korea Travel Helpline (+82-2-1330) can assist."
+    ],
+    "table": [
+      ["Booking", "Official site or international travel sites"],
+      ["At the pier", "Boarding form + passport → paper ticket"],
+      ["On-site tickets", "Yeouido ticket office 10:00–22:00"],
+      ["Winter", "Yeouido only · Jamsil April–October"]
+    ]
+  },
+  "howToBook": [
+    "Book on the official E-Land Cruise booking page or on an international travel site, choosing the cruise, date, time and number of people. The official online price is KRW 1,000–2,000 below the list price.",
+    "Same-day bookings cannot be cancelled or changed. Bookings made on the official site cannot be changed online; call the customer centre (02-6291-6900).",
+    "On the day, go to the Yeouido pier ticket office, fill in the boarding declaration (foreign visitors show a passport) and collect your paper ticket. Then go to the terminal you are told and board from 10 minutes before departure.",
+    "Compare the GetYourGuide products below if you want a cruise as part of a guided evening."
+  ],
+  "onsite": {
+    "text": "The Yeouido pier ticket office (10:00–22:00) sells every cruise on the day. The official online price is KRW 1,000–2,000 cheaper and weekend evenings are busy, so booking ahead is better. Even with a booking you still fill in the boarding form and swap it for a paper ticket at the office.",
+    "compare": [
+      ["Official online booking", "KRW 1,000–2,000 below list price · same-day bookings cannot be cancelled"],
+      ["Yeouido ticket office", "On-site tickets · 10:00–22:00"],
+      ["Jamsil pier", "April–October 2026 only"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "schedule",
+      "label": "SCHEDULE",
+      "h2": "Han River cruise timetable (Yeouido)",
+      "paras": [
+        "This is the November 2026 Yeouido timetable from the official schedule page. Times change by date, so check again on the booking screen. In December the Moonlight Music Cruise leaves at 19:30, the Starlight Cruise at 21:00 and the Saturday Fireworks Music Cruise at 19:30. Since October all Hangang Tour Cruises head downstream towards Seogang Bridge."
+      ],
+      "table": [
+        ["Hangang Tour Cruise", "Weekdays 14:00 · 15:00 · 16:00 / Sat–Sun 11:00 · 13:00 · 14:00 · 15:00 · 16:00"],
+        ["Sunset Cruise", "17:00 (extra 18:00 on Saturdays)"],
+        ["Moonlight Music Cruise", "19:00 · 20:30 (Sat 19:00) · Dec 19:30"],
+        ["Fireworks Music Cruise", "Sat 20:30 · Dec Sat 19:30"],
+        ["Starlight Cruise", "22:00 · Dec 21:00"],
+        ["Dinner Cruise", "Sunset dinner 16:50 · Moonlight dinner 19:30 · Fireworks dinner Sat 19:30 (set dates)"]
+      ]
+    },
+    {
+      "id": "boarding",
+      "label": "BOARDING",
+      "h2": "Boarding steps and what to bring",
+      "paras": [
+        "At the ticket office fill in the boarding declaration (ID for every adult; passport for foreign visitors), collect the paper ticket, then go to the terminal you are told (Terminal 1 or 2) and board from 10 minutes before departure.",
+        "Minors with a guardian need no ID. Minors aged 14 and over travelling without an adult need ID showing their date of birth, such as a student card or passport, and children under 14 cannot board without a guardian.",
+        "Seagull feeding is possible on fine days. Buy the feed (dried anchovies) at the shop on board; giving snacks such as shrimp crackers is banned. The cabin is heated in winter, but it is cold on deck, so bring a warm coat or hand warmers."
+      ]
+    },
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "Getting to Yeouido pier and parking",
+      "paras": [
+        "The E-Land Cruise Yeouido pier is in Yeouido Hangang Park (280 Yeouidong-ro, Yeongdeungpo-gu, Seoul)."
+      ],
+      "table": [
+        ["Subway", "Yeouinaru Station (Line 5) exit 3, 10 min walk"],
+        ["Bus", "'Yeouido Middle School' stop, 5 min walk (buses 5618, 5633, 5634, 7611, 261)"],
+        ["Parking", "Yeouido Parking Lot 1 · free if you write your car number on the boarding form"],
+        ["Ticket office", "10:00–22:00 · 02-6291-6900 (phone 11:00–19:00)"]
+      ]
+    }
+  ],
+  "busTip": "The Yeouido cruise pier is off the Seoul City Tour Bus route, about 5.5 km even from the nearest stop, 'N Seoul Tower'. The last day bus leaves Gwanghwamun at 16:50 and returns at 18:20. After the bus, take Line 5 from Gwanghwamun Station straight to Yeouinaru Station (no transfer) for an evening Moonlight Music or Starlight cruise. The bus night course (19:00) clashes with the evening cruises, so do it on another day.",
+  "gygPicks": [
+    "Seoul: Han River Night Picnic & Games with Cruise",
+    "Seoul: Han River Rainbow Boat Group Tour",
+    "Seoul Han River Night Ferry: 63 Building & Gwangjang Market",
+    "Seoul: Han River Rainbow Bridge Yacht Group Tour"
+  ],
+  "topics": [
+    {
+      "h3": "How to book a Han River cruise",
+      "a": "Book on the official booking page or an international travel site, then swap for a paper ticket at the pier with your passport.",
+      "anchor": "booking",
+      "label": "How to book"
+    },
+    {
+      "h3": "Han River cruise prices",
+      "a": "Hangang Tour KRW 19,900 (KRW 18,900 online), Sunset and Starlight KRW 25,900, Moonlight Music KRW 32,900, Fireworks Music KRW 47,900.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "December timetable",
+      "a": "Moonlight Music 19:30, Starlight 21:00 and the Saturday Fireworks Music Cruise 19:30, all from Yeouido.",
+      "anchor": "schedule",
+      "label": "See timetable"
+    },
+    {
+      "h3": "Passport and boarding",
+      "a": "Foreign adults show a passport when filling in the boarding form. Boarding starts 10 minutes before departure.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Yeouido cruise pier",
+      "a": "A 10-minute walk from Yeouinaru Station (Line 5) exit 3. Parking Lot 1 is free for passengers.",
+      "anchor": "access",
+      "label": "Getting there"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is a Han River cruise?",
+      "a": "With E-Land Cruise the daytime Hangang Tour Cruise is cheapest at KRW 19,900 (KRW 18,900 online). Sunset and Starlight cost KRW 25,900, Moonlight Music KRW 32,900 and the Saturday Fireworks Music Cruise KRW 47,900."
+    },
+    {
+      "q": "Can foreigners book online?",
+      "a": "Yes, through the official booking page or international travel sites that sell E-Land Cruise tickets in English or Japanese. We could not confirm that the official page takes foreign cards, so a travel site may be easier."
+    },
+    {
+      "q": "Do I need my passport?",
+      "a": "Yes. Every adult shows ID when filling in the boarding form, and foreign visitors show a passport. Minors with a guardian need no ID."
+    },
+    {
+      "q": "Does the cruise leave from Jamsil now?",
+      "a": "No. Jamsil pier runs only from April to October 2026. Yeouido pier runs all year."
+    },
+    {
+      "q": "When is the fireworks cruise?",
+      "a": "Every Saturday from November. In December the Fireworks Music Cruise leaves at 19:30."
+    },
+    {
+      "q": "What if I am late?",
+      "a": "Boarding starts 10 minutes before departure. If you miss it because of traffic or parking, there is no cancellation, refund or exchange."
+    },
+    {
+      "q": "Can I get there on the city tour bus?",
+      "a": "No. The Seoul City Tour Bus does not go to Yeouido. From Gwanghwamun Station, where the bus starts, Line 5 runs straight to Yeouinaru Station."
+    }
+  ],
+  "h2": {
+    "price": "Han River cruise prices (official)",
+    "booking": "How to book a Han River cruise",
+    "onsite": "Buying at the pier",
+    "topics": "Han River cruise quick answers",
+    "faq": "Han River cruise FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Han River cruise (E-Land Cruise) booking, prices and timetable",
+      "title": "Han River\nCruise",
+      "sub": "Booking · prices · timetable"
+    }
+  },
+  "asideNote": "Hangang Tour KRW 18,900 online · Yeouido all year · Saturday fireworks"
+}

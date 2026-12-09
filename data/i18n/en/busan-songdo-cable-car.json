@@ -1,0 +1,249 @@
+{
+  "kind": "spot",
+  "keyword": "Songdo Cable Car Busan",
+  "city": "Busan",
+  "verified": "2026-12-09",
+  "title": "Songdo Marine Cable Car Busan 2026: Prices, Hours, Crystal Cabin",
+  "description": "Songdo Marine Cable Car, Dec 2026: round trip KRW 19,000 or KRW 24,000 with a glass floor, winter hours 09:00–20:00, tickets and Visit Busan Pass.",
+  "h1Sub": "Prices, tickets and opening hours",
+  "lead": "The Songdo Marine Cable Car, officially Busan Air Cruise, crosses 1.62 km of sea from Songdo Beach to Amnam Park at up to 86 m above the water. A standard Air Cruise round trip is KRW 19,000 and the glass-floor Crystal Cruise is KRW 24,000. Just buy at the ticket office: official online tickets only work from the day after you buy them.",
+  "booking": {
+    "label": "See Busan tours on GetYourGuide"
+  },
+  "aka": [
+    "Busan Air Cruise",
+    "Songdo Marine Cable Car",
+    "Songdo Sea Cable Car",
+    "Busan cable car",
+    "Songdo Crystal Cruise"
+  ],
+  "summary": [
+    ["Air Cruise (standard cabin)", "Adult round trip KRW 19,000 · one way KRW 15,000 / child KRW 14,000 · KRW 12,000"],
+    ["Crystal Cruise (glass floor)", "Adult round trip KRW 24,000 · one way KRW 19,000 / child KRW 18,000 · KRW 15,000"],
+    ["Hours (Dec–Feb)", "09:00–20:00 · last tickets 19:30"],
+    ["Tickets", "Ticket office every day · official online tickets valid from the next day only"],
+    ["Time needed", "Round trip about 15–20 min · 60–90 min with Songdo Sky Park (official estimate)"],
+    ["Stations", "Songdo Base Station (Songdo Beach) ↔ Songdo Sky Park (Amnam Park)"],
+    ["Foreign visitors", "No tourist rate · Crystal round trip free with the Visit Busan Pass"]
+  ],
+  "tickets": [
+    {
+      "name": "Air Cruise round trip",
+      "validity": "Same day",
+      "price": "KRW 19,000 (child KRW 14,000)",
+      "includes": [
+        "Standard cabin · up to 8 people, shared",
+        "Get off on the other side and ride back"
+      ],
+      "for": "Most visitors"
+    },
+    {
+      "name": "Air Cruise one way",
+      "validity": "1 ride, same day",
+      "price": "KRW 15,000 (child KRW 12,000)",
+      "includes": [
+        "Board only at the station where you bought it"
+      ],
+      "for": "Walking one way"
+    },
+    {
+      "name": "Crystal Cruise round trip",
+      "validity": "Same day",
+      "price": "KRW 24,000 (child KRW 18,000)",
+      "includes": [
+        "Cabin with a see-through floor",
+        "Up to 8 people, shared"
+      ],
+      "for": "Looking straight down at the sea"
+    },
+    {
+      "name": "Crystal Cruise one way",
+      "validity": "1 ride, same day",
+      "price": "KRW 19,000 (child KRW 15,000)",
+      "includes": [
+        "Board only at the station where you bought it"
+      ],
+      "for": "Crossing once"
+    },
+    {
+      "name": "Unlimited day pass (weekdays only)",
+      "validity": "Same day",
+      "price": "KRW 35,000 (child KRW 30,000)",
+      "includes": [
+        "Unlimited rides in either cabin type",
+        "Not sold on weekends or holidays"
+      ],
+      "for": "Riding several times"
+    },
+    {
+      "name": "Speedy Cruise",
+      "validity": "1 ride",
+      "price": "KRW 55,000 Crystal (KRW 45,000 Air · per person)",
+      "includes": [
+        "Board without waiting",
+        "Same price for adults and children · shared cabin"
+      ],
+      "for": "Skipping weekend queues"
+    }
+  ],
+  "priceNote": "Fares from the official Busan Air Cruise site, re-checked on 9 December 2026. Child fares cover 36 months to elementary school age (12); adults start from middle school age. Under 36 months ride free. Senior, disability, large-family, Busan resident and other Korean welfare discounts need proof at the ticket office and cannot be combined. A private cabin for up to 8 people (Premium Cruise) is KRW 340,000 Crystal or KRW 270,000 Air. Unused tickets are refunded if the cable car stops because of bad weather.",
+  "visitor": {
+    "h2": "Songdo Cable Car for foreign visitors",
+    "paras": [
+      "The official site is in Korean only. Its English and Chinese buttons do not open translated pages, and there is no Japanese page. The front page shows the day's hours, waiting numbers and weather stops in Korean, so a browser translation tool helps.",
+      "You do not need to book. The ticket office sells tickets every day until 30 minutes before closing. The official online seller is NOL (Yanolja), and its tickets work only from the day after you buy them. Other travel platforms also sell tickets in English, so check their same-day rules before paying.",
+      "The official price list has no discount for foreign tourists. The Visit Busan Pass, sold only to non-Koreans, includes a free Crystal Cruise round trip. In December 2026 the pass cost KRW 55,000 for 24 hours or KRW 85,000 for 48 hours. A mobile pass works by showing the live QR code, not a screenshot.",
+      "With a Busan City Tour Bus ticket, up to 4 people get KRW 2,000 off each at the cable car ticket office until 31 December 2026. It cannot be combined with other discounts.",
+      "Strong wind or bad weather can pause the cable car. Check the status on the official front page before you go. On weekends and holidays you get a waiting number; Speedy Cruise (from KRW 45,000 per person) skips the queue."
+    ],
+    "table": [
+      ["English or Japanese site", "No (Korean only)"],
+      ["Booking needed", "No · buy at the ticket office"],
+      ["Official online tickets", "Valid from the next day"],
+      ["Tourist discount", "None on the official list"],
+      ["Visit Busan Pass", "Crystal Cruise round trip included"]
+    ]
+  },
+  "howToBook": [
+    "Go to the ticket office at Songdo Base Station or Songdo Sky Park. Choose Air Cruise (standard) or Crystal Cruise (glass floor), round trip or one way. A one-way ticket only works from the station where you bought it.",
+    "If you want to buy online, the official seller is NOL (Yanolja). Its tickets are valid from the next day, not the day you buy them. Ask the seller about refunds.",
+    "On weekends and holidays you get a boarding number. To skip the wait, Speedy Cruise costs KRW 45,000 (Air) or KRW 55,000 (Crystal) per person.",
+    "Show a Busan City Tour Bus ticket for KRW 2,000 off each, up to 4 people (until 31 December 2026, no combining).",
+    "Visit Busan Pass holders get a free Crystal Cruise round trip. Show the QR code on the pass's My Pass screen, or the physical card."
+  ],
+  "onsite": {
+    "text": "Tickets are always sold on site, until 30 minutes before closing (19:30 in December). Weekends and holidays bring waiting numbers, and sales may close early because of weather or crowds. The official front page shows the day's hours and waiting numbers.",
+    "compare": [
+      ["Ticket office", "Round trip from KRW 19,000 · use the same day"],
+      ["Official online (NOL)", "Valid from the next day"],
+      ["Speedy Cruise", "No wait · from KRW 45,000 per person"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Songdo Marine Cable Car opening hours",
+      "paras": [
+        "Ticket sales end 30 minutes before closing. Hours can change because of bad weather or other unavoidable reasons."
+      ],
+      "table": [
+        ["Dec, Jan, Feb", "09:00–20:00"],
+        ["Mar–Jun · Sep–Nov", "09:00–21:00"],
+        ["Jul–Aug", "09:00–22:00"],
+        ["Last tickets", "30 min before closing"]
+      ]
+    },
+    {
+      "id": "access",
+      "label": "ACCESS",
+      "h2": "Getting to the Songdo Cable Car and parking",
+      "paras": [
+        "There are two stations: Songdo Base Station on the east side of Songdo Beach (171 Songdohaebyeon-ro, Seo-gu) and Songdo Sky Park in Amnam Park on the west side (181 Amnamgongwon-ro, Seo-gu).",
+        "Namhang parking lot costs KRW 300 per 10 minutes on weekdays and KRW 500 on weekends. Cable car riders park free for 1 hour on weekdays and 2 hours on weekends and holidays (2 and 4 hours with the day pass)."
+      ],
+      "table": [
+        ["From Busan Station", "City bus 17 or 61 to Songdo Entrance (Songdo-ipgu), then a 15-min walk"],
+        ["From Busan Station", "City bus 26 to Amnam-dong Community Center, then a 10-min walk"],
+        ["Nampo Station (Line 1)", "Exit 1 or 8, then city bus 6, 26, 30 or 71"],
+        ["Jagalchi Station (Line 1)", "Exit 1, then city bus 6, 26, 30, 71, 96 or 96-1"],
+        ["From Gimhae Airport", "Light rail to Sasang, city bus 161 to Songdo Entrance, then a 15-min walk"]
+      ]
+    },
+    {
+      "id": "tips",
+      "label": "TIPS",
+      "h2": "Songdo Cable Car tips",
+      "paras": [
+        "Cabins seat 8, so you may share with other riders. Your round-trip ticket is checked again on the far side, so keep it until the end.",
+        "Pets ride free in a cage or pet stroller with the head inside. Fold strollers before boarding. Manual wheelchairs can roll on; electric wheelchairs cannot, but you can switch to a manual wheelchair from the facility.",
+        "No food on board. At Songdo Sky Park, the 3rd-floor VR Sky Swing runs on weekends and holidays 10:00–17:30 for KRW 5,000 (riders 130 cm or shorter are restricted)."
+      ]
+    }
+  ],
+  "busTip": "From the Green and Orange Line stop Songdo Beach (Cloud Trail) it is about 600 m, a 7–8 minute walk, to Songdo Base Station. The next Orange Line stop, Amnam Park (Yonggung Cloud Bridge), is about 200 m (3 minutes) from Songdo Sky Park on the far side. So get off at Songdo, ride the cable car one way across the sea, and catch the next Orange Line bus at Amnam Park without doubling back. The Orange Line runs every 80 minutes, so check the timetable first. Show your day pass (adult KRW 20,000) for KRW 2,000 off the cable car for up to 4 people, and a cable car ticket or receipt gets KRW 2,000 off the bus (until 31 December 2026).",
+  "gygPicks": [],
+  "topics": [
+    {
+      "h3": "Songdo Cable Car prices",
+      "a": "Adult round trip KRW 19,000 (Air Cruise) or KRW 24,000 (Crystal Cruise). One way is KRW 15,000 or KRW 19,000.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Do I need to book?",
+      "a": "No. Buy at the ticket office. Official online tickets only work from the next day.",
+      "anchor": "booking",
+      "label": "How to buy"
+    },
+    {
+      "h3": "Opening hours",
+      "a": "December to February 09:00–20:00, last tickets 19:30. Spring and autumn until 21:00.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "Visit Busan Pass",
+      "a": "The foreigner-only Visit Busan Pass includes a free Crystal Cruise round trip.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "City tour bus discount",
+      "a": "A Busan City Tour Bus ticket gets up to 4 people KRW 2,000 off each, until 31 December 2026.",
+      "anchor": "bus",
+      "label": "Bus tips"
+    },
+    {
+      "h3": "Getting there",
+      "a": "Bus 17, 61 or 26 from Busan Station, or a bus from Nampo or Jagalchi Station on Line 1.",
+      "anchor": "access",
+      "label": "Getting there"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between Air Cruise and Crystal Cruise?",
+      "a": "Air Cruise is the standard cabin. Crystal Cruise has a see-through floor so you look down at the sea. Adult round trips are KRW 19,000 and KRW 24,000."
+    },
+    {
+      "q": "Do I need to book ahead?",
+      "a": "No. The ticket office always sells tickets. Official online tickets can only be used from the day after purchase, so you cannot buy online and ride the same day."
+    },
+    {
+      "q": "Is there an English or Japanese website?",
+      "a": "No. The official site is in Korean only. Prices are posted in numbers, and the ticket office is the simplest way to buy."
+    },
+    {
+      "q": "Is there a discount for foreigners?",
+      "a": "Not on the official price list. The foreigner-only Visit Busan Pass includes a free Crystal Cruise round trip, and a Busan City Tour Bus ticket gives KRW 2,000 off until 31 December 2026."
+    },
+    {
+      "q": "How late can I ride?",
+      "a": "From December to February it runs 09:00–20:00, and ticket sales end at 19:30. Wind or bad weather can stop it."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "The round trip takes about 15–20 minutes. With time at Songdo Sky Park, allow about 60–90 minutes (official estimate)."
+    },
+    {
+      "q": "Can I bring a pet?",
+      "a": "Yes, free, in a cage or pet stroller with the head kept inside."
+    }
+  ],
+  "h2": {
+    "price": "Songdo Marine Cable Car prices (official)",
+    "booking": "How to buy Songdo Cable Car tickets",
+    "onsite": "Buying at the ticket office",
+    "topics": "Songdo Cable Car quick answers",
+    "faq": "Songdo Marine Cable Car FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Songdo Marine Cable Car Busan prices, tickets and opening hours",
+      "title": "Songdo\nCable Car",
+      "sub": "Prices · Tickets · Hours"
+    }
+  },
+  "asideNote": "Air round trip KRW 19,000 · Crystal KRW 24,000 · Dec–Feb until 20:00"
+}

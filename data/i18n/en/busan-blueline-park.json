@@ -1,0 +1,241 @@
+{
+  "kind": "spot",
+  "keyword": "Haeundae Blueline Park",
+  "city": "Busan",
+  "verified": "2026-12-09",
+  "title": "Blueline Park Busan 2026: Sky Capsule & Beach Train Prices, Booking",
+  "description": "Haeundae Blueline Park, Dec 2026: Beach Train from KRW 10,000, Sky Capsule KRW 50,000 per 2-seat capsule, Tuesday booking rule, foreign card tips.",
+  "h1Sub": "Beach Train, Sky Capsule, booking and hours",
+  "lead": "Haeundae Blueline Park runs along the old coastal railway east of Haeundae. The Beach Train stops at 7 stations from Mipo to Songjeong, and the small Sky Capsule rides about 30 minutes one way between Mipo and Cheongsapo. A one-way Beach Train ride is KRW 10,000 and a 2-seat Sky Capsule is KRW 50,000 per capsule. Book ahead on the official English site or an official partner, because walk-up tickets are few and sell out early.",
+  "booking": {
+    "label": "Book a Busan tour with the Sky Capsule"
+  },
+  "aka": [
+    "Blueline Park Busan",
+    "Blue Line Park",
+    "Haeundae Beach Train",
+    "Haeundae Sky Capsule",
+    "Busan Sky Capsule",
+    "Mipo Sky Capsule"
+  ],
+  "summary": [
+    ["Beach Train", "Mipo ↔ Songjeong, 7 stations · 1 ride KRW 10,000 · 2 rides KRW 14,000 · all stations KRW 16,000"],
+    ["Sky Capsule", "Mipo ↔ Cheongsapo, about 30 min one way · per capsule: 2 seats KRW 50,000 · 3 seats KRW 55,000 · 4 seats KRW 60,000"],
+    ["Package", "Sky Capsule one way + Beach Train all-station pass · from KRW 73,000 for 2"],
+    ["Hours (Nov–Feb)", "Beach Train 09:00–19:00 · Sky Capsule 08:30–18:00"],
+    ["Booking", "Official site in English · a new week opens every Tuesday 07:00, 4 weeks ahead · few walk-up tickets"],
+    ["Free", "Under 36 months (bring proof of age)"],
+    ["Foreign visitors", "No tourist discount · some foreign cards fail online · Beach Train included in the Visit Busan Pass"]
+  ],
+  "tickets": [
+    {
+      "name": "Beach Train single ride",
+      "validity": "1 ride, one way",
+      "price": "KRW 10,000 (KRW 8,000 from Cheongsapo and small stations · child KRW 7,000)",
+      "includes": [
+        "No re-boarding after you get off",
+        "Everyone must get off at the Mipo and Songjeong terminals"
+      ],
+      "for": "One direction only"
+    },
+    {
+      "name": "Beach Train 2-ride ticket",
+      "validity": "2 rides",
+      "price": "KRW 14,000 (child KRW 11,000 · senior KRW 12,000)",
+      "includes": [
+        "Use at 2 stations",
+        "Works as a round trip"
+      ],
+      "for": "Round trip"
+    },
+    {
+      "name": "Beach Train all-station ticket",
+      "validity": "Up to 7 rides",
+      "price": "KRW 16,000 (child KRW 13,000 · senior KRW 14,000)",
+      "includes": [
+        "Get on and off at every station (up to 7 times)",
+        "Works as a round trip"
+      ],
+      "for": "Stopping at Cheongsapo and Daritdol Skywalk"
+    },
+    {
+      "name": "Sky Capsule (1 capsule)",
+      "validity": "About 30 min one way",
+      "price": "2 seats KRW 50,000 (3 seats KRW 55,000 · 4 seats KRW 60,000)",
+      "includes": [
+        "Mipo ↔ Cheongsapo one way",
+        "Private capsule for your group (up to 4)"
+      ],
+      "for": "Couples and families"
+    },
+    {
+      "name": "Package (Sky Capsule one way + Beach Train all stations)",
+      "validity": "Booked date",
+      "price": "KRW 73,000 for 2 (KRW 92,000 for 3 · KRW 111,000 for 4)",
+      "includes": [
+        "1 Sky Capsule one way",
+        "Beach Train all-station ticket for each person",
+        "KRW 82,000 for 2 if bought separately"
+      ],
+      "for": "Doing both"
+    }
+  ],
+  "priceNote": "Standard fares from the official Haeundae Blueline Park site, re-checked on 9 December 2026. Sky Capsule prices are per capsule, not per person. Senior, disability, Busan resident and Haeundae resident discounts are sold only at the ticket office with photo ID. Resident fares apply to foreign nationals only with a Korean residence card (F-4, F-5 or F-6 visa). Discounts cannot be combined, and the package is already discounted.",
+  "visitor": {
+    "h2": "Blueline Park for foreign visitors",
+    "paras": [
+      "The official site has English and Chinese pages, including an English booking page. There is no Japanese page. Mobile tickets arrive by KakaoTalk or email, so enter an email address you can open on your phone. The QR code is your ticket.",
+      "Paying online with a foreign card can fail. The official FAQ says some overseas cards are not accepted after a change in card authentication. If your card is declined, buy from one of the official partner sellers listed on the site, or buy at the ticket office.",
+      "There is no discount for foreign tourists. If you arrive on a KTX-Eum train to Sin-Haeundae or Centum Station, show that train ticket at the ticket office for 10% off a same-day Beach Train ticket. It is on site only and cannot be combined with other discounts.",
+      "The Visit Busan Pass, sold only to non-Koreans, includes a Beach Train all-station ticket but not the Sky Capsule. The exchanged ticket has a set boarding time and station. In December 2026 the pass cost KRW 55,000 for 24 hours or KRW 85,000 for 48 hours.",
+      "Ticket offices and kiosks also take WeChat Pay. Lockers at Mipo, Cheongsapo and Songjeong take only KRW 1,000 notes, so carry some cash if you have luggage."
+    ],
+    "table": [
+      ["English site", "Yes, with online booking"],
+      ["Japanese site", "No"],
+      ["Foreign cards online", "Some cards are declined"],
+      ["Tourist discount", "None · KTX-Eum riders get 10% off the Beach Train on site"],
+      ["Visit Busan Pass", "Beach Train all-station ticket included · Sky Capsule not included"]
+    ]
+  },
+  "howToBook": [
+    "On the official Haeundae Blueline Park site in English, open Make a Reservation. Pick the package, Beach Train or Sky Capsule, then the date and time. Every Tuesday at 07:00 Korea time, tickets for the week four weeks ahead (Monday to Sunday) go on sale.",
+    "Enter a working phone number and email. The mobile ticket with a QR code comes by KakaoTalk or email. Your Beach Train time is the time of your first ride. Your Sky Capsule time is an entry time, not a departure time.",
+    "You cannot change the date, so cancel and book again. Full refund up to 3 days before. 20% is kept 2 days before, 30% the day before and 50% on the day before boarding. No refund after your boarding time.",
+    "If the official site rejects your card, use one of the official partner sellers listed on the site and follow its voucher rules.",
+    "To start a package at Songjeong, choose the Beach Train as your first ride."
+  ],
+  "onsite": {
+    "text": "Ticket offices sell a small number of walk-up tickets, first come, first served, and they can sell out early. Discount fares are sold on site only, so if no discount applies to you, booking ahead is safer. At Cheongsapo and the small stations you board the Beach Train in order of arrival.",
+    "compare": [
+      ["Official site", "Opens Tuesday 07:00, 4 weeks ahead · fixed time"],
+      ["Ticket office", "Limited, first come · discounts on site only"],
+      ["GetYourGuide", "Busan tours that include the Sky Capsule"]
+    ]
+  },
+  "extra": [
+    {
+      "id": "hours",
+      "label": "HOURS",
+      "h2": "Blueline Park opening hours by season",
+      "paras": [
+        "The first Beach Train runs at 09:00 and the first Sky Capsule at 08:30. The times below are when service ends. On weekends, holidays and in July and August, times can change with the crowds.",
+        "Both run in the rain but can stop in heavy rain or typhoons. For events such as the Busan Fireworks Festival, late-night service is announced on the official site."
+      ],
+      "table": [
+        ["Nov–Feb (winter)", "Beach Train 09:00–19:00 · Sky Capsule 08:30–18:00"],
+        ["Mar, Apr, Oct", "Beach Train 09:00–19:30 · Sky Capsule 08:30–18:30"],
+        ["May, Jun, Sep", "Beach Train 09:00–20:30 · Sky Capsule 08:30–19:30"],
+        ["Jul, Aug", "Beach Train 09:00–21:30 · Sky Capsule 08:30–20:30"]
+      ]
+    },
+    {
+      "id": "stations",
+      "label": "STATIONS",
+      "h2": "Beach Train and Sky Capsule stations",
+      "paras": [
+        "The Beach Train stops at 7 stations from Mipo to Songjeong. The Sky Capsule only runs between Mipo and Cheongsapo. A single-ride Beach Train ticket ends when you get off, so buy the all-station ticket if you want to stop at Cheongsapo or Daritdol Skywalk.",
+        "A capsule holds up to 4 people. A group of 5 can share a 4-seat capsule if one is a child aged 7 or under (born 2020 or later). Pets can ride in a carrier."
+      ],
+      "table": [
+        ["Mipo", "Beach Train · Sky Capsule"],
+        ["Dalmaji Tunnel", "Beach Train"],
+        ["Haewol Observatory", "Beach Train"],
+        ["Cheongsapo", "Beach Train · Sky Capsule"],
+        ["Daritdol Skywalk", "Beach Train"],
+        ["Gudeokpo", "Beach Train"],
+        ["Songjeong", "Beach Train"]
+      ]
+    }
+  ],
+  "busTip": "From the Red Line's Haeundae Beach stop it is about 1.2 km, around a 15-minute walk, to Mipo Station. Ride the Red Line past Gwangalli, Marine City and Dongbaekseom, get off at Haeundae Beach and walk over. The Red Line runs every 50 minutes, so pick a Blueline time that fits the bus. The Busan City Tour Bus runs Wednesday to Sunday.",
+  "gygPicks": [
+    "Busan: Coastal Highlights Day Tour with Sky Capsule",
+    "Busan: Haeundae Sky Capsule and Yonggungsa Temple Day Trip",
+    "Busan: Haeundae Sky Capsule Sunset and Night View Photo Tour",
+    "Busan: Small-Group Tour with Sky Capsule and Hotel Pickup"
+  ],
+  "topics": [
+    {
+      "h3": "When booking opens",
+      "a": "Every Tuesday at 07:00 Korea time, the week four weeks ahead goes on sale. You cannot change dates, only cancel and rebook.",
+      "anchor": "booking",
+      "label": "How to book"
+    },
+    {
+      "h3": "Beach Train fares",
+      "a": "KRW 10,000 one way (KRW 8,000 from Cheongsapo), KRW 14,000 for 2 rides, KRW 16,000 for all stations. A round trip needs the 2-ride ticket or more.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Sky Capsule price",
+      "a": "Priced per capsule: KRW 50,000 for 2 seats, about 30 minutes one way between Mipo and Cheongsapo.",
+      "anchor": "price",
+      "label": "See prices"
+    },
+    {
+      "h3": "Foreign cards and passes",
+      "a": "Some foreign cards fail on the official site. The official partner sellers listed on the site are the backup, and the Visit Busan Pass covers the Beach Train.",
+      "anchor": "visitor",
+      "label": "Foreign visitor tips"
+    },
+    {
+      "h3": "Winter hours",
+      "a": "November to February: Beach Train 09:00–19:00, Sky Capsule 08:30–18:00. Summer runs later.",
+      "anchor": "hours",
+      "label": "See hours"
+    },
+    {
+      "h3": "Stations",
+      "a": "Mipo, Dalmaji Tunnel, Haewol Observatory, Cheongsapo, Daritdol Skywalk, Gudeokpo and Songjeong.",
+      "anchor": "stations",
+      "label": "See stations"
+    }
+  ],
+  "faq": [
+    {
+      "q": "When can I book Blueline Park tickets?",
+      "a": "Every Tuesday at 07:00 Korea time, the official site opens the week (Monday to Sunday) four weeks ahead."
+    },
+    {
+      "q": "Can I pay with a foreign credit card?",
+      "a": "Sometimes. The official FAQ says some overseas cards are declined online. If yours fails, buy from an official partner seller listed on the site, or at the ticket office, which also takes WeChat Pay."
+    },
+    {
+      "q": "Is there a discount for foreigners?",
+      "a": "No tourist discount. Resident fares need a Korean residence card. KTX-Eum riders to Sin-Haeundae or Centum get 10% off a same-day Beach Train ticket at the ticket office."
+    },
+    {
+      "q": "Is the Sky Capsule priced per person?",
+      "a": "No. It is per capsule: KRW 50,000 for 2 seats, KRW 55,000 for 3 and KRW 60,000 for 4. Up to 4 people ride in one capsule."
+    },
+    {
+      "q": "Which Beach Train ticket do I need for a round trip?",
+      "a": "The single ride is one way with no re-boarding. For a round trip buy the 2-ride ticket (KRW 14,000) or the all-station ticket (KRW 16,000)."
+    },
+    {
+      "q": "Is it included in the Visit Busan Pass?",
+      "a": "The Beach Train all-station ticket is included, with a set boarding time and station. The Sky Capsule is not included."
+    },
+    {
+      "q": "Does it run in the rain?",
+      "a": "Yes, but it can stop in heavy rain or typhoons."
+    }
+  ],
+  "h2": {
+    "price": "Blueline Park fares (official)",
+    "booking": "How to book Haeundae Blueline Park",
+    "onsite": "Buying Blueline Park tickets on site",
+    "topics": "Blueline Park quick answers",
+    "faq": "Blueline Park FAQ"
+  },
+  "images": {
+    "main": {
+      "alt": "Haeundae Blueline Park Beach Train and Sky Capsule prices and booking",
+      "title": "Blueline Park",
+      "sub": "Beach Train · Sky Capsule · Hours"
+    }
+  },
+  "asideNote": "Beach Train KRW 10,000 · Sky Capsule KRW 50,000 for 2 · booking opens Tue 07:00"
+}

@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/gyeongju-world#article","headline":"경주월드 자유이용권 가격·할인·오후권·운영시간·가는 법 총정리 (2026년 12월)","description":"2026년 12월 기준 경주월드 자유이용권(종일권 어른 54,000원)과 오후권 가격, 외국인 30%·경로·임신부 우대, 홈페이지 회원 온라인 할인, 12월 운영시간(매일 10:00–18:00)과 눈썰매장 개장, 경주역·터미널에서 가는 버스를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/gyeongju-world","image":["https://www.citytourbus.kr/img/gyeongju-world/gyeongju-world-og.jpg","https://www.citytourbus.kr/img/gyeongju-world/gyeongju-world-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"경주 시티투어버스","item":"https://www.citytourbus.kr/gyeongju-city-tour-bus"},{"@type":"ListItem","position":3,"name":"경주월드 자유이용권","item":"https://www.citytourbus.kr/gyeongju-world"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"경주월드 자유이용권은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"종일권은 어른 54,000원, 청소년(중·고등학생) 47,000원, 어린이(36개월~초등학생) 39,000원입니다. 오후 3시부터 쓰는 오후권은 어른 39,000원입니다."}},{"@type":"Question","name":"경주월드 자유이용권을 싸게 사는 방법은?","acceptedAnswer":{"@type":"Answer","text":"공식 스마트예약에서 홈페이지 회원으로 사면 어른 34,400~40,400원입니다. 외국인은 여권 제시 시 30%, 60세 이상·임신부는 종일권 10,000원이고, 제휴카드·기간 한정 우대는 공식 사이트 ‘우대혜택’에 나옵니다."}},{"@type":"Question","name":"오후권은 몇 시부터 쓰나요?","acceptedAnswer":{"@type":"Answer","text":"12월에는 오후권을 15:00부터 씁니다. 오후권에는 우대 할인이 적용되지 않습니다."}},{"@type":"Question","name":"12월 운영시간은요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월은 주말 포함 매일 10:00–18:00입니다. 날짜별 시간과 운휴 기종은 공식 사이트 ‘운영/운휴’에서 확인하세요."}},{"@type":"Question","name":"경주역에서 어떻게 가나요?","acceptedAnswer":{"@type":"Answer","text":"경주역 정류장에서 좌석 700·710·1150번을 타고 ‘경주월드·캘리포니아비치’ 정류장에서 내리면 걸어서 약 3분입니다."}},{"@type":"Question","name":"36개월 미만 아이도 요금을 내나요?","acceptedAnswer":{"@type":"Answer","text":"36개월 미만은 증빙서류를 가져오면 무료이고, 이용 가능한 기종만 탈 수 있습니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/gyeongju-world" hreflang="en" lang="en">English</a><a href="/ja/gyeongju-world" hreflang="ja" lang="ja">日本語</a></nav></div></header>

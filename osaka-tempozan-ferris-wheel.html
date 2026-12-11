@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/osaka-tempozan-ferris-wheel#article","headline":"덴포잔 대관람차 가격·예약·운영시간·시스루 곤돌라·주유패스 총정리 (2026년 11월)","description":"2026년 11월 기준 덴포잔 대관람차 탑승 요금(1,000엔), 2026년 4월 요금 개정, 웹 사전 티켓과 현장 매표소, 평일·주말 운영시간, 약 15분 소요 시간, 바닥이 투명한 시스루 곤돌라, 오사카 주유패스 무료 이용, 가이유칸 옆 가는 법과 시티투어버스 연계를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/osaka-tempozan-ferris-wheel","image":["https://www.citytourbus.kr/img/osaka-tempozan-ferris-wheel/osaka-tempozan-ferris-wheel-og.jpg","https://www.citytourbus.kr/img/osaka-tempozan-ferris-wheel/osaka-tempozan-ferris-wheel-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"오사카 시티투어버스","item":"https://www.citytourbus.kr/osaka-city-tour-bus"},{"@type":"ListItem","position":3,"name":"덴포잔 대관람차 가격","item":"https://www.citytourbus.kr/osaka-tempozan-ferris-wheel"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"덴포잔 대관람차 가격은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 4월 1일 요금 개정 뒤 일반 요금은 1,000엔입니다(오사카 주유패스 공식 사이트 기준). 3세 이상은 요금을 냅니다."}},{"@type":"Question","name":"덴포잔 대관람차는 예약해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"예약 없이 2층 매표소에서 사서 탈 수 있습니다. 줄을 피하고 싶으면 공식 사이트가 안내하는 KKday·아소뷰 WEB 사전 티켓을 쓰면 매표소에서 줄 서지 않고 탈 수 있습니다."}},{"@type":"Question","name":"운영시간은 언제까지인가요?","acceptedAnswer":{"@type":"Answer","text":"평일 10:00–21:00, 토·일·공휴일 10:00–22:00이고 마감 15분 전에 탑승 접수가 끝납니다."}},{"@type":"Question","name":"소요 시간은 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"한 바퀴 약 15분입니다. 표 사는 줄과 탑승 대기는 시간대에 따라 따로 생각하세요."}},{"@type":"Question","name":"시스루 곤돌라는 따로 돈을 내나요?","acceptedAnswer":{"@type":"Answer","text":"60대 중 8대가 바닥까지 투명한 시스루 곤돌라입니다. 추가 요금이나 별도 줄 여부는 공식 안내로 확인하지 못했으니 매표소·승강장 안내를 따르세요."}},{"@type":"Question","name":"오사카 주유패스로 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 주유패스 무료 시설이라 1일권은 전철·버스를 이용한 날에 1회, 2일권은 기간 중 1회 무료로 탑니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

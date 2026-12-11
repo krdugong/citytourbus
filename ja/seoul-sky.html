@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/seoul-sky#article","headline":"ソウルスカイ チケット2026｜料金・営業時間・スカイブリッジ","description":"2026年12月確認。ロッテワールドタワー展望台ソウルスカイの料金（大人33,000ウォン・子ども29,000ウォン）、アクアリウムセット、12月の営業時間、外国人の買い方、スカイブリッジ冬季休業をまとめました。","inLanguage":"ja-JP","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/ja/seoul-sky","image":["https://www.citytourbus.kr/img/ja/seoul-sky-og.jpg","https://www.citytourbus.kr/img/ja/seoul-sky-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"ソウル シティツアーバス","item":"https://www.citytourbus.kr/ja/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"ソウルスカイ チケット","item":"https://www.citytourbus.kr/ja/seoul-sky"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ソウルスカイの入場料はいくら？","acceptedAnswer":{"@type":"Answer","text":"一般入場券は大人（13歳以上）33,000ウォン、子ども（36か月〜12歳）29,000ウォンです。36か月未満は保護者同伴・年齢確認書類ありで無料です。"}},{"@type":"Question","name":"外国人観光客向けの割引はありますか？","acceptedAnswer":{"@type":"Answer","text":"公式サイトには外国人料金も外国人限定割引もありません。旅行予約サイトでは外国パスポート所持者限定のチケットもあり、その場合は窓口でパスポートが必要です。"}},{"@type":"Question","name":"当日窓口でチケットを買えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。閉館1時間前まで売っているので、2026年12月は日〜木21:00、金・土22:00までに行きましょう。"}},{"@type":"Question","name":"予約サイトを日本語にするとチケットが出ません。","acceptedAnswer":{"@type":"Answer","text":"2026年12月の確認時、日本語・英語表示ではチケットが出ず、韓国語表示では出ていました。韓国語表示に切り替えるか、当日窓口で買いましょう。"}},{"@type":"Question","name":"スカイブリッジは冬も参加できますか？","acceptedAnswer":{"@type":"Answer","text":"できません。2026年11月30日から2027年2月28日まで冬季休業です。営業期間中は利用日の1か月前からオンライン予約できます。"}},{"@type":"Question","name":"ロッテワールドと同じ日に回れますか？","acceptedAnswer":{"@type":"Answer","text":"回れます。どちらも蚕室駅からすぐです。公式のセット券はソウルスカイ＋アクアリウム（大人62,000ウォン）です。"}},{"@type":"Question","name":"シティツアーバスで行けますか？","acceptedAnswer":{"@type":"Answer","text":"行けません。「東大門デザインプラザ（DDP）・東大門市場」で降り、東大門歴史文化公園駅から2号線で乗り換えなしで蚕室駅まで行けます。"}}]}]}</script>
 </head><body>

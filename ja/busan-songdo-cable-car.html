@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/busan-songdo-cable-car#article","headline":"松島海上ケーブルカー 2026｜料金・営業時間・クリスタルキャビン","description":"2026年12月確認。釜山の松島海上ケーブルカー（釜山エアクルーズ）は往復19,000ウォン、床が透明なクリスタルは24,000ウォン。冬の営業時間09:00–20:00、チケットの買い方、外国人向けの注意点をまとめました。","inLanguage":"ja-JP","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/ja/busan-songdo-cable-car","image":["https://www.citytourbus.kr/img/ja/busan-songdo-cable-car-og.jpg","https://www.citytourbus.kr/img/ja/busan-songdo-cable-car-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"釜山 シティツアーバス","item":"https://www.citytourbus.kr/ja/busan-city-tour-bus"},{"@type":"ListItem","position":3,"name":"松島海上ケーブルカー","item":"https://www.citytourbus.kr/ja/busan-songdo-cable-car"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"エアクルーズとクリスタルクルーズの違いは？","acceptedAnswer":{"@type":"Answer","text":"エアクルーズは一般キャビン、クリスタルクルーズは床が透明で真下の海が見えるキャビンです。大人往復で19,000ウォンと24,000ウォンです。"}},{"@type":"Question","name":"事前予約は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。窓口でいつでも買えます。公式オンライン券は購入の翌日から使えるもので、当日買ってすぐ乗ることはできません。"}},{"@type":"Question","name":"日本語や英語のサイトはありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。公式サイトは韓国語のみです。料金は数字で載っているので、現地の窓口で買うのがいちばん簡単です。"}},{"@type":"Question","name":"外国人向けの割引はありますか？","acceptedAnswer":{"@type":"Answer","text":"公式料金表にはありません。外国人専用のVisit Busan Passならクリスタルクルーズ往復が無料、釜山シティツアーバスの乗車券があれば2026年12月31日まで2,000ウォン引きです。"}},{"@type":"Question","name":"何時まで乗れますか？","acceptedAnswer":{"@type":"Answer","text":"12〜2月は09:00–20:00の営業で、チケット販売は19:30までです。強風や悪天候で止まることがあります。"}},{"@type":"Question","name":"どのくらい時間がかかりますか？","acceptedAnswer":{"@type":"Answer","text":"公式案内では往復約15〜20分、松島スカイパークまで見て回ると約60〜90分です。"}},{"@type":"Question","name":"ペットと一緒に乗れますか？","acceptedAnswer":{"@type":"Answer","text":"ケージやペットカートに入れて頭が出ないようにすれば、無料で一緒に乗れます。"}}]}]}</script>
 </head><body>

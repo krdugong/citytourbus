@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/osaka-universal-studios-japan#article","headline":"유니버설 스튜디오 재팬(USJ) 입장권·가격·익스프레스 패스·입장권 등록·영업시간 총정리 (2026년 11월)","description":"2026년 11월 기준 유니버설 스튜디오 재팬(USJ) 날짜별 입장권 가격(1데이 8,400엔부터), 파크 현장 매표소가 없는 이유, 익스프레스 패스, 슈퍼 닌텐도 월드 입장 정리권과 공식 앱 입장권 등록, 영업시간, JR 유니버설시티역 가는 법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/osaka-universal-studios-japan","image":["https://www.citytourbus.kr/img/osaka-universal-studios-japan/osaka-universal-studios-japan-og.jpg","https://www.citytourbus.kr/img/osaka-universal-studios-japan/osaka-universal-studios-japan-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"오사카 시티투어버스","item":"https://www.citytourbus.kr/osaka-city-tour-bus"},{"@type":"ListItem","position":3,"name":"유니버설 스튜디오 재팬 입장권","item":"https://www.citytourbus.kr/osaka-universal-studios-japan"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"유니버설 스튜디오 재팬 입장권을 현장에서 살 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"파크에서는 대면 판매를 하지 않습니다. 방문 당일에도 공식 WEB 티켓스토어에서 살 수 있지만, 날짜별 가격이 오르기 전에 미리 사 두는 편이 낫습니다."}},{"@type":"Question","name":"입장권 가격은 왜 날마다 다른가요?","acceptedAnswer":{"@type":"Answer","text":"스튜디오 패스는 방문 날짜를 지정해 사고 날짜에 따라 가격이 다릅니다. 1데이 패스는 성인 8,400엔, 어린이 5,500엔, 65세 이상 7,600엔부터입니다."}},{"@type":"Question","name":"입장권 등록은 왜 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"슈퍼 닌텐도 월드 같은 구역 입장 정리권이나 어트랙션 정리권을 공식 앱에서 받으려면 일행 전원의 입장권 QR 코드를 앱에 등록해야 합니다. 정리권은 파크에 들어간 뒤에만 받을 수 있습니다."}},{"@type":"Question","name":"익스프레스 패스만 있으면 들어갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 익스프레스 패스는 대기 시간만 줄여 주고 입장권은 따로 사야 합니다. 방문일 약 2개월 전부터 팔고 수량이 정해져 있습니다."}},{"@type":"Question","name":"날짜를 바꾸거나 취소할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"취소는 안 됩니다. WEB 티켓스토어에서 산 1데이·1.5데이·2데이·트와일라이트 패스는 구매 후부터 원래 입장일 다음 날로 세어 90일째까지 온라인으로 한 번 무료로 바꿀 수 있고, 가격이 오르면 차액을 냅니다. 익스프레스 패스는 날짜 변경이 안 됩니다."}},{"@type":"Question","name":"어린이 요금은 몇 살까지인가요?","acceptedAnswer":{"@type":"Answer","text":"4~11세가 어린이, 12세 이상이 성인이고 3세 이하는 무료입니다. 그해 4월 중학교에 입학하는 아이는 3월 31일까지 어린이 요금입니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/seoul-lotte-world#article","headline":"ロッテワールド チケット2026｜料金・アフター4・マジックパス・営業時間","description":"2026年12月確認。ロッテワールド・アドベンチャーの総合利用券（大人67,000ウォン）、アフター4（55,000ウォン）、パーク利用券、アプリ限定のマジックパス、12月の営業時間と外国人の注意点をまとめました。","inLanguage":"ja-JP","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/ja/seoul-lotte-world","image":["https://www.citytourbus.kr/img/ja/seoul-lotte-world-og.jpg","https://www.citytourbus.kr/img/ja/seoul-lotte-world-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"ソウル シティツアーバス","item":"https://www.citytourbus.kr/ja/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"ロッテワールド チケット","item":"https://www.citytourbus.kr/ja/seoul-lotte-world"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ロッテワールドの入場料はいくら？","acceptedAnswer":{"@type":"Answer","text":"総合利用券（パーク＋民俗博物館）は大人67,000ウォン、青少年（13〜18歳）58,000ウォン、子ども50,000ウォンです。パーク利用券は大人64,000ウォンです。"}},{"@type":"Question","name":"外国人観光客向けの割引はありますか？","acceptedAnswer":{"@type":"Answer","text":"公式サイトには外国人料金も外国人限定割引もありません。旅行予約サイトでは韓国以外のパスポート所持者限定の割引チケットがあり、入口でパスポートを確認されます。"}},{"@type":"Question","name":"パスポートは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"持っていきましょう。子ども・青少年・シニア料金は年齢がわかる原本の書類が必要で、公式FAQではパスポートが使えます。旅行予約サイトの外国人限定チケットでも必要です。"}},{"@type":"Question","name":"アフター4は何時から入れますか？","acceptedAnswer":{"@type":"Answer","text":"16:00から入場できます。2026年12月は日〜木21:00、金・土22:00まで開いています。"}},{"@type":"Question","name":"マジックパスはどこで買えますか？","acceptedAnswer":{"@type":"Answer","text":"ロッテワールドアプリだけです。当日8:30から販売し（Premiumは2日前から）、数量に限りがあります。入場券は別に必要です。"}},{"@type":"Question","name":"雨や雪の日も営業していますか？","acceptedAnswer":{"@type":"Answer","text":"年中無休です。屋内のアドベンチャーは天気に関係ありません。屋外のマジックアイランドは雨・風・0℃以下で一部のアトラクションが止まることがあります。"}},{"@type":"Question","name":"シティツアーバスで行けますか？","acceptedAnswer":{"@type":"Answer","text":"行けません。「東大門デザインプラザ（DDP）・東大門市場」で降り、東大門歴史文化公園駅から2号線で乗り換えなしで蚕室駅まで行けます。"}}]}]}</script>
 </head><body>

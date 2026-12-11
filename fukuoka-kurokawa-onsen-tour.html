@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/fukuoka-kurokawa-onsen-tour#article","headline":"구로카와 온천 투어·후쿠오카 고속버스 가격·입탕 데가타·겨울 주의사항 총정리 (2026년 12월)","description":"2026년 12월 기준 후쿠오카에서 구로카와 온천 가는 법(덴진·하카타 고속버스 편도 4,000엔·약 3시간·하루 3왕복·전날까지 예약), 노천탕 3곳 입탕 데가타 1,500엔, 입욕 시간 8:30~21:00, 마을 안 ATM 없음, 12~3월 눈길과 유아카리 행사, 아소산을 묶은 당일 투어를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-13","dateModified":"2026-12-03","mainEntityOfPage":"https://www.citytourbus.kr/fukuoka-kurokawa-onsen-tour","image":["https://www.citytourbus.kr/img/fukuoka-kurokawa-onsen-tour/fukuoka-kurokawa-onsen-tour-og.jpg","https://www.citytourbus.kr/img/fukuoka-kurokawa-onsen-tour/fukuoka-kurokawa-onsen-tour-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"후쿠오카 시티투어버스","item":"https://www.citytourbus.kr/fukuoka-city-tour-bus"},{"@type":"ListItem","position":3,"name":"구로카와 온천 투어","item":"https://www.citytourbus.kr/fukuoka-kurokawa-onsen-tour"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"후쿠오카에서 구로카와 온천까지 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"덴진·하카타에서 출발하는 고속버스로 약 3시간(덴진 기준 3시간 6분)입니다. 편도 4,000엔이고 하루 3왕복뿐입니다."}},{"@type":"Question","name":"구로카와 온천 고속버스는 예약해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"네. 좌석 지정 예약제라 예약 없이는 탈 수 없습니다. 탑승일 한 달 전 같은 날 8시부터 예약할 수 있고, 구로카와 출발편은 전날까지 예약해야 합니다."}},{"@type":"Question","name":"입탕 데가타는 얼마이고 어디서 사나요?","acceptedAnswer":{"@type":"Answer","text":"어른 1,500엔, 어린이 700엔입니다. 관광안내소 ‘가제노야’(9:00–17:00)나 각 료칸에서 팝니다."}},{"@type":"Question","name":"노천탕 3곳을 도는 데 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"공식 안내 기준 약 2~3시간이고, 마을 산책까지 하면 반나절입니다."}},{"@type":"Question","name":"구로카와 온천에서 카드를 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"마을 안에 ATM이 없고 가장 가까운 ATM이 차로 15분 거리라, 데가타와 입욕료용 현금을 미리 챙기세요."}},{"@type":"Question","name":"투어와 직접 가는 것 중 어느 쪽이 나은가요?","acceptedAnswer":{"@type":"Answer","text":"버스가 하루 3편뿐이라 당일치기로 아소산까지 보려면 투어(약 10시간)가 편합니다. 하룻밤 묵을 거면 고속버스로 직접 가도 됩니다."}},{"@type":"Question","name":"겨울에 가도 괜찮나요?","acceptedAnswer":{"@type":"Answer","text":"12~3월에는 눈과 노면 동결이 잦아 차로 갈 때 스노타이어나 체인이 필요합니다. 12월 19일부터는 대나무 등불 행사 ‘유아카리’가 열립니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

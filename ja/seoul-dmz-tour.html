@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/seoul-dmz-tour#article","headline":"DMZツアー 2026年版｜第3トンネル料金・パスポート・予約方法","description":"2026年12月確認の坡州DMZ平和観光（臨津閣発）。徒歩9,200ウォン・モノレール12,200ウォン、パスポート原本が必須、月曜休み、予約のコツをまとめました。","inLanguage":"ja-JP","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/ja/seoul-dmz-tour","image":["https://www.citytourbus.kr/img/ja/seoul-dmz-tour-og.jpg","https://www.citytourbus.kr/img/ja/seoul-dmz-tour-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"ソウル シティツアーバス","item":"https://www.citytourbus.kr/ja/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"DMZツアー","item":"https://www.citytourbus.kr/ja/seoul-dmz-tour"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"DMZツアーにパスポートは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"必要です。身分証の原本がないと入れません。外国人はパスポート、外国人登録証、米軍IDで、コピーやスマホの写真、期限切れのパスポートは不可です。ソウル発ツアーでも同じです。"}},{"@type":"Question","name":"外国人でもDMZ平和観光をオンライン予約できますか？","acceptedAnswer":{"@type":"Answer","text":"公式予約サイトは韓国語のみで、英語サービスは準備中です。そこで予約するか、当日に臨津閣の売り場で買えます。2027年1月分は当日券のみの販売です。"}},{"@type":"Question","name":"日本語ガイドはいますか？","acceptedAnswer":{"@type":"Answer","text":"いません。DMZ平和観光にはガイドがつかず、各スポットを自分で見学します。解説が欲しい場合はソウル発のガイド付きツアーに参加しましょう。"}},{"@type":"Question","name":"月曜日もDMZツアーはありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。坡州DMZ平和観光は毎週月曜、平日の祝日、ソルラル・秋夕の当日が休みです。"}},{"@type":"Question","name":"予約なしでも行けますか？","acceptedAnswer":{"@type":"Answer","text":"行けます。臨津閣の売り場で09:00〜14:30に当日券を先着順で販売していますが、早めに売り切れることが多いので早めに着きましょう。"}},{"@type":"Question","name":"DMZで写真は撮れますか？","acceptedAnswer":{"@type":"Answer","text":"撮れません。公式のルールでは、DMZ平和観光のコース内での写真・動画撮影（ドローンを含む）は全面禁止です。"}},{"@type":"Question","name":"ソウルから公共交通で行けますか？","acceptedAnswer":{"@type":"Answer","text":"京義・中央線で臨津江駅まで行き、臨津閣のチケット売り場まで歩いて約20分です。マウルバス058A・058Bも使えます。"}}]}]}</script>
 </head><body>

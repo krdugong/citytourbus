@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/seoul-lotte-world#article","headline":"롯데월드 자유이용권(종합이용권)·입장권 가격·After4·매직패스·운영시간 총정리 (2026년 12월)","description":"2026년 12월 인상된 롯데월드 어드벤처 종합이용권(자유이용권) 1Day 67,000원·After4 55,000원과 파크이용권 가격, 바뀐 나이 기준(어른 만 19세 이상), 매직패스 4종(54,000원부터) 앱 구매 방법, 현장 매표 마감, 12월 운영시간, 탑승예약제·재입장, 잠실역 가는 법과 시티투어버스 연계 일정을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/seoul-lotte-world","image":["https://www.citytourbus.kr/img/seoul-lotte-world/seoul-lotte-world-og.jpg","https://www.citytourbus.kr/img/seoul-lotte-world/seoul-lotte-world-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"서울 시티투어버스","item":"https://www.citytourbus.kr/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"롯데월드 자유이용권","item":"https://www.citytourbus.kr/seoul-lotte-world"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"롯데월드 자유이용권은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"공식 이름은 종합이용권이고 2026년 12월 기준 1Day 어른 67,000원, 청소년(만 13~18세) 58,000원, 어린이 50,000원입니다. 민속박물관이 빠진 파크이용권은 어른 64,000원입니다."}},{"@type":"Question","name":"롯데월드 가격이 올랐나요?","acceptedAnswer":{"@type":"Answer","text":"네. 2026년 12월 공식 사이트 기준 종합이용권 1Day 어른이 62,000원에서 67,000원으로, After4가 50,000원에서 55,000원으로 올랐습니다. 어른 기준도 만 19세 이상으로 바뀌어 만 18세는 청소년 요금을 냅니다."}},{"@type":"Question","name":"롯데월드 오후권(After4)은 몇 시부터 들어가나요?","acceptedAnswer":{"@type":"Answer","text":"After4는 오후 4시 이후 입장하는 표로, 종합이용권 After4는 어른 55,000원, 파크이용권 After4는 52,000원입니다. 12월에는 일~목 21:00, 금·토 22:00까지 엽니다."}},{"@type":"Question","name":"매직패스는 어디서 사나요?","acceptedAnswer":{"@type":"Answer","text":"롯데월드 앱에서만 팝니다. 당일 오전 8:30부터 팔고 하루 수량이 정해져 있으며, Premium은 방문 2일 전부터 미리 살 수 있습니다. 입장권은 따로 사야 합니다."}},{"@type":"Question","name":"롯데월드 탑승예약제는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"스페인해적선·후렌치레볼루션 등 4종은 어트랙션 입구 키오스크에서 예약합니다. 모바일로는 안 되고, 탑승 시간은 선착순으로 정해집니다."}},{"@type":"Question","name":"비 오는 날에도 운영하나요?","acceptedAnswer":{"@type":"Answer","text":"네. 연중무휴이고 실내 어드벤처는 날씨와 상관없습니다. 야외 매직아일랜드는 비·강풍·추위에 일부 어트랙션이 멈출 수 있습니다."}},{"@type":"Question","name":"시티투어버스로 갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 서울 시티투어버스는 잠실에 가지 않습니다. 버스 ‘동대문디자인플라자(DDP)·동대문시장’ 정류장 옆 동대문역사문화공원역에서 2호선을 타면 갈아타지 않고 잠실역까지 갑니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/seoul-lotte-world" hreflang="en" lang="en">English</a><a href="/ja/seoul-lotte-world" hreflang="ja" lang="ja">日本語</a></nav></div></header>

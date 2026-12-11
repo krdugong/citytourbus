@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/barcelona-montjuic-cable-car#article","headline":"몬주익 케이블카 예약·가격·운영시간·노선·가는 법 총정리 (2026년 12월)","description":"2026년 12월 기준 바르셀로나 몬주익 케이블카 공식 요금(왕복 성인 19€, 온라인 10% 할인 17.10€, 편도 12€), 월별 운영시간(11–2월 10:00–18:00), 파르크 몬주익·미라도르·카스텔 3개 역 노선, 푸니쿨라로 가는 법, 몬주익 성 입장료(12€)와 시티투어버스 정류장을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-13","dateModified":"2026-12-03","mainEntityOfPage":"https://www.citytourbus.kr/barcelona-montjuic-cable-car","image":["https://www.citytourbus.kr/img/barcelona-montjuic-cable-car/barcelona-montjuic-cable-car-og.jpg","https://www.citytourbus.kr/img/barcelona-montjuic-cable-car/barcelona-montjuic-cable-car-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"바르셀로나 시티투어버스","item":"https://www.citytourbus.kr/barcelona-city-tour-bus"},{"@type":"ListItem","position":3,"name":"몬주익 케이블카 예약","item":"https://www.citytourbus.kr/barcelona-montjuic-cable-car"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"몬주익 케이블카 가격은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"왕복권은 성인 19€, 어린이(4–12세) 13€입니다. 공식 온라인으로 사면 10% 할인돼 17.10€, 11.70€입니다. 편도는 성인 12€, 어린이 10€이고 4세 미만은 무료입니다."}},{"@type":"Question","name":"몬주익 케이블카는 몇 시까지 운행하나요?","acceptedAnswer":{"@type":"Answer","text":"11–2월은 10:00–18:00, 3–5월과 10월은 10:00–19:00, 6–9월은 10:00–21:00입니다. 12월 25일과 1월 1·6일은 14:30까지만 운행합니다. 마지막 탑승은 폐장 15분 전입니다."}},{"@type":"Question","name":"편도로 올라가고 걸어서 내려와도 되나요?","acceptedAnswer":{"@type":"Answer","text":"됩니다. 편도권은 이웃한 두 역 사이를 한 번 타는 표이고, 온라인에서는 팔지 않아 역 매표소에서 삽니다. 왕복권은 세 역 모두 내렸다 다시 탈 수 있습니다."}},{"@type":"Question","name":"케이블카표로 몬주익 성에 들어갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"안 됩니다. 케이블카는 성 앞까지만 데려다주고, 성 내부는 일반 12€(할인 8€)짜리 입장권을 따로 사야 합니다. 16세 미만은 무료이고, 일요일 15시 이후와 매월 첫째 일요일은 누구나 무료입니다."}},{"@type":"Question","name":"온라인으로 산 표는 언제까지 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"구매일부터 90일 안에 쓰면 됩니다. 다만 왕복권은 처음 탄 날 하루만 유효합니다."}},{"@type":"Question","name":"몬주익 케이블카 타는 곳은 어디인가요?","acceptedAnswer":{"@type":"Answer","text":"보통 몬주익 푸니쿨라 종점 옆 파르크 몬주익 역에서 탑니다. 지하철 L2·L3 파랄렐역에서 푸니쿨라로 갈아타면 되고, 시티투어버스 레드라인은 ‘몬주익 케이블카’ 정류장에 바로 섭니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

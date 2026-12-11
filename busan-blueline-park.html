@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/busan-blueline-park#article","headline":"해운대 블루라인파크 예약·해변열차·스카이캡슐 요금·운행시간 총정리 (2026년 11월)","description":"2026년 11월 기준 해운대 블루라인파크 해변열차 요금(1회 10,000원·모든역 16,000원), 스카이캡슐 2인승 50,000원과 패키지, 매주 화요일 4주 뒤 예매 오픈 규칙, 현장 발권, 동절기 운행시간, 미포·청사포·송정 정거장과 시티투어버스 정류장을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/busan-blueline-park","image":["https://www.citytourbus.kr/img/busan-blueline-park/busan-blueline-park-og.jpg","https://www.citytourbus.kr/img/busan-blueline-park/busan-blueline-park-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"부산 시티투어버스","item":"https://www.citytourbus.kr/busan-city-tour-bus"},{"@type":"ListItem","position":3,"name":"해운대 블루라인파크 예약","item":"https://www.citytourbus.kr/busan-blueline-park"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"블루라인파크 예약은 언제 열리나요?","acceptedAnswer":{"@type":"Answer","text":"매주 화요일 07:00에 4주 뒤 한 주(월~일) 표가 공식 사이트에 열립니다."}},{"@type":"Question","name":"현장에서도 표를 살 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"매표소에서 소량을 선착순으로 팔지만 일찍 매진될 수 있습니다. 경로우대·부산시민 등 할인은 현장 발권으로만 받을 수 있습니다."}},{"@type":"Question","name":"해변열차를 왕복하려면 어떤 표를 사야 하나요?","acceptedAnswer":{"@type":"Answer","text":"1회 탑승권은 편도라 내린 뒤 다시 탈 수 없습니다. 왕복하려면 2회 탑승권(14,000원)이나 모든역 탑승권(16,000원)을 사야 합니다."}},{"@type":"Question","name":"스카이캡슐 요금은 1인당인가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 캡슐 1대 요금으로 2인승 50,000원, 3인승 55,000원, 4인승 60,000원입니다. 한 대에 최대 4명이 탑니다."}},{"@type":"Question","name":"아이도 요금을 내나요?","acceptedAnswer":{"@type":"Answer","text":"36개월 미만은 해변열차와 스카이캡슐 모두 무료이고 증명서류를 챙겨야 합니다. 해변열차는 어린이 요금(1회 7,000원)이 따로 있습니다."}},{"@type":"Question","name":"비가 와도 운행하나요?","acceptedAnswer":{"@type":"Answer","text":"비가 와도 운행하지만 폭우·태풍 등 천재지변 때는 운행하지 않을 수 있습니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/busan-blueline-park" hreflang="en" lang="en">English</a><a href="/ja/busan-blueline-park" hreflang="ja" lang="ja">日本語</a></nav></div></header>

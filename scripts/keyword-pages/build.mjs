@@ -36,6 +36,15 @@ const GYG = JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_getyourguide.json')
 // "같이 많이 예약하는 것" block per city (data/keyword-pages/_together.json): this site's pages and GetYourGuide products
 // people book alongside the bus, started from the combos actually booked through the site.
 const TOGETHER = fs.existsSync(path.join(DATA_DIR, '_together.json')) ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_together.json'), 'utf8')) : { cities: {} };
+// Photos (data/photos.json, made by scripts/photos/build_photos.py): operator photos per page (City Sightseeing,
+// Big Bus Tours) and one GetYourGuide product photo per activity id, all saved under img/. They fill the photo
+// gallery under the summary and the thumbnails on product and sight cards. The site's affiliate partners allow this.
+const PHOTOS = fs.existsSync(path.join(ROOT, 'data/photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/photos.json'), 'utf8')) : { pages: {}, gyg: {} };
+const gygTid = (u) => (String(u || '').match(/-t(\d+)(?:[/?]|$)/) || [])[1];
+const gygPhoto = (u) => PHOTOS.gyg[gygTid(u)];
+const thumb = (ph) => ph ? `<img class="kw-thumb" src="${ph.src}" alt="" width="${ph.w}" height="${ph.h}" loading="lazy" decoding="async">` : '';
+// the photo that stands for a page: its own operator photo, else its booking product or top pick on GetYourGuide
+const pagePhoto = (o) => (PHOTOS.pages[o.slug] || [])[0] || gygPhoto(o.booking && o.booking.url) || (o.gygPicks || []).map(x => gygPhoto(x.u)).find(Boolean);
 const cityKeyOf = (p) => p.cityKey || p.slug.replace(/-(big-bus|city-tour-bus)$/, '');
 const gygUrl = (p) => {
   const loc = GYG.cities[cityKeyOf(p)];
@@ -192,14 +201,25 @@ function render(p, all) {
     : [`${p.city} 시티투어 버스`, `${p.city} 버스투어`, `${p.city} 2층버스 투어`, `${p.city} 홉온홉오프 버스`, `${p.city} 관광버스`, ...(p.operator === 'city-sightseeing' ? [`${p.city} City Sightseeing`] : [])]);
   sec('summary', 'SUMMARY', `${k} 한눈에 보기`, '한눈에 보기', kvTable([['다른 이름', aka.join(', ')], ...p.summary], 'kw-summary') +
     (parent ? `<p class="kw-sublink"><a href="/${parent.slug}">${esc(parent.keyword)} ${p.rideCard || p.spotCard ? '노선·가격 보기' : '전체 비교 보기'} →</a></p>` : ''));
+  // Photo gallery: operator photos first, then GetYourGuide photos of the booking product and picks (max 5).
+  const seenPh = new Set();
+  const gal = [...(PHOTOS.pages[p.slug] || []).map(x => ({ ...x, cap: x.alt })),
+    ...[[p.booking && p.booking.url, null], ...(p.gygPicks || []).map(x => [x.u, x.n])].map(([u, n]) => {
+      const ph = gygPhoto(u); if (!ph) return null;
+      const name = n || ((p.gygPicks || []).find(x => gygTid(x.u) === gygTid(u)) || {}).n || `${(p.spotCard || {}).title || k} GetYourGuide 상품`;
+      return { ...ph, cap: name, credit: 'GetYourGuide' };
+    })].filter(x => x && !seenPh.has(x.src) && seenPh.add(x.src)).slice(0, 5);
+  if (gal.length) sec('photos', 'PHOTOS', `${(p.spotCard || p.rideCard || {}).title || k} 사진으로 미리 보기`, '사진',
+    `<p>운영사와 GetYourGuide 상품 사진입니다. 출처는 사진마다 적었고, 누르면 크게 볼 수 있습니다.</p><div class="kw-gallery kw-gallery-${Math.min(gal.length, 5)}">` +
+    gal.map(x => `<figure class="kw-photo">${zoomLink(x.src, '크게 보기', `<img src="${x.src}" alt="${esc(x.cap)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async">`)}<figcaption>${esc(x.cap)} · 사진: ${esc(x.credit)}</figcaption></figure>`).join('') + `</div>`);
   // Ride pages point readers back to the city's bus page: the bus is the site's main product.
   if ((p.rideCard || p.spotCard) && parent) sec('bus', 'CITY TOUR BUS', p.spotCard ? `${parent.keyword}로 ${p.spotCard.title} 가기` : `${p.keyword}와 함께 ${parent.keyword} 타기`, p.spotCard ? '버스로 가기' : '시티투어버스',
-    `<p>${esc(p.busTip || `${p.keyword} 앞뒤로 ${parent.keyword}를 타면 ${p.city}의 다른 명소까지 하루에 이어서 돌 수 있습니다.`)}</p><div class="kw-kids"><a class="kw-kid" href="/${parent.slug}"><b>${esc(parent.keyword)}</b><span>${esc(parent.asideNote)}</span><em>노선·가격·예약 보기 →</em></a></div>`);
+    `<p>${esc(p.busTip || `${p.keyword} 앞뒤로 ${parent.keyword}를 타면 ${p.city}의 다른 명소까지 하루에 이어서 돌 수 있습니다.`)}</p><div class="kw-kids"><a class="kw-kid" href="/${parent.slug}">${thumb(pagePhoto(parent))}<b>${esc(parent.keyword)}</b><span>${esc(parent.asideNote)}</span><em>노선·가격·예약 보기 →</em></a></div>`);
   const kids = children.filter(c => !c.rideCard && !c.spotCard);
   const spots = children.filter(c => c.spotCard).sort((a, b) => (a.spotCard.order || 9) - (b.spotCard.order || 9));
   const rides = children.filter(c => c.rideCard).sort((a, b) => (a.rideCard.order || 9) - (b.rideCard.order || 9));
   if (kids.length) sec('types', 'TYPES', `${k} 종류별로 자세히 보기`, '종류별 자세히',
-    `<div class="kw-kids">${kids.map(c => `<a class="kw-kid" href="/${c.slug}"><b>${esc((c.childCard || {}).title || c.keyword)}</b><span>${esc((c.childCard || {}).desc || c.asideNote)}</span><em>노선·가격·예약 자세히 →</em></a>`).join('')}</div>`);
+    `<div class="kw-kids">${kids.map(c => `<a class="kw-kid" href="/${c.slug}">${thumb(pagePhoto(c))}<b>${esc((c.childCard || {}).title || c.keyword)}</b><span>${esc((c.childCard || {}).desc || c.asideNote)}</span><em>노선·가격·예약 자세히 →</em></a>`).join('')}</div>`);
 
   const routeNames = p.routes.map(r => `${r.name.replace(/ \(.*\)/, '')}${r.area ? `(${r.area})` : ''}`).join(', ');
   const map = routeMap(p);
@@ -215,7 +235,7 @@ function render(p, all) {
   // GetYourGuide-led sight pages (no official ticket table): the products come first, right under the summary.
   const picksSec = () => sec('picks', 'GETYOURGUIDE', `${(p.spotCard || {}).title || k} GetYourGuide 인기 상품`, '인기 상품',
     `<p>${esc(p.picksIntro || (p.tickets.length ? `공식 티켓이 매진됐거나 가이드 설명을 듣고 싶을 때 볼 만한 상품입니다. GetYourGuide에서 후기가 많은 순서로 골랐습니다.` : `GetYourGuide에서 후기가 많은 순서로 골랐습니다. 가격과 남은 시간대는 날짜를 고르면 바로 나옵니다.`))}</p><div class="kw-kids">` +
-    p.gygPicks.map(x => `<a class="kw-kid" href="${esc(`https://www.getyourguide.com${x.u}?${GYG.partner}&cmp=citytourbuskr-${p.slug}`)}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(x.n)}</b><span>★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개${x.d ? ` · ${esc(x.d)}` : ''}</span><em>GetYourGuide에서 가격 보기 →</em></a>`).join('') +
+    p.gygPicks.map(x => `<a class="kw-kid" href="${esc(`https://www.getyourguide.com${x.u}?${GYG.partner}&cmp=citytourbuskr-${p.slug}`)}" target="_blank" rel="sponsored nofollow noopener">${thumb(gygPhoto(x.u))}<b>${esc(x.n)}</b><span>★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개${x.d ? ` · ${esc(x.d)}` : ''}</span><em>GetYourGuide에서 가격 보기 →</em></a>`).join('') +
     `</div><p class="small">후기 수·평점은 ${esc(p.gygChecked || p.verified)} GetYourGuide 기준이며 GetYourGuide 링크는 제휴 링크입니다. 가격은 날짜·인원에 따라 달라 GetYourGuide 화면에서 확인하세요.</p>`);
   const hasPicks = p.gygPicks && p.gygPicks.length;
   if (!p.tickets.length && hasPicks) picksSec();
@@ -233,8 +253,8 @@ function render(p, all) {
   const ridePicks = p.parent ? [] : (RIDE_PICKS.cities[cityKeyOf(p)] || []).filter(x => !rides.some(c => c.booking && c.booking.url.includes(`-t${x.id}/`)));
   if (rides.length || ridePicks.length) sec('rides', 'RIDES', `${p.city} 시티투어버스와 함께 타볼 만한 탈것`, '이색 탈것',
     `<p>버스로 도시를 돈 날 같이 타 보기 좋은 체험입니다.${ridePicks.length ? ' GetYourGuide에서 후기가 많은 순서로 골랐습니다.' : ''}</p><div class="kw-kids">` +
-    rides.map(c => `<a class="kw-kid" href="/${c.slug}"><b>${esc(c.rideCard.title)}</b><span>${esc(c.rideCard.desc)}</span><em>가격·예약 자세히 →</em></a>`).join('') +
-    ridePicks.map(x => `<a class="kw-kid" href="${esc(`https://www.getyourguide.com/ko-kr${x.u}?${GYG.partner}&cmp=citytourbuskr-${cityKeyOf(p)}-ride`)}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(x.n)}</b><span>${esc(RIDE_PICKS.kinds[x.k] || '탈것')} · ★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개</span><em>GetYourGuide에서 보기 →</em></a>`).join('') +
+    rides.map(c => `<a class="kw-kid" href="/${c.slug}">${thumb(pagePhoto(c))}<b>${esc(c.rideCard.title)}</b><span>${esc(c.rideCard.desc)}</span><em>가격·예약 자세히 →</em></a>`).join('') +
+    ridePicks.map(x => `<a class="kw-kid" href="${esc(`https://www.getyourguide.com/ko-kr${x.u}?${GYG.partner}&cmp=citytourbuskr-${cityKeyOf(p)}-ride`)}" target="_blank" rel="sponsored nofollow noopener">${thumb(gygPhoto(x.u))}<b>${esc(x.n)}</b><span>${esc(RIDE_PICKS.kinds[x.k] || '탈것')} · ★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개</span><em>GetYourGuide에서 보기 →</em></a>`).join('') +
     `</div>${ridePicks.length ? `<p class="small">후기 수·평점은 ${esc(RIDE_PICKS.checked)} GetYourGuide 기준이며 GetYourGuide 링크는 제휴 링크입니다.</p>` : ''}`);
 
   const short = (s) => s.length > 30 ? `${s.slice(0, 29)}…` : s;
@@ -261,22 +281,22 @@ function render(p, all) {
       const o = all.find(q => q.slug === x.slug);
       if (!o || o.slug === p.slug || ownIds.has(tid(o.booking.url))) return null;
       const top = (o.gygPicks || [])[0];
-      return { href: `/${o.slug}`, ext: false, title: (o.spotCard || o.rideCard || o.childCard || {}).title || o.keyword, tag: x.tag, why: x.why,
+      return { ph: pagePhoto(o), href: `/${o.slug}`, ext: false, title: (o.spotCard || o.rideCard || o.childCard || {}).title || o.keyword, tag: x.tag, why: x.why,
         meta: [x.meta || (o.spotCard || o.rideCard || {}).desc, top ? `GetYourGuide ★ ${top.r} · 후기 ${Number(top.c).toLocaleString('en-US')}개` : ''].filter(Boolean).join(' · ') };
     }
     if (ownIds.has(tid(x.u))) return null;
-    return { href: `https://www.getyourguide.com${x.u}?${GYG.partner}&cmp=citytourbuskr-${p.slug}-together`, ext: true, title: x.n, tag: x.tag, why: x.why,
+    return { ph: gygPhoto(x.u), href: `https://www.getyourguide.com${x.u}?${GYG.partner}&cmp=citytourbuskr-${p.slug}-together`, ext: true, title: x.n, tag: x.tag, why: x.why,
       meta: `GetYourGuide ★ ${x.r} · 후기 ${Number(x.c).toLocaleString('en-US')}개${x.d ? ` · ${x.d}` : ''}` };
   }).filter(Boolean).slice(0, 4) : [];
   if (tgItems.length) sec('together', 'BOOKED TOGETHER', `${p.city}에서 같이 많이 예약하는 것`, '같이 예약',
     `<p>${esc(tg.intro)}</p><div class="kw-kids">` +
-    tgItems.map(x => `<a class="kw-kid" href="${esc(x.href)}"${x.ext ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}><small class="kw-tag">${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.why)}</span><span class="kw-meta">${esc(x.meta)}</span><em>${x.ext ? 'GetYourGuide에서 가격 보기 →' : '가격·예약 자세히 →'}</em></a>`).join('') +
+    tgItems.map(x => `<a class="kw-kid" href="${esc(x.href)}"${x.ext ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}>${thumb(x.ph)}<small class="kw-tag">${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.why)}</span><span class="kw-meta">${esc(x.meta)}</span><em>${x.ext ? 'GetYourGuide에서 가격 보기 →' : '가격·예약 자세히 →'}</em></a>`).join('') +
     `</div><p class="small">후기 수·평점은 ${esc(TOGETHER.checked)} GetYourGuide 기준이며 GetYourGuide 링크는 제휴 링크입니다.</p>`);
 
   // Sight pages of this city (Sagrada Familia, Alcázar...) right above the GetYourGuide tours button.
   if (spots.length) sec('spots', 'SIGHTS', `${k}로 가는 ${p.city} 인기 명소`, '인기 명소',
     `<p>버스 정류장에서 가까운 ${esc(p.city)} 명소의 입장권·예약 방법과 내릴 정류장을 따로 정리했습니다.</p><div class="kw-kids">` +
-    spots.map(c => `<a class="kw-kid" href="/${c.slug}"><b>${esc(c.spotCard.title)}</b><span>${esc(c.spotCard.desc)}</span><em>입장권·예약 자세히 →</em></a>`).join('') + `</div>`);
+    spots.map(c => `<a class="kw-kid" href="/${c.slug}">${thumb(pagePhoto(c))}<b>${esc(c.spotCard.title)}</b><span>${esc(c.spotCard.desc)}</span><em>입장권·예약 자세히 →</em></a>`).join('') + `</div>`);
 
   const gyg = gygUrl(p);
   if (gyg) sec('more', 'MORE', `${p.city}를 더 풍요롭게 체험하기`, '투어 더 보기',

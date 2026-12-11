@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/pattaya-sanctuary-of-truth#article","headline":"파타야 진리의 성전 입장료·입장권 예약·운영 시간·복장·한국어 가이드 (2026년 11월)","description":"2026년 11월 기준 파타야 진리의 성전 입장료(성인 THB 500, 야간 THB 700)와 키별 어린이 요금, 낮·밤 운영 시간과 표 판매 시간, 온라인 입장권 규칙, 단정한 복장·안전모 규정, 한국어 가이드 시간, 가는 법을 공식 사이트 기준으로 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/pattaya-sanctuary-of-truth","image":["https://www.citytourbus.kr/img/pattaya-sanctuary-of-truth/pattaya-sanctuary-of-truth-og.jpg","https://www.citytourbus.kr/img/pattaya-sanctuary-of-truth/pattaya-sanctuary-of-truth-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"파타야 시티투어버스","item":"https://www.citytourbus.kr/pattaya-city-tour-bus"},{"@type":"ListItem","position":3,"name":"진리의 성전 입장료","item":"https://www.citytourbus.kr/pattaya-sanctuary-of-truth"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"진리의 성전 입장료는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"성인(키 140cm 이상) 낮 THB 500, 밤 THB 700입니다. 키 110–140cm 어린이는 낮 THB 250, 밤 THB 350이고 110cm 미만은 무료입니다(공식 사이트)."}},{"@type":"Question","name":"진리의 성전 운영 시간은요?","acceptedAnswer":{"@type":"Answer","text":"매일 낮 8:00–18:00, 밤 18:20–20:30에 엽니다. 표는 낮 8:00–17:00, 밤 17:30–19:30에 팝니다."}},{"@type":"Question","name":"복장 규정이 있나요?","acceptedAnswer":{"@type":"Answer","text":"공식 안내는 단정한 복장을 요구하고, 숄과 사롱을 보증금 THB 200에 빌려줍니다. 건물 안에서는 안전모를 써야 합니다."}},{"@type":"Question","name":"현장에서 표를 살 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 현장 매표소에서 살 수 있습니다. 공식 온라인 표는 성인용만 팔고 날짜를 지정하며 환불·변경이 안 됩니다."}},{"@type":"Question","name":"한국어 가이드가 있나요?","acceptedAnswer":{"@type":"Answer","text":"공식 시간표에 한국어 가이드 투어가 있습니다. 월·수·목·토·일은 하루 6번, 화·금은 10:50·13:50·15:50에 운영하며, 시간은 바뀔 수 있으니 공식 사이트에서 확인하세요."}},{"@type":"Question","name":"얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"공식 FAQ는 2~4시간이 걸리고, 그중 가이드 설명이 45~60분이라고 안내합니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

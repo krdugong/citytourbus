@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/seoul-gyeongbokgung#article","headline":"景福宮 2026年版｜入場料・韓服で無料・観覧時間・守門将交代式","description":"2026年12月確認の景福宮ガイド。大人3,000ウォン、韓服着用で外国人も無料、冬は09:00–17:00（入場16:00まで）、火曜休み、無料の日本語解説10:00・14:30をまとめました。","inLanguage":"ja-JP","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/ja/seoul-gyeongbokgung","image":["https://www.citytourbus.kr/img/ja/seoul-gyeongbokgung-og.jpg","https://www.citytourbus.kr/img/ja/seoul-gyeongbokgung-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"ソウル シティツアーバス","item":"https://www.citytourbus.kr/ja/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"景福宮 入場料","item":"https://www.citytourbus.kr/ja/seoul-gyeongbokgung"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"景福宮の入場料はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"大人3,000ウォン、10人以上の団体は1人2,400ウォンです。外国人は満19〜64歳が大人料金です。"}},{"@type":"Question","name":"外国人も韓服を着れば無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。国籍に関係なく、韓服を着ていれば無料です。チョゴリとチマ・パジをそろえて着る必要があり、ジーンズにチョゴリだけでは無料になりません。"}},{"@type":"Question","name":"事前にネット予約が必要ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。当日、宮殿のチケット売り場か券売機で買えます。事前予約が必要なのは夜間観覧だけで、NOLチケットで販売されます。"}},{"@type":"Question","name":"パスポートは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"大人料金で入るなら不要です。満18歳以下や満65歳以上で無料入場する場合は年齢の確認を求められることがあるので、持って行きましょう。"}},{"@type":"Question","name":"日本語の無料ガイドはありますか？","acceptedAnswer":{"@type":"Answer","text":"あります。日本語の解説は10:00と14:30に、興礼門の内側の案内室前から出発します。火曜日はありません。"}},{"@type":"Question","name":"景福宮の休みはいつですか？","acceptedAnswer":{"@type":"Answer","text":"毎週火曜日です。火曜が祝日の場合は開き、次の平日が休みになります。"}},{"@type":"Question","name":"12月に夜間観覧はありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。2026年秋の夜間観覧は10月2日に終わりました。次の日程は公式サイトで確認してください。"}}]}]}</script>
 </head><body>

@@ -1,0 +1,12 @@
+// Click-to-enlarge for route maps and photos. A figure links its picture with
+// <a class="kw-zoom" href="big.jpg" data-zoom>…</a>; without JS the link simply opens the image.
+// With JS the image opens in a full-screen viewer: tap the picture to zoom 2x (scroll to move),
+// tap outside, press Esc or the close button to leave. Labels follow <html lang>.
+export const zoomLink = (src, label, inner) =>
+  `<a class="kw-zoom" href="${src}" data-zoom aria-label="${label}">${inner}<span class="kw-zoom-tag" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>${label}</span></a>`;
+
+export const ZOOM_JS = `<script>(function(){var lb,box,im,cap;function close(){if(!lb)return;lb.hidden=true;document.documentElement.style.overflow='';im.classList.remove('z');im.style.width=''}
+function make(){var l=(document.documentElement.lang||'ko').slice(0,2),x={ko:'닫기',en:'Close',ja:'閉じる'}[l]||'Close',h={ko:'사진을 누르면 더 크게 보여요',en:'Tap the picture to zoom in',ja:'画像をタップで拡大'}[l]||'';lb=document.createElement('div');lb.className='kw-lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.innerHTML='<button type="button" class="kw-lb-x" aria-label="'+x+'">×</button><div class="kw-lb-box"><img alt=""></div><p class="kw-lb-cap"></p><p class="kw-lb-hint">'+h+'</p>';document.body.appendChild(lb);box=lb.querySelector('.kw-lb-box');im=box.querySelector('img');cap=lb.querySelector('.kw-lb-cap');
+lb.addEventListener('click',function(e){if(e.target===im){var r=im.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;im.classList.toggle('z');im.style.width=im.classList.contains('z')?Math.round(r.width*2.2)+'px':'';if(im.classList.contains('z')){box.scrollLeft=fx*im.offsetWidth-box.clientWidth/2;box.scrollTop=fy*im.offsetHeight-box.clientHeight/2}return}close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-zoom]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();if(!lb)make();var s=a.querySelector('img');im.src=a.getAttribute('href');im.alt=s?s.alt:'';cap.textContent=s?s.alt:'';im.classList.remove('z');im.style.width='';lb.hidden=false;document.documentElement.style.overflow='hidden';lb.querySelector('.kw-lb-x').focus()})})();</script>`;

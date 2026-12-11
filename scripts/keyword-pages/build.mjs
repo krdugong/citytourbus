@@ -20,6 +20,8 @@
 //   the Sagrada Familia: card in the parent's "버스로 가는 인기 명소" block; routes may be [], tickets = official admission;
 //   gygPicks?[{u,n,r,c}] = GetYourGuide products for it, checked on gygChecked; no howToRide needed; tickets may be []
 //   for a GetYourGuide-led page, which then shows the products first and no official price table). topics[].anchor may also be a /path.
+import { zoomLink, ZOOM_JS } from '../zoom.mjs';
+import { labelTables } from '../table-labels.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { TAG, ICONS, PRECONNECT, fontLinks } from '../head-bits.mjs';
@@ -103,7 +105,7 @@ function routeMap(p) {
   }
   return out;
 }
-const mapFigure = (src, alt, note = '') => `<figure class="kw-figure kw-map"><img src="${src}" alt="${esc(alt)}" width="1080" height="1080" loading="lazy" decoding="async"><figcaption>${esc(alt)} · 정류장 순서 기준 참고용${note ? ` · ${esc(note)}` : ''} · © OpenStreetMap contributors</figcaption></figure>`;
+const mapFigure = (src, alt, note = '') => `<figure class="kw-figure kw-map">${zoomLink(src, '크게 보기', `<img src="${src}" alt="${esc(alt)}" width="1080" height="1080" loading="lazy" decoding="async">`)}<figcaption>${esc(alt)} · 정류장 순서 기준 참고용${note ? ` · ${esc(note)}` : ''} · © OpenStreetMap contributors</figcaption></figure>`;
 const BRAND = { bigbus: '빅버스', 'city-sightseeing': '시티 사이트싱' };
 // the booking button says which operator it opens (빅버스 / 시티 사이트싱); other operators keep their own label
 const bookLabel = (p) => BRAND[p.operator] ? `${BRAND[p.operator]} 공식 예약하기` : p.booking.label;
@@ -368,6 +370,7 @@ ${sections.join('\n')}
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets.length ? p.tickets[0].price : `GetYourGuide 인기 상품 ${(p.gygPicks || []).length}개`)}</small></div><a class="button kw-cta" href="${esc(bookHref(p, 'sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${BRAND[p.operator] ? esc(BRAND[p.operator]) + ' 예약' : '예약하기'} →</a></div>
 <script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.kw-pick,.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();
 (function(){var b=document.getElementById('kw-share');if(!b)return;b.addEventListener('click',function(){var u=location.origin+location.pathname,t=b.getAttribute('data-title');if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){var l=b.querySelector('span'),o=l.textContent;l.textContent='링크를 복사했어요';setTimeout(function(){l.textContent=o},1800)})}})})();</script>
+${ZOOM_JS}
 </body></html>
 `;
 }
@@ -419,7 +422,7 @@ const pages = fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.json') && !f.sta
 const specs = [];
 let sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 for (const p of pages) {
-  fs.writeFileSync(path.join(ROOT, `${p.slug}.html`), render(p, pages));
+  fs.writeFileSync(path.join(ROOT, `${p.slug}.html`), labelTables(render(p, pages)));
   specs.push(...cardSpec(p));
   const loc = `${SITE}/${p.slug}`;
   const entry = `  <url><loc>${loc}</loc><lastmod>${p.updated}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>`;

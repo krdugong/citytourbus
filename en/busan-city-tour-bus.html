@@ -93,7 +93,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/en/busan-city-tour-bus#article","headline":"Busan City Tour Bus & Hop-On Hop-Off 2026: Red, Green, Orange Line Map, Timetable, Prices","description":"Busan hop-on hop-off bus (Busan City Tour Bus) guide, updated November 2026: Red Line to Haeundae, Green Line to Taejongdae and Orange Line to Gamcheon and Dadaepo, route maps, timetables, the KRW 20,000 day pass, the night bridge tour and boarding at Busan Station.","inLanguage":"en-US","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/en/busan-city-tour-bus","image":["https://www.citytourbus.kr/img/en/busan-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/en/busan-city-tour-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All cities","item":"https://www.citytourbus.kr/en"},{"@type":"ListItem","position":2,"name":"Busan City Tour Bus","item":"https://www.citytourbus.kr/en/busan-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a hop-on hop-off bus in Busan?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Busan City Tour Bus is Busan's hop-on hop-off bus: one KRW 20,000 day pass covers the Red, Green and Orange lines from Busan Station, Wednesday to Sunday."}},{"@type":"Question","name":"Does the Busan City Tour Bus run every day?","acceptedAnswer":{"@type":"Answer","text":"No. It runs Wednesday to Sunday and is closed Monday and Tuesday."}},{"@type":"Question","name":"Do I need to book the Busan City Tour Bus?","acceptedAnswer":{"@type":"Answer","text":"Not for the loop lines: board at the stop on a first-come basis. Only the night tour needs advance booking."}},{"@type":"Question","name":"Does one ticket cover all lines?","acceptedAnswer":{"@type":"Answer","text":"Yes. One day pass covers the Red, Green and Orange loop lines. The night tour and themed routes are sold separately."}},{"@type":"Question","name":"Where does the Busan City Tour Bus leave from?","acceptedAnswer":{"@type":"Answer","text":"Busan Station, opposite Starbucks on the ground floor of the Ramada Encore hotel (KTX Busan Station exit 1)."}},{"@type":"Question","name":"Is it a double-decker?","acceptedAnswer":{"@type":"Answer","text":"The Red and Green Lines use single- or double-deck buses assigned on the day; the Orange Line is single-deck only; the night tour is a double-decker."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/en"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="Main menu"><a href="/en">All cities</a><a href="/busan-city-tour-bus" hreflang="ko" lang="ko">한국어</a><a href="/ja/busan-city-tour-bus" hreflang="ja" lang="ja">日本語</a></nav></div></header>

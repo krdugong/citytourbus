@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/yeosu-city-tour-bus#article","headline":"麗水 シティツアーバス 2026年版｜ロマンバス2階建て・夜景・向日庵コースの料金と時間","description":"2026年10月確認の麗水シティツアー（ロマンバス）情報。乗り降り自由の2階建てバス昼コース（梧桐島・李舜臣広場、5,000ウォン）、2階建て夜コース、夜景コース、向日庵コース・島の橋コースの時刻と料金をまとめました。すべて麗水EXPO駅発です。","inLanguage":"ja-JP","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/ja/yeosu-city-tour-bus","image":["https://www.citytourbus.kr/img/ja/yeosu-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/ja/yeosu-city-tour-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"麗水 シティツアーバス","item":"https://www.citytourbus.kr/ja/yeosu-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"麗水シティツアーバスはどこで乗りますか？","acceptedAnswer":{"@type":"Answer","text":"すべて麗水EXPO駅発です。2階建て昼コースは梧桐島や李舜臣広場などの停留所からも乗れます。"}},{"@type":"Question","name":"2階建てバスの料金は？","acceptedAnswer":{"@type":"Answer","text":"昼コースは5,000ウォンで最大6回乗れ、夜コースは10,000ウォンです。"}},{"@type":"Question","name":"予約は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"昼コースは不要です。夜や日帰りのコースはオンライン予約が優先で、空席は現地で販売します。"}},{"@type":"Question","name":"向日庵に行くツアーはありますか？","acceptedAnswer":{"@type":"Answer","text":"はい。第1コースが10:30に麗水EXPO駅を出て梧桐島・鎮南館・向日庵を回り、17:20に戻ります。"}}]}]}</script>
 </head><body>

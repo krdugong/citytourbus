@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/seoul-everland#article","headline":"에버랜드 입장권 가격·자유이용권(종일권)·큐패스·플랜잇·운영시간·가는 법 총정리 (2026년 12월)","description":"2026년 12월 기준 에버랜드 종일권(자유이용권) 정가 55,000원과 스마트예약 12월 우대가 32,000원, 투데이큐패스·플랜잇·스마트줄서기 차이와 구매 방법, 12월 운영시간과 재입장, 기흥역 에버라인 무료 셔틀과 서울 출발 광역버스(5002·4105번 등)로 가는 법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/seoul-everland","image":["https://www.citytourbus.kr/img/seoul-everland/seoul-everland-og.jpg","https://www.citytourbus.kr/img/seoul-everland/seoul-everland-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"서울 시티투어버스","item":"https://www.citytourbus.kr/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"에버랜드 입장권","item":"https://www.citytourbus.kr/seoul-everland"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"에버랜드 자유이용권은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"공식 이름은 종일권이고 정가가 달마다 다릅니다. 2026년 12월부터 2월까지 대인·청소년 55,000원, 소인·경로 45,000원입니다. 스마트예약에는 12월 대인 32,000원 우대 상품도 있습니다(본인 인증 회원 전용)."}},{"@type":"Question","name":"12월에도 오후권이나 야간권이 있나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월 공식 스마트예약에는 오후권·야간권이 없습니다. 대신 종일권 정가가 55,000원으로 내려갔고, 대인 32,000원 우대 종일권이 있습니다."}},{"@type":"Question","name":"에버랜드 큐패스는 어떻게 사나요?","acceptedAnswer":{"@type":"Answer","text":"투데이큐패스는 입장 후 앱에 티켓을 등록하면 앱 홈 배너로 삽니다. 미리 사 두고 싶다면 스마트예약의 플랜잇(Plan-it 3 32,000원부터, 입장권 별도)을 방문 7일 전부터 전날까지 예약합니다."}},{"@type":"Question","name":"스마트줄서기는 입장 전에 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 파크에 들어간 뒤에만 앱에서 할 수 있습니다. A·B그룹마다 1개씩 걸어 둘 수 있습니다."}},{"@type":"Question","name":"서울에서 가는 에버랜드 셔틀버스가 있나요?","acceptedAnswer":{"@type":"Answer","text":"에버랜드가 직접 운행하는 서울 출발 셔틀은 없습니다. 지하철(기흥역 → 에버라인 → 무료 셔틀)이나 5002·4105·5700번 같은 버스를 이용하고, 여행사 셔틀은 해당 회사에 문의하세요."}},{"@type":"Question","name":"나갔다가 다시 들어올 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"출구 직원에게 말하면 손등에 재입장 도장을 찍어 주고, 당일 운영시간 안에 다시 들어올 수 있습니다."}},{"@type":"Question","name":"시티투어버스로 갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 에버랜드는 용인에 있어 서울 시티투어버스가 가지 않습니다. 버스 관광과는 다른 날로 잡으세요."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/seoul-everland" hreflang="en" lang="en">English</a><a href="/ja/seoul-everland" hreflang="ja" lang="ja">日本語</a></nav></div></header>

@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/seoul-nami-island#article","headline":"남이섬 입장료·입장권·배 시간·가는 법(ITX·셔틀버스) 총정리 (2026년 11월)","description":"2026년 11월 기준 남이섬 입장료(왕복 배 포함 일반 19,000원), 모터보트 입도 요금, 선박 운항 시간(첫배·막배), 가평역까지 ITX-청춘·경춘선 가는 법, 홍대·명동·동대문 출발 셔틀버스와 서울 출발 GetYourGuide 투어를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/seoul-nami-island","image":["https://www.citytourbus.kr/img/seoul-nami-island/seoul-nami-island-og.jpg","https://www.citytourbus.kr/img/seoul-nami-island/seoul-nami-island-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"서울 시티투어버스","item":"https://www.citytourbus.kr/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"남이섬 입장료","item":"https://www.citytourbus.kr/seoul-nami-island"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"남이섬 입장료에 배 값이 포함돼 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 일반 19,000원에 일반선박 왕복이 들어 있습니다. 들어갈 때 모터보트를 타면 29,000원입니다."}},{"@type":"Question","name":"남이섬 배 시간은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"들어가는 배는 08:00–21:00, 나오는 막배는 21:05입니다. 2026년은 11월 22일까지 첫배가 07:30이고 금·토·일·공휴일 막배가 21:30입니다."}},{"@type":"Question","name":"남이섬은 쉬는 날이 있나요?","acceptedAnswer":{"@type":"Answer","text":"공식 사이트는 1년 365일 입장할 수 있다고 안내합니다. 다만 배 시간은 날씨와 현장 상황에 따라 바뀔 수 있습니다."}},{"@type":"Question","name":"서울에서 대중교통으로 어떻게 가나요?","acceptedAnswer":{"@type":"Answer","text":"ITX-청춘(용산 약 60분, 청량리 약 42분)이나 경춘선 전철로 가평역에 내린 뒤, 10-4번 버스·택시로 약 5분 또는 걸어서 약 20분이면 남이섬 선착장입니다."}},{"@type":"Question","name":"서울에서 바로 가는 셔틀버스가 있나요?","acceptedAnswer":{"@type":"Answer","text":"케이투어스토리 셔틀이 매일 왕복합니다. 홍대입구역 9:00, 명동 9:40, 동대문역사문화공원역 9:50에 출발하고 남이섬에서 16:30에 돌아옵니다. 미리 예약해야 합니다."}},{"@type":"Question","name":"아이 입장료는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"36개월~초등학생은 13,000원(특별우대), 중·고등학생은 16,000원입니다. 보호자와 함께 온 36개월 미만은 무료이고 증빙서류를 챙겨야 합니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/seoul-nami-island" hreflang="en" lang="en">English</a><a href="/ja/seoul-nami-island" hreflang="ja" lang="ja">日本語</a></nav></div></header>

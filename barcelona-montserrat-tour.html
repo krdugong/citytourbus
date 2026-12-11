@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/barcelona-montserrat-tour#article","headline":"몬세라트 투어·가는 법·트랜스 몬세라트 티켓·검은 성모 입장 총정리 (2026년 11월)","description":"2026년 11월 기준 바르셀로나에서 몬세라트 가는 법(FGC R5 + 톱니바퀴 열차·케이블카), 공식 묶음권 트랜스 몬세라트 €50, 바실리카·검은 성모 입장료, 소년합창단 시간, 바르셀로나 출발 몬세라트 투어를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/barcelona-montserrat-tour","image":["https://www.citytourbus.kr/img/barcelona-montserrat-tour/barcelona-montserrat-tour-og.jpg","https://www.citytourbus.kr/img/barcelona-montserrat-tour/barcelona-montserrat-tour-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"바르셀로나 시티투어버스","item":"https://www.citytourbus.kr/barcelona-city-tour-bus"},{"@type":"ListItem","position":3,"name":"몬세라트 투어","item":"https://www.citytourbus.kr/barcelona-montserrat-tour"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"몬세라트는 투어로 가야 하나요, 혼자 가도 되나요?","acceptedAnswer":{"@type":"Answer","text":"혼자 가도 됩니다. FGC R5 기차 + 톱니바퀴 열차(또는 케이블카)를 묶은 트랜스 몬세라트(€50)로 갈 수 있습니다. 다만 당일 아침 실물 교환과 갈아타기가 필요해서, 처음이라면 바르셀로나 출발 투어가 편합니다."}},{"@type":"Question","name":"트랜스 몬세라트는 어디서 교환하나요?","acceptedAnswer":{"@type":"Answer","text":"여행 당일 FGC 에스파냐 광장역의 몬세라트 안내 창구에서 8:00–14:00 사이에 바꿔야 합니다. 이 시간 밖에는 교환이 안 됩니다."}},{"@type":"Question","name":"바실리카(성당) 입장이 유료인가요?","acceptedAnswer":{"@type":"Answer","text":"2023년 5월부터 카탈루냐·스페인·EU 주민이 아닌 관광객은 유료(온라인 €9, 현장 €10)입니다. 트랜스 몬세라트에는 바실리카와 검은 성모 입장이 포함됩니다."}},{"@type":"Question","name":"소년합창단 노래는 언제 들을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"에스콜라니아는 월~금 13:00에 노래합니다. 트랜스 몬세라트에는 포함되지 않아 따로 예약해야 합니다(온라인 €12)."}},{"@type":"Question","name":"톱니바퀴 열차와 케이블카 중 뭐가 나은가요?","acceptedAnswer":{"@type":"Answer","text":"공식 안내 기준 바르셀로나에서 편도로 케이블카 경유가 약 1시간 10분, 톱니바퀴 열차 경유가 약 1시간 30분입니다. 가격은 트랜스 몬세라트 기준 둘 다 €50입니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

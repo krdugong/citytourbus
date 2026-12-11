@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/dubrovnik-city-tour-bus#article","headline":"두브로브니크 시티투어버스 파노라마 투어 시간·탑승 위치·가격 (2026년)","description":"2026년 11월 기준 두브로브니크 시티투어버스(City Sightseeing 파노라마 버스 투어) 하루 2회 출발(13:00·15:00), 필레 게이트 출발과 그루즈 크루즈 항구 탑승, 오르술라 공원 사진 정차, 왕좌의 게임 투어 결합 가격, 예약 방법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/dubrovnik-city-tour-bus","image":["https://www.citytourbus.kr/img/dubrovnik-city-tour-bus/dubrovnik-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/dubrovnik-city-tour-bus/dubrovnik-city-tour-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"두브로브니크 시티투어버스","item":"https://www.citytourbus.kr/dubrovnik-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"자유롭게 타고 내릴 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 파노라마 투어라 오르술라 공원 15분 사진 정차 외에는 좌석에서 관람합니다."}},{"@type":"Question","name":"몇 시에 출발하나요?","acceptedAnswer":{"@type":"Answer","text":"매일 13:00과 15:00 두 번 출발합니다."}},{"@type":"Question","name":"크루즈 승객도 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"그루즈 크루즈 항구에서 좌석이 남아 있으면 탈 수 있습니다."}},{"@type":"Question","name":"명소 입장료가 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"투어 중 보이는 일부 명소와 활동은 별도 입장료가 필요할 수 있습니다."}},{"@type":"Question","name":"CJTRAVEL10 할인코드가 두브로브니크에도 되나요?","acceptedAnswer":{"@type":"Answer","text":"CITYTOURBUS 전용 City Sightseeing 코드입니다. 두브로브니크 적용 가능 여부는 꼭 홈페이지에서 확인하세요."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/johannesburg-city-tour-bus#article","headline":"요하네스버그 시티투어버스 노선·아파르트헤이트 박물관·가격 총정리 (2026년)","description":"2026년 11월 기준 요하네스버그 시티투어버스(City Sightseeing 2층버스) 레드 투어 정류장 12곳, 09:00–15:00 40분 간격, 1일권 가격, 로즈뱅크 출발과 무료 호텔 셔틀, 컨스티튜션 힐·아파르트헤이트 박물관 정류장, 예약과 타는법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/johannesburg-city-tour-bus","image":["https://www.citytourbus.kr/img/johannesburg-city-tour-bus/johannesburg-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/johannesburg-city-tour-bus/johannesburg-city-tour-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"요하네스버그 시티투어버스","item":"https://www.citytourbus.kr/johannesburg-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"요하네스버그 시티투어버스는 어디서 출발하나요?","acceptedAnswer":{"@type":"Answer","text":"1번 정류장은 로즈뱅크의 존 쇼핑센터 보행자 몰에 있는 매표소(옥스퍼드 로드, 햄리스 장난감 가게 옆)입니다."}},{"@type":"Question","name":"호텔 셔틀이 있나요?","acceptedAnswer":{"@type":"Answer","text":"샌튼 지역 일부 호텔에서 1번 정류장까지 가는 무료 호텔 셔틀이 있습니다. 시간표는 예약 화면 안내를 확인하세요."}},{"@type":"Question","name":"아파르트헤이트 박물관에 가나요?","acceptedAnswer":{"@type":"Answer","text":"네, 아파르트헤이트 박물관·테마파크 정류장이 있습니다. 입장료는 버스 티켓과 별도로 확인하세요."}},{"@type":"Question","name":"CJTRAVEL10 할인코드가 요하네스버그에도 되나요?","acceptedAnswer":{"@type":"Answer","text":"CITYTOURBUS 전용 City Sightseeing 코드입니다. 요하네스버그 적용 가능 여부는 꼭 홈페이지에서 확인하세요."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

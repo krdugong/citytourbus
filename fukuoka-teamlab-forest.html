@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/fukuoka-teamlab-forest#article","headline":"팀랩 포레스트 후쿠오카 예약·입장권 가격·현장구매·관람시간·가는법 총정리 (2026년 11월)","description":"2026년 11월 기준 팀랩 포레스트 후쿠오카 입장료(16세 이상 2,400엔부터), 공식 온라인 예약과 현장구매 방법, 취소·입장 시간 변경 규칙, 관람시간, BOSS E・ZO FUKUOKA 5층 위치, 도진마치역 가는법과 오픈탑버스 정류장에서 걸어가는 법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/fukuoka-teamlab-forest","image":["https://www.citytourbus.kr/img/fukuoka-teamlab-forest/fukuoka-teamlab-forest-og.jpg","https://www.citytourbus.kr/img/fukuoka-teamlab-forest/fukuoka-teamlab-forest-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"후쿠오카 시티투어버스","item":"https://www.citytourbus.kr/fukuoka-city-tour-bus"},{"@type":"ListItem","position":3,"name":"팀랩 포레스트 후쿠오카 예약","item":"https://www.citytourbus.kr/fukuoka-teamlab-forest"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"팀랩 포레스트 후쿠오카 입장료는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"16세 이상 2,400엔부터, 4~15세 1,000엔부터이고 3세 이하는 무료입니다. 성수기엔 가격이 달라질 수 있습니다."}},{"@type":"Question","name":"팀랩 포레스트 현장구매가 되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 현장 발권기에서 살 수 있습니다. 다만 미리 매진되면 현장 판매가 없어 공식 사이트는 사전 구매를 권합니다."}},{"@type":"Question","name":"예약을 취소하거나 입장 시간을 바꿀 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"구매 후에는 취소도, 입장 시간 변경도 안 됩니다. 예정에 없던 휴관 때를 빼면 환불되지 않습니다."}},{"@type":"Question","name":"관람시간은 몇 시까지인가요?","acceptedAnswer":{"@type":"Answer","text":"평일 11:00–19:00, 토·일·공휴일 10:00–19:00입니다. 돔 야간 경기·행사 일정에 따라 바뀔 수 있습니다."}},{"@type":"Question","name":"아이와 가도 되나요?","acceptedAnswer":{"@type":"Answer","text":"나이 제한은 없지만 12세 이하는 보호자와 함께 들어가야 하고 아이 3명당 보호자 1명이 있어야 합니다. 유모차는 3층 보관소에 두고 들어갑니다."}},{"@type":"Question","name":"신발 제한이 있나요?","acceptedAnswer":{"@type":"Answer","text":"하이힐·샌들·나막신으로는 운동의 숲 구역에 들어갈 수 없습니다. 4층에서 운동화를 빌릴 수 있지만 수량이 한정돼 있습니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

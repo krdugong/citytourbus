@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/seoul-sky#article","headline":"서울스카이(롯데월드타워 전망대) 입장권 가격·예매·운영시간·스카이브릿지 총정리 (2026년 11월)","description":"2026년 11월 기준 서울스카이(롯데월드타워 전망대) 입장권 대인 33,000원·소인 29,000원, 아쿠아리움 패키지와 Fast Pass, 스카이브릿지 투어 가격·나이 제한과 겨울 운휴, 11월 운영시간과 입장 마감, 온라인 예매와 현장 매표소 차이, 잠실역 출구와 시티투어버스 연계 동선을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/seoul-sky","image":["https://www.citytourbus.kr/img/seoul-sky/seoul-sky-og.jpg","https://www.citytourbus.kr/img/seoul-sky/seoul-sky-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"서울 시티투어버스","item":"https://www.citytourbus.kr/seoul-city-tour-bus"},{"@type":"ListItem","position":3,"name":"서울스카이 입장권","item":"https://www.citytourbus.kr/seoul-sky"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"서울스카이 입장권은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"일반 입장권은 대인(만 13세 이상) 33,000원, 소인(36개월~만 12세) 29,000원이고 36개월 미만은 보호자와 함께 무료입니다."}},{"@type":"Question","name":"현장에서 바로 살 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 현장 매표소에서도 팝니다. 매표와 입장은 영업 종료 1시간 전(11월 일~목 21:00, 금·토 22:00)에 마감합니다."}},{"@type":"Question","name":"Fast Pass는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"사전 예약 없이 바로 입장할 수 있는 입장권으로, 전 연령 62,000원입니다."}},{"@type":"Question","name":"스카이브릿지는 겨울에도 하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 2026년 11월 30일부터 2027년 2월 28일까지 동절기 운휴입니다. 운영 기간에는 이용일 1개월 전부터 온라인 예매가 됩니다."}},{"@type":"Question","name":"롯데월드와 같이 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"서울스카이와 롯데월드 어드벤처는 둘 다 잠실역에서 갑니다. 공식 묶음 상품은 서울스카이 + 아쿠아리움 패키지(대인 62,000원)입니다."}},{"@type":"Question","name":"시티투어버스로 갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 서울 시티투어버스는 잠실에 가지 않습니다. 버스 ‘동대문디자인플라자(DDP)·동대문시장’ 정류장 옆 동대문역사문화공원역에서 2호선을 타면 갈아타지 않고 잠실역까지 갑니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/seoul-sky" hreflang="en" lang="en">English</a><a href="/ja/seoul-sky" hreflang="ja" lang="ja">日本語</a></nav></div></header>

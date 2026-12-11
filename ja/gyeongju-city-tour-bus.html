@@ -94,6 +94,22 @@
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
 .kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
 html:lang(ja) body,html:lang(ja) body *{word-break:normal;line-break:strict;overflow-wrap:anywhere}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/ja/gyeongju-city-tour-bus#article","headline":"慶州 シティツアーバス 2026年版｜世界遺産・東海岸・夜景ツアーのコース、料金、乗車場所","description":"2026年10月確認の慶州シティツアー情報。仏国寺・石窟庵・天馬塚を回る世界遺産ツアー、東海岸ツアー、夜景ツアーの運行日・料金、慶州駅や普門湖ホテルの乗車時刻と予約方法をまとめました。","inLanguage":"ja-JP","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/ja/gyeongju-city-tour-bus","image":["https://www.citytourbus.kr/img/ja/gyeongju-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/ja/gyeongju-city-tour-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"すべての都市","item":"https://www.citytourbus.kr/ja"},{"@type":"ListItem","position":2,"name":"慶州 シティツアー","item":"https://www.citytourbus.kr/ja/gyeongju-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"慶州シティツアーは乗り降り自由ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。決まった順番で名所を回る1日1回のガイド付きツアーです。"}},{"@type":"Question","name":"日本語の解説はありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。解説は韓国語のみです。予約システムには英語表示があり、海外カードも使えます。"}},{"@type":"Question","name":"料金はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"世界遺産ツアー・東海岸ツアーは大人25,000ウォン、夜景ツアーは入場料込みで大人20,000ウォンです。"}},{"@type":"Question","name":"慶州駅から乗れますか？","acceptedAnswer":{"@type":"Answer","text":"はい。慶州駅、バスターミナル、皇理団通り、普門湖の主なホテルから乗れます。時刻はコースごとに違います。"}},{"@type":"Question","name":"日本語や英語ガイドのツアーはありますか？","acceptedAnswer":{"@type":"Answer","text":"釜山発を含む外国語ガイド付きの慶州日帰りツアーは、下のGetYourGuideリンクから探せます。"}}]}]}</script>
 </head><body>

@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/busan-songdo-cable-car#article","headline":"부산 송도 케이블카 가격·예약·운영시간·크리스탈 캐빈·할인 총정리 (2026년 12월)","description":"2026년 12월 기준 송도해상케이블카(부산에어크루즈) 에어크루즈·크리스탈크루즈 왕복·편도 요금, 평일 자유이용권, 현장 발권과 온라인 예매(다음 날부터 사용), 12~2월 운영시간 09:00–20:00(발권 마감 19:30), 시티투어버스 2,000원 할인과 정류장을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-12-09","mainEntityOfPage":"https://www.citytourbus.kr/busan-songdo-cable-car","image":["https://www.citytourbus.kr/img/busan-songdo-cable-car/busan-songdo-cable-car-og.jpg","https://www.citytourbus.kr/img/busan-songdo-cable-car/busan-songdo-cable-car-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"부산 시티투어버스","item":"https://www.citytourbus.kr/busan-city-tour-bus"},{"@type":"ListItem","position":3,"name":"부산 송도 케이블카","item":"https://www.citytourbus.kr/busan-songdo-cable-car"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"에어크루즈와 크리스탈크루즈는 뭐가 다른가요?","acceptedAnswer":{"@type":"Answer","text":"에어크루즈는 일반 캐빈, 크리스탈크루즈는 바닥이 투명해 바다가 내려다보이는 캐빈입니다. 대인 왕복 기준 19,000원과 24,000원입니다."}},{"@type":"Question","name":"꼭 예약해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 현장 발권이 늘 됩니다. 공식 온라인 예매표는 산 다음 날부터 쓸 수 있어 당일에 사서 바로 탈 수는 없습니다."}},{"@type":"Question","name":"몇 시까지 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"12~2월은 09:00–20:00 운영이고 발권은 30분 전(19:30)에 끝납니다. 3월부터는 21:00까지입니다."}},{"@type":"Question","name":"할인받는 방법이 있나요?","acceptedAnswer":{"@type":"Answer","text":"부산시티투어버스 탑승권을 보여주면 4명까지 2,000원 할인(2026년 12월 31일까지)됩니다. 경로·장애인·다자녀·부산시민 등 우대 할인도 있으니 대상과 할인 폭은 공식 사이트에서 확인하세요. 중복 할인은 안 됩니다."}},{"@type":"Question","name":"케이블카 타는 데 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"공식 안내 기준 왕복 약 15~20분이고, 송도스카이파크 시설까지 둘러보면 약 60~90분입니다."}},{"@type":"Question","name":"반려동물과 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"케이지나 유모차에 넣어 머리가 나오지 않게 하면 무료로 함께 탈 수 있습니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/busan-songdo-cable-car" hreflang="en" lang="en">English</a><a href="/ja/busan-songdo-cable-car" hreflang="ja" lang="ja">日本語</a></nav></div></header>

@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/osaka-dotonbori-cruise#article","headline":"도톤보리 리버크루즈(톤보리 리버크루즈) 가격·예약·시간·매표소·타는 곳 총정리 (2026년 11월)","description":"2026년 11월 기준 도톤보리 리버크루즈(톤보리 리버크루즈) 요금(성인 2,000엔), 11:00~21:00 매시 00·30분 출항 시간, 3개월 전부터 여는 공식 WEB 티켓 예약, 다자에몬바시 선착장 매표소 당일권, 주유패스 이용 방법과 원더크루즈 차이를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/osaka-dotonbori-cruise","image":["https://www.citytourbus.kr/img/osaka-dotonbori-cruise/osaka-dotonbori-cruise-og.jpg","https://www.citytourbus.kr/img/osaka-dotonbori-cruise/osaka-dotonbori-cruise-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"오사카 시티투어버스","item":"https://www.citytourbus.kr/osaka-city-tour-bus"},{"@type":"ListItem","position":3,"name":"도톤보리 리버크루즈 예약","item":"https://www.citytourbus.kr/osaka-dotonbori-cruise"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"도톤보리 리버크루즈 가격은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"성인 2,000엔, 학생(중학생 이상, 학생증 필요) 1,000엔, 초등학생 500엔입니다. 미취학 아동은 성인 1명당 1명까지 무릎에 앉으면 무료입니다."}},{"@type":"Question","name":"몇 시에 출항하나요?","acceptedAnswer":{"@type":"Answer","text":"11:00부터 21:00까지 매시 00분과 30분에 출항하고, 한 번 타면 약 20분입니다. 날씨나 하천 사정으로 시간이 바뀌거나 운휴할 수 있습니다."}},{"@type":"Question","name":"매표소와 타는 곳은 어디인가요?","acceptedAnswer":{"@type":"Answer","text":"다자에몬바시(太左衛門橋) 선착장입니다. 돈키호테 도톤보리점 1층 앞, 톤보리 리버워크 북쪽 강변에 매표소와 승선장이 있습니다."}},{"@type":"Question","name":"예약 없이 현장에서 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 매표소가 첫 출항 1시간 전에 열고 시간 지정 당일권을 팝니다. 다만 편마다 정원이 차면 마감되고, 저녁 편이 먼저 매진되는 편입니다."}},{"@type":"Question","name":"주유패스로 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"오사카 주유패스 이용 시설이라 추가 요금이 없습니다. 탑승 당일 매표소에서 시간 지정 승선권으로 바꿔야 하고, 승선권에 적힌 편만 탈 수 있습니다."}},{"@type":"Question","name":"WEB 티켓은 취소할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"구매 후 변경·취소·환불이 안 됩니다. 날씨 등으로 운휴할 때만 결제 수단을 통해 환불됩니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

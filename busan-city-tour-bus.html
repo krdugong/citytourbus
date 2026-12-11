@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/busan-city-tour-bus#article","headline":"부산 시티투어버스 레드·그린·오렌지라인 노선·가격·야경투어·타는곳 총정리 (2026년 11월)","description":"2026년 11월 기준 부산 시티투어버스(부산시티투어 부티) 레드라인(해운대)·그린라인(태종대)·오렌지라인(다대포) 정류장과 시간표, 당일권 20,000원(온라인 19,000원), 야경투어, 부산역 타는곳과 예약 방법을 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-10-29","dateModified":"2026-11-06","mainEntityOfPage":"https://www.citytourbus.kr/busan-city-tour-bus","image":["https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-og.jpg","https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-main.jpg","https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-map.jpg","https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-map-red.jpg","https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-map-green.jpg","https://www.citytourbus.kr/img/busan-city-tour-bus/busan-city-tour-bus-map-orange.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"부산 시티투어버스","item":"https://www.citytourbus.kr/busan-city-tour-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"부산 시티투어버스는 매일 운행하나요?","acceptedAnswer":{"@type":"Answer","text":"수~일요일에만 운행하고 월·화요일은 쉽니다. 레드·그린라인은 50분 간격 하루 9회, 오렌지라인은 80분 간격 하루 6회 부산역에서 출발합니다."}},{"@type":"Question","name":"부산 시티투어버스 예약해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"순환노선 당일권은 예약제가 아니어서 승강장에서 선착순으로 탑니다. 온라인으로 미리 사면 5% 할인되고, 야경투어만 사전 예약제입니다."}},{"@type":"Question","name":"티켓 한 장으로 모든 노선을 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 당일권 1매로 레드·그린·오렌지라인 3개 순환노선을 모두 탈 수 있습니다. 야경투어와 테마노선은 따로 사야 합니다."}},{"@type":"Question","name":"부산 시티투어버스 타는곳은 어디인가요?","acceptedAnswer":{"@type":"Answer","text":"부산역 라마다앙코르호텔 1층 스타벅스 맞은편입니다. KTX 부산역 1층 1번 출구나 부산역 지하철 6번 출구로 나오면 됩니다."}},{"@type":"Question","name":"부산 2층버스를 탈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"레드·그린라인은 그날 상황에 따라 1층·2층 버스가 랜덤으로 배차되고, 오렌지라인은 산길 때문에 1층 버스로만 운행합니다. 야경투어는 2층 버스입니다."}},{"@type":"Question","name":"감천문화마을과 해운대를 하루에 갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"오전에 오렌지라인으로 감천문화마을을 보고 부산역으로 돌아온 뒤 레드라인을 타면 하루에 해운대까지 볼 수 있습니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a><a href="/en/busan-city-tour-bus" hreflang="en" lang="en">English</a><a href="/ja/busan-city-tour-bus" hreflang="ja" lang="ja">日本語</a></nav></div></header>

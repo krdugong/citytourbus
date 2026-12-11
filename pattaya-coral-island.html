@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/pattaya-coral-island#article","headline":"파타야 산호섬(꼬란섬) 가는 법·배 시간·페리 요금·해변·투어 총정리 (2026년 11월)","description":"2026년 11월 기준 파타야 산호섬(꼬란섬) 가는 법, 발리하이 선착장 페리 요금(편도 THB 30)과 스피드보트, 타웬행 배 시간, 타웬·사메·티엔·누안 해변, 섬 안 이동, 시티투어버스 정류장과 산호섬 투어를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/pattaya-coral-island","image":["https://www.citytourbus.kr/img/pattaya-coral-island/pattaya-coral-island-og.jpg","https://www.citytourbus.kr/img/pattaya-coral-island/pattaya-coral-island-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"파타야 시티투어버스","item":"https://www.citytourbus.kr/pattaya-city-tour-bus"},{"@type":"ListItem","position":3,"name":"파타야 산호섬","item":"https://www.citytourbus.kr/pattaya-coral-island"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"산호섬과 꼬란섬은 같은 곳인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 꼬란(เกาะล้าน)섬이 예전에 ‘산호 군도’라 불려 산호섬이라고도 부릅니다. 파타야 앞바다 약 7km에 있습니다."}},{"@type":"Question","name":"산호섬 배 시간은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"일반 페리는 발리하이 선착장에서 1시간 간격으로 다니고 약 45분 걸립니다. 태국 관광체육부 안내 기준 타웬 해변행은 8:00·9:00·11:00·13:00, 돌아오는 배는 13:00~17:00 매시이니 현장에서 막배 시간을 다시 확인하세요."}},{"@type":"Question","name":"페리와 스피드보트 중 뭘 타야 하나요?","acceptedAnswer":{"@type":"Answer","text":"일반 페리는 편도 THB 30에 약 45분, 스피드보트는 1인 THB 200–250에 15~20분입니다. 시간이 넉넉하면 페리, 반나절만 쓸 거라면 스피드보트가 낫습니다."}},{"@type":"Question","name":"산호섬은 투어로 가야 하나요?","acceptedAnswer":{"@type":"Answer","text":"혼자 페리로 가도 됩니다. 다만 호텔 픽업, 점심, 스노클링을 한 번에 해결하고 싶다면 파타야 출발 산호섬 투어가 편합니다."}},{"@type":"Question","name":"섬 안에서는 어떻게 이동하나요?","acceptedAnswer":{"@type":"Answer","text":"태국관광청 안내에 따르면 섬에는 미니버스와 오토바이 택시가 다니고, 오토바이를 빌려 직접 다닐 수도 있습니다."}},{"@type":"Question","name":"시티투어버스로 선착장에 갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 파타야 시티투어버스 레드 노선 ‘남파타야 선착장’ 정류장이 산호섬 배가 뜨는 발리하이 선착장 쪽입니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

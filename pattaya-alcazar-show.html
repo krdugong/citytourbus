@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/pattaya-alcazar-show#article","headline":"파타야 알카자쇼 시간·가격·VVIP 예약·가는 방법 (2026년 11월)","description":"2026년 11월 기준 파타야 알카자쇼 공연 시간(17:00·18:30·20:00·21:30), 공식 사이트가 파는 VVIP석(THB 1,800, 회차당 24석) 혜택, 일반석 표 사는 법, 공식 연락처, 터미널21 시티투어버스 정류장에서 가는 방법을 공식 사이트 기준으로 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-10","dateModified":"2026-11-10","mainEntityOfPage":"https://www.citytourbus.kr/pattaya-alcazar-show","image":["https://www.citytourbus.kr/img/pattaya-alcazar-show/pattaya-alcazar-show-og.jpg","https://www.citytourbus.kr/img/pattaya-alcazar-show/pattaya-alcazar-show-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"파타야 시티투어버스","item":"https://www.citytourbus.kr/pattaya-city-tour-bus"},{"@type":"ListItem","position":3,"name":"알카자쇼 가격","item":"https://www.citytourbus.kr/pattaya-alcazar-show"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"알카자쇼 시간은 언제인가요?","acceptedAnswer":{"@type":"Answer","text":"공식 사이트 예약 화면 기준 17:00, 18:30, 20:00, 21:30 하루 4회입니다."}},{"@type":"Question","name":"알카자쇼 가격(입장료)은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"공식 사이트가 파는 VVIP석은 THB 1,800입니다. 일반석·어린이 요금은 공식 사이트에 공개돼 있지 않아 전화(038-410224)나 LINE으로 확인해야 합니다."}},{"@type":"Question","name":"알카자쇼 VIP(VVIP)석은 뭐가 다른가요?","acceptedAnswer":{"@type":"Answer","text":"회차당 24석으로, 가장 좋은 좌석 구역에 간식·음료, 배우와 만남, 사진 무제한, 기념품이 들어 있습니다."}},{"@type":"Question","name":"알카자쇼 가는 방법은?","acceptedAnswer":{"@type":"Answer","text":"파타야 세컨드로드에 있고, 시티투어버스 ‘터미널21 · 그란데 센터 포인트’ 정류장에서 직선으로 약 770m라 걸어서 10분 안팎입니다."}},{"@type":"Question","name":"시티투어버스 결합 상품에 알카자쇼가 들어 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 파타야 시티투어버스 명소 결합 상품에 들어 있는 쇼는 티파니 쇼입니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

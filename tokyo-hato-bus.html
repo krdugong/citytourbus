@@ -92,7 +92,23 @@
 .kw-lb-box img.z{flex:none;max-width:none;max-height:none;cursor:zoom-out;border-radius:0}
 .kw-lb-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .kw-lb-cap{margin:10px 0 0;color:#e5e5ea;font-size:13px;text-align:center}
-.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}</style>
+.kw-lb-hint{margin:4px 0 0;color:#9a9aa0;font-size:12px}
+/* photos (data/photos.json): gallery under the summary, thumbnails on cards */
+.kw-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}
+.kw-gallery-3,.kw-gallery-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kw-gallery .kw-photo:first-child{grid-column:1/-1}
+.kw-gallery-2 .kw-photo:first-child,.kw-gallery-4 .kw-photo:first-child{grid-column:auto}
+.kw-gallery-1{grid-template-columns:minmax(0,1fr)}
+.kw-photo{margin:0;min-width:0}
+.kw-photo .kw-zoom{border-radius:14px}
+.kw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--paper)}
+.kw-gallery .kw-photo:first-child img{aspect-ratio:16/9}
+.kw-gallery-2 .kw-photo:first-child img,.kw-gallery-4 .kw-photo:first-child img{aspect-ratio:3/2}
+.kw-photo figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.kw-gallery .kw-photo:not(:first-child) .kw-zoom-tag{display:none}
+.kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
+.kw-kid{overflow:hidden}
+@media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.citytourbus.kr/tokyo-hato-bus#article","headline":"도쿄 하토버스 오픈버스·야경 나이트투어 코스·가격·예약 방법 총정리 (2026년 11월)","description":"도쿄 하토버스(はとバス) 2층 오픈버스 TOKYO 파노라마 드라이브(약 1시간, 2,200엔부터)와 도쿄타워·스카이트리 야경 나이트투어 코스·가격, 예약하는 법과 결제, 도쿄역 탑승 장소, 당일 예약, 겨울 계절 코스를 정리했습니다.","inLanguage":"ko-KR","datePublished":"2026-11-05","dateModified":"2026-11-05","mainEntityOfPage":"https://www.citytourbus.kr/tokyo-hato-bus","image":["https://www.citytourbus.kr/img/tokyo-hato-bus/tokyo-hato-bus-og.jpg","https://www.citytourbus.kr/img/tokyo-hato-bus/tokyo-hato-bus-main.jpg"],"author":{"@type":"Organization","name":"CITYTOURBUS","url":"https://www.citytourbus.kr/"},"publisher":{"@type":"Organization","name":"CITYTOURBUS","logo":{"@type":"ImageObject","url":"https://www.citytourbus.kr/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.citytourbus.kr/"},{"@type":"ListItem","position":2,"name":"도쿄 시티투어버스","item":"https://www.citytourbus.kr/tokyo-city-tour-bus"},{"@type":"ListItem","position":3,"name":"도쿄 하토버스","item":"https://www.citytourbus.kr/tokyo-hato-bus"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"하토버스는 중간에 내릴 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"낮 오픈버스 코스는 내리지 않고 약 1시간 도는 투어입니다. 야경 코스는 도쿄타워나 스카이트리 전망대 한 곳에 들릅니다. 자유롭게 타고 내리려면 스카이홉버스를 타세요."}},{"@type":"Question","name":"하토버스 한국어 안내가 있나요?","acceptedAnswer":{"@type":"Answer","text":"낮 60분 오픈버스 코스는 한국어 GPS 오디오 가이드를 지원합니다. 이어폰을 챙기세요. 라이브 가이드는 일본어입니다."}},{"@type":"Question","name":"비가 오면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"비가 오면 지붕을 닫고 운행할 수 있고, 악천후로 투어가 취소되면 전액 환불됩니다."}},{"@type":"Question","name":"하토버스 야경투어는 몇 시에 출발하나요?","acceptedAnswer":{"@type":"Answer","text":"도쿄 프리미엄 나이트 드라이브는 18:30, 디스커버 나이트 드라이브는 18:00에 도쿄역에서 출발합니다."}},{"@type":"Question","name":"하토버스와 스카이버스는 다른 회사인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 스카이버스(SKY BUS TOKYO)는 마루노우치 미쓰비시빌딩에서 출발하는 다른 회사의 무정차 2층 오픈버스입니다."}}]}]}</script>
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="주요 메뉴"><a href="/">전체 도시</a><a href="/compare">한눈에 비교</a><a href="/bus-simulator">시뮬레이터</a></nav></div></header>

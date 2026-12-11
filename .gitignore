@@ -7,3 +7,4 @@ scripts/route-maps/.cache/
 /_headers
 cloudflare/generated.json
 .wrangler/
+backup/

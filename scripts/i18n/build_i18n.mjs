@@ -11,6 +11,8 @@ import path from 'node:path';
 import { TAG, ICONS, PRECONNECT, fontLinks } from '../head-bits.mjs';
 import { alternates, langLinks } from './links.mjs';
 import { withSid } from '../cj-sid.mjs';
+import { zoomLink, ZOOM_JS } from '../zoom.mjs';
+import { labelTables } from '../table-labels.mjs';
 
 const ROOT = process.cwd();
 const SITE = 'https://www.citytourbus.kr';
@@ -44,7 +46,7 @@ const LANGS = {
     more: (p) => `More tours and tickets in ${p.city}`, moreText: (p) => `Besides the city tour bus, you can compare day trips, guided tours and attraction tickets in ${p.city} on GetYourGuide.`,
     moreBtn: 'Browse more tours →', moreNote: 'GetYourGuide affiliate link, no extra cost to you.', related: 'Other city guides', relatedNo: 'MORE GUIDES',
     asideBook: (p) => `${p.keyword}`, asideRoute: 'See route and stops →', book: 'Book →',
-    map: (k) => `${k} route map`, mapCap: 'stop-order reference', approx: (n) => `approximate position: ${n}`,
+    map: (k) => `${k} route map`, zoom: 'Enlarge', mapCap: 'stop-order reference', approx: (n) => `approximate position: ${n}`,
     footer: 'Independent guides to city tour buses. Some booking links earn us a commission at no extra cost to you.', langName: 'English', korean: '한국어',
     // attraction (spot) pages
     checked: (p) => `${p.flag} ${p.city} · Checked ${MONTHS[Number(p.verified.slice(5, 7)) - 1]} ${p.verified.slice(0, 4)}`,
@@ -71,7 +73,7 @@ const LANGS = {
     more: (p) => `${p.city}のツアー・チケットをもっと見る`, moreText: (p) => `シティツアーバス以外にも、${p.city}発の日帰りツアーやガイドツアー、観光施設のチケットをGetYourGuideで比べられます。`,
     moreBtn: 'ほかのツアーを見る →', moreNote: 'GetYourGuideのアフィリエイトリンクです。追加料金はかかりません。', related: 'ほかの都市のガイド', relatedNo: 'MORE GUIDES',
     asideBook: (p) => `${p.keyword}`, asideRoute: 'ルート・停留所を見る →', book: '予約する →',
-    map: (k) => `${k} 路線図`, mapCap: '停留所順の参考図', approx: (n) => `${n}の位置はおおよその推定`,
+    map: (k) => `${k} 路線図`, zoom: '拡大して見る', mapCap: '停留所順の参考図', approx: (n) => `${n}の位置はおおよその推定`,
     footer: 'シティツアーバスを比較する独立ガイドです。一部の予約リンクから手数料を受け取ることがありますが、追加料金はかかりません。', langName: '日本語', korean: '한국어',
     // attraction (spot) pages
     checked: (p) => `${p.flag} ${p.city} · ${p.verified.slice(0, 4)}年${Number(p.verified.slice(5, 7))}月 公式情報確認`,
@@ -151,7 +153,7 @@ function routeMap(lang, p) {
   }
   return out;
 }
-const mapFigure = (L, src, alt, note = '') => `<figure class="kw-figure kw-map"><img src="${src}" alt="${esc(alt)}" width="1080" height="1080" loading="lazy" decoding="async"><figcaption>${esc(alt)} · ${esc(L.mapCap)}${note ? ` · ${esc(note)}` : ''} · © OpenStreetMap contributors</figcaption></figure>`;
+const mapFigure = (L, src, alt, note = '') => `<figure class="kw-figure kw-map">${zoomLink(src, L.zoom, `<img src="${src}" alt="${esc(alt)}" width="1080" height="1080" loading="lazy" decoding="async">`)}<figcaption>${esc(alt)} · ${esc(L.mapCap)}${note ? ` · ${esc(note)}` : ''} · © OpenStreetMap contributors</figcaption></figure>`;
 function render(lang, p, all) {
   const L = LANGS[lang];
   const url = `${SITE}/${lang}/${p.slug}`;
@@ -225,6 +227,7 @@ ${sections.join('\n')}
 </div></main><footer><div class="wrap"><a href="/${lang}">CITYTOURBUS</a><p>${L.footer}</p><a href="/" hreflang="ko" lang="ko">한국어</a></div></footer>
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets[0].price)}</small></div><a class="button kw-cta" href="${esc(bookHref('sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${L.book}</a></div>
 <script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();</script>
+${ZOOM_JS}
 </body></html>
 `;
 }
@@ -312,6 +315,7 @@ ${sections.join('\n')}
 </div></main><footer><div class="wrap"><a href="/${lang}">CITYTOURBUS</a><p>${L.footer}</p><a href="/${p.slug}" hreflang="ko" lang="ko">한국어</a></div></footer>
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets && p.tickets.length ? p.tickets[0].price : p.asideNote)}</small></div><a class="button kw-cta" href="${esc(p.booking.url)}" target="_blank" rel="${rel}">${L.book}</a></div>
 <script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();</script>
+${ZOOM_JS}
 </body></html>
 `;
 }
@@ -369,7 +373,7 @@ for (const lang of Object.keys(LANGS)) {
   const pages = slugs.map(s => (koPage(s).spotCard ? mergeSpot : merge)(lang, s));
   fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
   for (const p of pages) {
-    fs.writeFileSync(path.join(ROOT, lang, `${p.slug}.html`), (p.kind === 'spot' ? renderSpot : render)(lang, p, pages));
+    fs.writeFileSync(path.join(ROOT, lang, `${p.slug}.html`), labelTables((p.kind === 'spot' ? renderSpot : render)(lang, p, pages)));
     const im = p.images.main;
     specs.push({ out: `img/${lang}/${p.slug}-main.jpg`, w: 1080, h: 1080, ...im });
     specs.push({ out: `img/${lang}/${p.slug}-og.jpg`, w: 1200, h: 630, ...im, title: im.title.replace('\n', ' ') });

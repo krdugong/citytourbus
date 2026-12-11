@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { TAG, ICONS, PRECONNECT, fontLinks } from '../head-bits.mjs';
+import { labelTables } from '../table-labels.mjs';
 
 const ROOT = process.cwd();
 const SITE = 'https://www.citytourbus.kr';
@@ -291,7 +292,7 @@ out['guide/index.html'] = page({
 
 for (const [f, html] of Object.entries(out)) {
   fs.mkdirSync(path.dirname(f), { recursive: true });
-  fs.writeFileSync(f, html);
+  fs.writeFileSync(f, labelTables(html));
   console.log('built', f);
 }
 

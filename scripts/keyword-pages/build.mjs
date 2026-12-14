@@ -45,12 +45,16 @@ const gygPhoto = (u) => PHOTOS.gyg[gygTid(u)];
 const thumb = (ph) => ph ? `<img class="kw-thumb" src="${ph.src}" alt="" width="${ph.w}" height="${ph.h}" loading="lazy" decoding="async">` : '';
 // the photo that stands for a page: its own operator photo, else its booking product or top pick on GetYourGuide
 const pagePhoto = (o) => (PHOTOS.pages[o.slug] || [])[0] || gygPhoto(o.booking && o.booking.url) || (o.gygPicks || []).map(x => gygPhoto(x.u)).find(Boolean);
+// Fever (impact.com) products per page: data/keyword-pages/_fever.json. Links go through the site's impact account.
+const FEVER = fs.existsSync(path.join(DATA_DIR, '_fever.json')) ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, '_fever.json'), 'utf8')) : { pages: {} };
+const TODAY = new Date().toISOString().slice(0, 10);
+const feverLink = (id, sid) => `https://fever.pxf.io/c/2066394/1356939/16345?u=${encodeURIComponent(`https://feverup.com/m/${id}`)}&subId1=${`ctb-${sid}`.replace(/[^A-Za-z0-9_-]/g, '-').slice(0, 64)}`;
 // Promo banners for pages this site wants to push (internal pages, the booking link lives on the promoted page).
 // Shown under the photos (or the summary) and in the side booking card of every page that matches.
 const PROMOS = [
   { slug: 'yongin-sauna-gohon', match: (p) => p.flag === '🇰🇷', tag: '서울 근교 추천',
-    title: '숲속 프라이빗 사우나, 용인 사우나 고온', text: '예약한 일행만 2시간 30분 쓰는 핀란드식 사우나입니다. 평일 테라스를 4명이 쓰면 1인 57,000원.',
-    cta: '가격·1인당 비용 보기', short: '용인 숲속 프라이빗 사우나 · 4명이면 1인 57,000원' },
+    title: '경기 프라이빗 사우나, 용인 사우나 고온 예약·가격', text: '숲속에서 일행끼리만 쓰는 핀란드식 장작·전기 사우나와 노천 냉수탕. 평일 테라스를 4명이 쓰면 1인 57,000원입니다.',
+    cta: '고온 사우나 가격·예약 보기', short: '숲속 핀란드 사우나 · 4명이면 1인 57,000원' },
 ];
 const promosFor = (p) => PROMOS.filter(x => x.slug !== p.slug && x.match(p));
 const cityKeyOf = (p) => p.cityKey || p.slug.replace(/-(big-bus|city-tour-bus)$/, '');
@@ -218,7 +222,7 @@ function render(p, all) {
       return { ...ph, cap: name, credit: 'GetYourGuide' };
     })].filter(x => x && !seenPh.has(x.src) && seenPh.add(x.src)).slice(0, 5);
   if (gal.length) sec('photos', 'PHOTOS', `${(p.spotCard || p.rideCard || {}).title || k} 사진으로 미리 보기`, '사진',
-    `<p>운영사와 예약 사이트에 올라온 사진입니다. 출처는 사진마다 적었고, 누르면 크게 볼 수 있습니다.</p><div class="kw-gallery kw-gallery-${Math.min(gal.length, 5)}">` +
+    `<div class="kw-gallery kw-gallery-${Math.min(gal.length, 5)}">` +
     gal.map(x => `<figure class="kw-photo">${zoomLink(x.src, '크게 보기', `<img src="${x.src}" alt="${esc(x.cap)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async">`)}<figcaption>${esc(x.cap)} · 사진: ${esc(x.credit)}</figcaption></figure>`).join('') + `</div>`);
   for (const x of promosFor(p)) {
     const ph = (PHOTOS.pages[x.slug] || [])[0];
@@ -305,6 +309,14 @@ function render(p, all) {
     tgItems.map(x => `<a class="kw-kid" href="${esc(x.href)}"${x.ext ? ' target="_blank" rel="sponsored nofollow noopener"' : ''}>${thumb(x.ph)}<small class="kw-tag">${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.why)}</span><span class="kw-meta">${esc(x.meta)}</span><em>${x.ext ? 'GetYourGuide에서 가격 보기 →' : '가격·예약 자세히 →'}</em></a>`).join('') +
     `</div><p class="small">후기 수·평점은 ${esc(TOGETHER.checked)} GetYourGuide 기준이며 GetYourGuide 링크는 제휴 링크입니다.</p>`);
 
+  // Fever (impact.com) shows and activities picked for this page; items past their last date drop out at build time.
+  const fv = FEVER.pages[p.slug];
+  const fvItems = fv ? fv.items.filter(x => !x.until || x.until >= TODAY) : [];
+  if (fvItems.length) sec('fever', 'FEVER', fv.title, 'Fever 공연·체험',
+    `<p>${esc(fv.intro)}</p><div class="kw-kids">` +
+    fvItems.map(x => `<a class="kw-kid" href="${esc(feverLink(x.id, `${p.slug}-fever-${x.id}`))}" target="_blank" rel="sponsored nofollow noopener">${fs.existsSync(path.join(ROOT, `img/fever/${x.id}.webp`)) ? `<img class="kw-thumb" src="/img/fever/${x.id}.webp" alt="${esc(x.name)}" width="640" height="640" loading="lazy" decoding="async">` : ''}<small class="kw-tag">${esc(x.where)}</small><b>${esc(x.name)}</b><span>${esc(x.why)}</span><span class="kw-meta">${esc(x.price)}${x.until ? ` · ${Number(x.until.slice(5, 7))}월 ${Number(x.until.slice(8))}일까지` : ''}</span><em>지금 날짜 확인하기 →</em></a>`).join('') +
+    `</div><p class="small">가격은 ${esc(FEVER.checked.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1년 $2월 $3일'))} Fever 판매 화면의 최저가이며 날짜·좌석에 따라 달라집니다. Fever 링크는 제휴 링크라 예약하면 사이트가 수수료를 받을 수 있고, 내는 금액은 같습니다.</p>`);
+
   // Sight pages of this city (Sagrada Familia, Alcázar...) right above the GetYourGuide tours button.
   if (spots.length) sec('spots', 'SIGHTS', `${k}로 가는 ${p.city} 인기 명소`, '인기 명소',
     `<p>버스 정류장에서 가까운 ${esc(p.city)} 명소의 입장권·예약 방법과 내릴 정류장을 따로 정리했습니다.</p><div class="kw-kids">` +
@@ -321,7 +333,6 @@ function render(p, all) {
     `<ol class="kw-steps">${howToRide.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`);
 
   if (p.topics && p.topics.length) sec('topics', 'TOPICS', h2.topics || `${k} 궁금한 점별 정리`, '궁금한 점',
-    `<p class="small">네이버에서 많이 찾는 질문 순서대로, 이 페이지의 공식 정보 기준으로 짧게 답했습니다.</p>` +
     p.topics.map(t => `<div class="kw-topic"><h3>${esc(t.h3)}</h3><p>${t.a} <a href="${t.anchor.startsWith('/') ? esc(t.anchor) : `#${esc(t.anchor)}`}">${esc(t.label)} →</a></p></div>`).join(''));
 
   sec('faq', 'FAQ', h2.faq, 'FAQ', p.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join(''));
@@ -367,6 +378,7 @@ function render(p, all) {
         ...(parent ? [{ '@type': 'ListItem', position: 2, name: parent.keyword, item: `${SITE}/${parent.slug}` }] : []),
         { '@type': 'ListItem', position: parent ? 3 : 2, name: k, item: url }
       ] },
+      ...(p.place ? [{ '@id': `${url}#place`, ...p.place, image: p.place.image || `${SITE}/img/${p.slug}/${p.slug}-main.jpg`, url }] : []),
       { '@type': 'FAQPage', mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
     ]
   };

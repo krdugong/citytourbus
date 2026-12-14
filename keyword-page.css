@@ -92,4 +92,18 @@
 .kw-kid .kw-thumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 6px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0;background:var(--paper)}
 .kw-kid{overflow:hidden}
 @media(max-width:600px){.kw-gallery{gap:8px}.kw-kid .kw-thumb{aspect-ratio:2/1}}
+/* promo banner (PROMOS in scripts/keyword-pages/build.mjs) */
+.kw-promo{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center;padding:18px;text-decoration:none;color:inherit;border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
+.kw-promo img{width:100%;height:100%;min-height:130px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.kw-promo div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.kw-promo .kw-tag{align-self:flex-start;font-size:11px;font-weight:800;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,#fff);padding:3px 8px;border-radius:999px}
+.kw-promo b{font-size:19px;letter-spacing:-.4px;line-height:1.4}
+.kw-promo span{font-size:14px;line-height:1.7;color:var(--sub)}
+.kw-promo em{font-style:normal;font-size:14px;font-weight:800;color:var(--accent)}
+.kw-promo:hover b{text-decoration:underline}
+.kw-aside-promo{display:flex;flex-direction:column;gap:3px;margin-top:16px;padding:14px;border-radius:12px;background:var(--paper);text-decoration:none;color:inherit}
+.kw-aside-promo small{font-size:11px;font-weight:800;color:var(--accent)}
+.kw-aside-promo b{font-size:14px;line-height:1.45}
+.kw-aside-promo span{font-size:12px;color:var(--sub);line-height:1.6}
+@media(max-width:600px){.kw-promo{grid-template-columns:1fr;gap:12px;padding:0 0 18px;overflow:hidden}.main-content>.kw-promo.card{padding:0 0 20px}.kw-promo img{aspect-ratio:2/1;min-height:0;border-radius:0}.kw-promo div{padding:0 16px}}
 

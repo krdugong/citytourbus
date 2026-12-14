@@ -10,8 +10,12 @@ export const CJ_RE = /^https?:\/\/www\.(jdoqocy|dpbolvw|anrdoezrs|kqzyfj|tkqlhce
 export const isCj = (u) => CJ_RE.test(String(u || ''));
 export const sidFor = (page, pos) => `ctb-${page}-${pos}`.replace(/[^A-Za-z0-9_-]/g, '-').slice(0, 64);
 
+// Fever (impact.com) links get the same label as subId1, so the impact report shows the page and button too.
+export const FEVER_RE = /^https?:\/\/fever\.pxf\.io\/c\//;
+
 export function withSid(url, page, pos) {
   const u = String(url || '');
+  if (FEVER_RE.test(u)) return /[?&]subId1=/.test(u) ? u : `${u}${u.includes('?') ? '&' : '?'}subId1=${sidFor(page, pos)}`;
   if (!isCj(u)) return u;
   const sid = sidFor(page, pos);
   if (/[?&]sid=/.test(u)) return u.replace(/([?&]sid=)[^&]*/, `$1${sid}`);

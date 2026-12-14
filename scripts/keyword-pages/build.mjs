@@ -45,6 +45,14 @@ const gygPhoto = (u) => PHOTOS.gyg[gygTid(u)];
 const thumb = (ph) => ph ? `<img class="kw-thumb" src="${ph.src}" alt="" width="${ph.w}" height="${ph.h}" loading="lazy" decoding="async">` : '';
 // the photo that stands for a page: its own operator photo, else its booking product or top pick on GetYourGuide
 const pagePhoto = (o) => (PHOTOS.pages[o.slug] || [])[0] || gygPhoto(o.booking && o.booking.url) || (o.gygPicks || []).map(x => gygPhoto(x.u)).find(Boolean);
+// Promo banners for pages this site wants to push (internal pages, the booking link lives on the promoted page).
+// Shown under the photos (or the summary) and in the side booking card of every page that matches.
+const PROMOS = [
+  { slug: 'yongin-sauna-gohon', match: (p) => p.flag === '🇰🇷', tag: '서울 근교 추천',
+    title: '숲속 프라이빗 사우나, 용인 사우나 고온', text: '예약한 일행만 2시간 30분 쓰는 핀란드식 사우나입니다. 평일 테라스를 4명이 쓰면 1인 57,000원.',
+    cta: '가격·1인당 비용 보기', short: '용인 숲속 프라이빗 사우나 · 4명이면 1인 57,000원' },
+];
+const promosFor = (p) => PROMOS.filter(x => x.slug !== p.slug && x.match(p));
 const cityKeyOf = (p) => p.cityKey || p.slug.replace(/-(big-bus|city-tour-bus)$/, '');
 const gygUrl = (p) => {
   const loc = GYG.cities[cityKeyOf(p)];
@@ -210,8 +218,12 @@ function render(p, all) {
       return { ...ph, cap: name, credit: 'GetYourGuide' };
     })].filter(x => x && !seenPh.has(x.src) && seenPh.add(x.src)).slice(0, 5);
   if (gal.length) sec('photos', 'PHOTOS', `${(p.spotCard || p.rideCard || {}).title || k} 사진으로 미리 보기`, '사진',
-    `<p>운영사와 GetYourGuide 상품 사진입니다. 출처는 사진마다 적었고, 누르면 크게 볼 수 있습니다.</p><div class="kw-gallery kw-gallery-${Math.min(gal.length, 5)}">` +
+    `<p>운영사와 예약 사이트에 올라온 사진입니다. 출처는 사진마다 적었고, 누르면 크게 볼 수 있습니다.</p><div class="kw-gallery kw-gallery-${Math.min(gal.length, 5)}">` +
     gal.map(x => `<figure class="kw-photo">${zoomLink(x.src, '크게 보기', `<img src="${x.src}" alt="${esc(x.cap)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async">`)}<figcaption>${esc(x.cap)} · 사진: ${esc(x.credit)}</figcaption></figure>`).join('') + `</div>`);
+  for (const x of promosFor(p)) {
+    const ph = (PHOTOS.pages[x.slug] || [])[0];
+    sections.push(`<a class="kw-promo card" href="/${x.slug}">${ph ? `<img src="${ph.src}" alt="" width="${ph.w}" height="${ph.h}" loading="lazy" decoding="async">` : ''}<div><small class="kw-tag">${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.text)}</span><em>${esc(x.cta)} →</em></div></a>`);
+  }
   // Ride pages point readers back to the city's bus page: the bus is the site's main product.
   if ((p.rideCard || p.spotCard) && parent) sec('bus', 'CITY TOUR BUS', p.spotCard ? `${parent.keyword}로 ${p.spotCard.title} 가기` : `${p.keyword}와 함께 ${parent.keyword} 타기`, p.spotCard ? '버스로 가기' : '시티투어버스',
     `<p>${esc(p.busTip || `${p.keyword} 앞뒤로 ${parent.keyword}를 타면 ${p.city}의 다른 명소까지 하루에 이어서 돌 수 있습니다.`)}</p><div class="kw-kids"><a class="kw-kid" href="/${parent.slug}">${thumb(pagePhoto(parent))}<b>${esc(parent.keyword)}</b><span>${esc(parent.asideNote)}</span><em>노선·가격·예약 보기 →</em></a></div>`);
@@ -385,7 +397,7 @@ ${PRECONNECT}${fontLinks()}
 <nav class="kw-toc" aria-label="목차">${toc.join('')}</nav>
 <div class="grid"><article class="main-content">
 ${sections.join('\n')}
-</article><aside><div class="aside-card"><strong>${esc(k)} 예약</strong><p>${esc(p.asideNote)}</p><a class="aside-link kw-aside-book" href="${esc(bookHref(p, 'aside'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(bookLabel(p))} →</a>${gygUrl(p) ? `<a class="aside-link" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}${p.routeCheck ? `<a class="aside-link" href="${esc(p.routeCheck.url)}">정류장 지도 보기 →</a>` : p.routes.length ? `<a class="aside-link" href="#route">노선·정류장 보기 →</a>` : ''}${SIM[p.slug] ? `<a class="aside-link" href="${SIM[p.slug].url}">하루 코스 시뮬레이터 →</a>` : ''}${asideSpots}${asideRides}</div></aside></div>
+</article><aside><div class="aside-card"><strong>${esc(k)} 예약</strong><p>${esc(p.asideNote)}</p><a class="aside-link kw-aside-book" href="${esc(bookHref(p, 'aside'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${esc(bookLabel(p))} →</a>${gygUrl(p) ? `<a class="aside-link" href="${esc(gygUrl(p))}" target="_blank" rel="sponsored nofollow noopener">GetYourGuide에서 ${esc(p.city)} 투어 보기 →</a>` : ''}${p.routeCheck ? `<a class="aside-link" href="${esc(p.routeCheck.url)}">정류장 지도 보기 →</a>` : p.routes.length ? `<a class="aside-link" href="#route">노선·정류장 보기 →</a>` : ''}${SIM[p.slug] ? `<a class="aside-link" href="${SIM[p.slug].url}">하루 코스 시뮬레이터 →</a>` : ''}${asideSpots}${asideRides}${promosFor(p).map(x => `<a class=\"kw-aside-promo\" href=\"/${x.slug}\"><small>${esc(x.tag)}</small><b>${esc(x.title)}</b><span>${esc(x.short)}</span></a>`).join('')}</div></aside></div>
 </div></main><footer><div class="wrap"><a href="/">CITYTOURBUS.KR</a><p>전 세계 시티투어버스를 비교합니다. ${p.affiliate === false ? '예약 버튼은 운영사 공식 사이트로 연결되며, GetYourGuide 링크는 제휴 링크라 예약 시 수수료를 받을 수 있습니다.' : '이 페이지의 예약 링크는 제휴 링크라 예약 시 수수료를 받을 수 있으며, 이용자가 내는 금액은 같습니다.'}</p><p>문의·제휴 <a href="mailto:contact@citytourbus.kr">contact@citytourbus.kr</a></p><a href="/terms">이용약관</a> · <a href="/privacy">개인정보처리방침</a></div></footer>
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets.length ? p.tickets[0].price : `GetYourGuide 인기 상품 ${(p.gygPicks || []).length}개`)}</small></div><a class="button kw-cta" href="${esc(bookHref(p, 'sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${BRAND[p.operator] ? esc(BRAND[p.operator]) + ' 예약' : '예약하기'} →</a></div>
 <script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.kw-pick,.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();
@@ -443,7 +455,8 @@ const specs = [];
 let sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 for (const p of pages) {
   fs.writeFileSync(path.join(ROOT, `${p.slug}.html`), labelTables(render(p, pages)));
-  specs.push(...cardSpec(p));
+  // images.main.photo = the hero and og images are real photos saved by hand (no drawn card for this page)
+  if (!(p.images.main || {}).photo) specs.push(...cardSpec(p));
   const loc = `${SITE}/${p.slug}`;
   const entry = `  <url><loc>${loc}</loc><lastmod>${p.updated}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>`;
   const re = new RegExp(`  <url><loc>${loc.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}</loc>.*?</url>`);

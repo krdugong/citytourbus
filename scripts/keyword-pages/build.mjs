@@ -10,7 +10,7 @@
 //   booking{url,label}, official, routeCheck?{url,label}, cityGuide?{url,label},
 //   summary[[k,v]], routes[{color,name,area?,en,duration,interval,hours,stops?[],tip}],
 //   night?{time,start,duration,price,text}, tickets[{name,validity,price,includes[],for}], priceNote, payCurrency?,
-//   onsite?{text,compare[[k,v]]}, extra?[{id,label,h2,image?,paras?[],table?[[k,v]]}],
+//   onsite?{text,compare[[k,v]]}, extra?[{id,label,h2,image?,paras?[],table?[[k,v]],more?{before,label,url,after}}],
 //   howToBook?[], howToRide?[] (Big Bus defaults used when operator is "bigbus"),
 //   h2?{route,night,price,booking,onsite,ride,topics,faq}, topics?[{h3,a,anchor,label}] (scripts/keyword-pages/topics.py), faq[{q,a}], images{key:{alt,eyebrow,title,sub,bg}},
 //   asideNote, operator?, affiliate? (false = booking button goes to the operator's own site)
@@ -281,7 +281,9 @@ function render(p, all) {
 
   for (const x of p.extra || []) {
     sec(x.id, x.label, x.h2, x.toc || null,
-      (x.paras || []).map(t => `<p>${esc(t)}</p>`).join('') + (x.table ? kvTable(x.table) : ''));
+      (x.paras || []).map(t => `<p>${esc(t)}</p>`).join('') + (x.table ? kvTable(x.table) : '') +
+      // Optional in-text link to a deeper read elsewhere (not an affiliate link): {before, label, url, after}
+      (x.more ? `<p class="kw-more">${esc(x.more.before || '')}<a href="${esc(x.more.url)}" target="_blank" rel="noopener">${esc(x.more.label)}</a>${esc(x.more.after || '')}</p>` : ''));
   }
 
   sec('booking', 'BOOKING', h2.booking, '예약 방법',

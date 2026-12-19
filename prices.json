@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:49:05Z",
+  "generatedAt": "2026-12-19T09:18:36Z",
   "note": "Prices are collected only from operators' official pages. Affiliate URLs are never called by the price collector. Operator refreshes are merged so a failed or separate run never erases the other operator's data.",
   "cities": {
     "paris": {
@@ -24,8 +24,8 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:06Z",
-        "lastSuccessAt": "2026-12-18T19:49:06Z",
+        "checkedAt": "2026-12-19T09:18:38Z",
+        "lastSuccessAt": "2026-12-19T09:18:38Z",
         "sourceUrl": "https://city-sightseeing.com/en/95/london",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=LON-W-citycompare&url=https://city-sightseeing.com/en/95/london",
         "currency": "£",
@@ -63,13 +63,13 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:06Z",
-        "lastSuccessAt": "2026-12-18T19:49:06Z",
+        "checkedAt": "2026-12-19T09:18:38Z",
+        "lastSuccessAt": "2026-12-19T09:18:38Z",
         "sourceUrl": "https://city-sightseeing.com/en/3/berlin",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=BER-W-citycompare&url=https://city-sightseeing.com/en/3/berlin",
         "currency": "£",
-        "salePrice": 18.06,
-        "regularPrice": 22.58,
+        "salePrice": 18.07,
+        "regularPrice": 22.59,
         "onsiteDiscountPercent": 20,
         "label": "Bus (Classic Tour)",
         "promoCode": "CJTRAVEL10",
@@ -92,12 +92,12 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:10Z",
-        "lastSuccessAt": "2026-12-18T19:49:10Z",
+        "checkedAt": "2026-12-19T09:18:43Z",
+        "lastSuccessAt": "2026-12-19T09:18:43Z",
         "sourceUrl": "https://city-sightseeing.com/en/114/madrid",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=MAD-W-citycompare&url=https://city-sightseeing.com/en/114/madrid",
         "currency": "£",
-        "salePrice": 27.6,
+        "salePrice": 27.61,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -121,13 +121,13 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:10Z",
-        "lastSuccessAt": "2026-12-18T19:49:10Z",
+        "checkedAt": "2026-12-19T09:18:43Z",
+        "lastSuccessAt": "2026-12-19T09:18:43Z",
         "sourceUrl": "https://city-sightseeing.com/en/112/dubai",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=DXB-W-citycompare&url=https://city-sightseeing.com/en/112/dubai",
         "currency": "£",
-        "salePrice": 37.55,
-        "regularPrice": 46.94,
+        "salePrice": 37.62,
+        "regularPrice": 47.03,
         "onsiteDiscountPercent": 20,
         "label": "Bus",
         "promoCode": "CJTRAVEL10",
@@ -150,7 +150,7 @@
       },
       "cs": {
         "status": "error",
-        "checkedAt": "2026-12-18T19:49:11Z",
+        "checkedAt": "2026-12-19T09:18:43Z",
         "lastSuccessAt": null,
         "sourceUrl": "https://city-sightseeing.com/en/34/new-york",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=NYC-W-citycompare&url=https://city-sightseeing.com/en/34/new-york",
@@ -223,12 +223,12 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:46Z",
-        "lastSuccessAt": "2026-12-18T19:49:46Z",
+        "checkedAt": "2026-12-19T09:19:19Z",
+        "lastSuccessAt": "2026-12-19T09:19:19Z",
         "sourceUrl": "https://city-sightseeing.com/en/37/san-francisco",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=SFO-CS-W-citycompare&url=https://city-sightseeing.com/en/37/san-francisco",
         "currency": "£",
-        "salePrice": 43.03,
+        "salePrice": 43.11,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -257,13 +257,13 @@
       },
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:32Z",
-        "lastSuccessAt": "2026-12-18T19:49:32Z",
+        "checkedAt": "2026-12-19T09:19:05Z",
+        "lastSuccessAt": "2026-12-19T09:19:05Z",
         "sourceUrl": "https://city-sightseeing.com/en/48/budapest",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=BUD-CS-W-citycompare&url=https://city-sightseeing.com/en/48/budapest",
         "currency": "£",
-        "salePrice": 41.92,
-        "regularPrice": 46.58,
+        "salePrice": 41.94,
+        "regularPrice": 46.6,
         "onsiteDiscountPercent": 10,
         "label": "24-hour hop-on hop-off bus tour",
         "promoCode": "CJTRAVEL10",
@@ -278,13 +278,13 @@
     "barcelona": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:06Z",
-        "lastSuccessAt": "2026-12-18T19:49:06Z",
+        "checkedAt": "2026-12-19T09:18:38Z",
+        "lastSuccessAt": "2026-12-19T09:18:38Z",
         "sourceUrl": "https://city-sightseeing.com/en/17/barcelona",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=BCN-W-citycompare&url=https://city-sightseeing.com/en/17/barcelona",
         "currency": "£",
-        "salePrice": 24.84,
-        "regularPrice": 27.6,
+        "salePrice": 24.85,
+        "regularPrice": 27.61,
         "onsiteDiscountPercent": 10,
         "label": "Bus",
         "promoCode": "CJTRAVEL10",
@@ -294,19 +294,19 @@
           "verifiedAt": "2026-10-12",
           "evidence": "Checkout verification: CJTravel10 applied an extra 10% to subtotal EUR 29.70, discount EUR 2.97, total EUR 26.73."
         },
-        "codeAppliedPriceEstimate": 22.36,
+        "codeAppliedPriceEstimate": 22.37,
         "effectiveDiscountPercent": 19.0
       }
     },
     "copenhagen": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:15Z",
-        "lastSuccessAt": "2026-12-18T19:49:15Z",
+        "checkedAt": "2026-12-19T09:18:47Z",
+        "lastSuccessAt": "2026-12-19T09:18:47Z",
         "sourceUrl": "https://city-sightseeing.com/en/16/copenhagen",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=CPH-W-citycompare&url=https://city-sightseeing.com/en/16/copenhagen",
         "currency": "£",
-        "salePrice": 31.21,
+        "salePrice": 31.2,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -322,12 +322,12 @@
     "prague": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:15Z",
-        "lastSuccessAt": "2026-12-18T19:49:15Z",
+        "checkedAt": "2026-12-19T09:18:48Z",
+        "lastSuccessAt": "2026-12-19T09:18:48Z",
         "sourceUrl": "https://city-sightseeing.com/en/102/prague",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=PRG-W-citycompare&url=https://city-sightseeing.com/en/102/prague",
         "currency": "£",
-        "salePrice": 25.09,
+        "salePrice": 25.1,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -343,12 +343,12 @@
     "helsinki": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:15Z",
-        "lastSuccessAt": "2026-12-18T19:49:15Z",
+        "checkedAt": "2026-12-19T09:18:48Z",
+        "lastSuccessAt": "2026-12-19T09:18:48Z",
         "sourceUrl": "https://city-sightseeing.com/en/40/helsinki",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=HEL-W-citycompare&url=https://city-sightseeing.com/en/40/helsinki",
         "currency": "£",
-        "salePrice": 30.11,
+        "salePrice": 30.12,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -364,12 +364,12 @@
     "reykjavik": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:19Z",
-        "lastSuccessAt": "2026-12-18T19:49:19Z",
+        "checkedAt": "2026-12-19T09:18:50Z",
+        "lastSuccessAt": "2026-12-19T09:18:50Z",
         "sourceUrl": "https://city-sightseeing.com/en/49/reykjavik",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=REK-W-citycompare&url=https://city-sightseeing.com/en/49/reykjavik",
         "currency": "£",
-        "salePrice": 39.31,
+        "salePrice": 39.32,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -385,13 +385,13 @@
     "dublin": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:19Z",
-        "lastSuccessAt": "2026-12-18T19:49:19Z",
+        "checkedAt": "2026-12-19T09:18:52Z",
+        "lastSuccessAt": "2026-12-19T09:18:52Z",
         "sourceUrl": "https://city-sightseeing.com/en/50/dublin",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=DUB-W-citycompare&url=https://city-sightseeing.com/en/50/dublin",
         "currency": "£",
-        "salePrice": 25.59,
-        "regularPrice": 28.43,
+        "salePrice": 25.6,
+        "regularPrice": 28.44,
         "onsiteDiscountPercent": 10,
         "label": "Bus",
         "promoCode": "CJTRAVEL10",
@@ -406,13 +406,13 @@
     "oslo": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:19Z",
-        "lastSuccessAt": "2026-12-18T19:49:19Z",
+        "checkedAt": "2026-12-19T09:18:52Z",
+        "lastSuccessAt": "2026-12-19T09:18:52Z",
         "sourceUrl": "https://city-sightseeing.com/en/69/oslo",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=OSL-W-citycompare&url=https://city-sightseeing.com/en/69/oslo",
         "currency": "£",
-        "salePrice": 27.38,
-        "regularPrice": 39.11,
+        "salePrice": 27.36,
+        "regularPrice": 39.09,
         "onsiteDiscountPercent": 30,
         "label": "Bus",
         "promoCode": "CJTRAVEL10",
@@ -427,12 +427,12 @@
     "amsterdam": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:23Z",
-        "lastSuccessAt": "2026-12-18T19:49:23Z",
+        "checkedAt": "2026-12-19T09:18:54Z",
+        "lastSuccessAt": "2026-12-19T09:18:54Z",
         "sourceUrl": "https://city-sightseeing.com/en/45/amsterdam",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=AMS-W-citycompare&url=https://city-sightseeing.com/en/45/amsterdam",
         "currency": "£",
-        "salePrice": 23.0,
+        "salePrice": 23.01,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -448,12 +448,12 @@
     "warsaw": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:23Z",
-        "lastSuccessAt": "2026-12-18T19:49:23Z",
+        "checkedAt": "2026-12-19T09:18:56Z",
+        "lastSuccessAt": "2026-12-19T09:18:56Z",
         "sourceUrl": "https://city-sightseeing.com/en/74/warsaw",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=WAW-W-citycompare&url=https://city-sightseeing.com/en/74/warsaw",
         "currency": "£",
-        "salePrice": 30.11,
+        "salePrice": 30.12,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "24hr/48hr/72hr hop-on hop-off bus tour",
@@ -469,8 +469,8 @@
     "porto": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:23Z",
-        "lastSuccessAt": "2026-12-18T19:49:23Z",
+        "checkedAt": "2026-12-19T09:18:56Z",
+        "lastSuccessAt": "2026-12-19T09:18:56Z",
         "sourceUrl": "https://city-sightseeing.com/en/79/porto",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=OPO-W-citycompare&url=https://city-sightseeing.com/en/79/porto",
         "currency": "£",
@@ -490,12 +490,12 @@
     "lisbon": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:27Z",
-        "lastSuccessAt": "2026-12-18T19:49:27Z",
+        "checkedAt": "2026-12-19T09:18:59Z",
+        "lastSuccessAt": "2026-12-19T09:18:59Z",
         "sourceUrl": "https://city-sightseeing.com/en/80/lisbon",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=LIS-W-citycompare&url=https://city-sightseeing.com/en/80/lisbon",
         "currency": "£",
-        "salePrice": 27.6,
+        "salePrice": 27.61,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "24-hour hop-on hop-off bus tour to enjoy amazing views",
@@ -511,12 +511,12 @@
     "stockholm": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:27Z",
-        "lastSuccessAt": "2026-12-18T19:49:27Z",
+        "checkedAt": "2026-12-19T09:19:00Z",
+        "lastSuccessAt": "2026-12-19T09:19:00Z",
         "sourceUrl": "https://city-sightseeing.com/en/109/stockholm",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=STO-W-citycompare&url=https://city-sightseeing.com/en/109/stockholm",
         "currency": "£",
-        "salePrice": 28.23,
+        "salePrice": 28.26,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -532,8 +532,8 @@
     "seville": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:27Z",
-        "lastSuccessAt": "2026-12-18T19:49:27Z",
+        "checkedAt": "2026-12-19T09:19:00Z",
+        "lastSuccessAt": "2026-12-19T09:19:00Z",
         "sourceUrl": "https://city-sightseeing.com/en/1/seville",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=SVQ-W-citycompare&url=https://city-sightseeing.com/en/1/seville",
         "currency": "£",
@@ -553,12 +553,12 @@
     "malaga": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:31Z",
-        "lastSuccessAt": "2026-12-18T19:49:31Z",
+        "checkedAt": "2026-12-19T09:19:03Z",
+        "lastSuccessAt": "2026-12-19T09:19:03Z",
         "sourceUrl": "https://city-sightseeing.com/en/24/malaga",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=AGP-W-citycompare&url=https://city-sightseeing.com/en/24/malaga",
         "currency": "£",
-        "salePrice": 25.08,
+        "salePrice": 25.09,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "24-hour hop-on hop-off bus tour to enjoy amazing views",
@@ -574,8 +574,8 @@
     "athens": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:31Z",
-        "lastSuccessAt": "2026-12-18T19:49:31Z",
+        "checkedAt": "2026-12-19T09:19:04Z",
+        "lastSuccessAt": "2026-12-19T09:19:04Z",
         "sourceUrl": "https://city-sightseeing.com/en/43/athens",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=ATH-W-citycompare&url=https://city-sightseeing.com/en/43/athens",
         "currency": "£",
@@ -595,8 +595,8 @@
     "edinburgh": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:35Z",
-        "lastSuccessAt": "2026-12-18T19:49:35Z",
+        "checkedAt": "2026-12-19T09:19:07Z",
+        "lastSuccessAt": "2026-12-19T09:19:07Z",
         "sourceUrl": "https://city-sightseeing.com/en/91/edinburgh",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=EDI-W-citycompare&url=https://city-sightseeing.com/en/91/edinburgh",
         "currency": "£",
@@ -616,7 +616,7 @@
     "tallinn": {
       "cs": {
         "status": "stale",
-        "checkedAt": "2026-12-18T19:49:35Z",
+        "checkedAt": "2026-12-19T09:19:08Z",
         "lastSuccessAt": "2026-12-09T01:21:33Z",
         "sourceUrl": "https://city-sightseeing.com/en/39/tallinn",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=TLL-W-citycompare&url=https://city-sightseeing.com/en/39/tallinn",
@@ -638,12 +638,12 @@
     "galway": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:36Z",
-        "lastSuccessAt": "2026-12-18T19:49:36Z",
+        "checkedAt": "2026-12-19T09:19:09Z",
+        "lastSuccessAt": "2026-12-19T09:19:09Z",
         "sourceUrl": "https://city-sightseeing.com/en/127/galway",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=GWY-W-citycompare&url=https://city-sightseeing.com/en/127/galway",
         "currency": "£",
-        "salePrice": 17.56,
+        "salePrice": 17.57,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -659,8 +659,8 @@
     "split": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:38Z",
-        "lastSuccessAt": "2026-12-18T19:49:38Z",
+        "checkedAt": "2026-12-19T09:19:11Z",
+        "lastSuccessAt": "2026-12-19T09:19:11Z",
         "sourceUrl": "https://city-sightseeing.com/en/171/split",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=SPU-W-citycompare&url=https://city-sightseeing.com/en/171/split",
         "currency": "£",
@@ -680,7 +680,7 @@
     "abu-dhabi": {
       "cs": {
         "status": "error",
-        "checkedAt": "2026-12-18T19:49:39Z",
+        "checkedAt": "2026-12-19T09:19:12Z",
         "lastSuccessAt": null,
         "sourceUrl": "https://city-sightseeing.com/en/170/abu-dhabi",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=AUH-W-citycompare&url=https://city-sightseeing.com/en/170/abu-dhabi",
@@ -690,12 +690,12 @@
     "sharjah": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:40Z",
-        "lastSuccessAt": "2026-12-18T19:49:40Z",
+        "checkedAt": "2026-12-19T09:19:14Z",
+        "lastSuccessAt": "2026-12-19T09:19:14Z",
         "sourceUrl": "https://city-sightseeing.com/en/113/sharjah",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=SHJ-W-citycompare&url=https://city-sightseeing.com/en/113/sharjah",
         "currency": "£",
-        "salePrice": 21.3,
+        "salePrice": 21.34,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -711,7 +711,7 @@
     "cape-town": {
       "cs": {
         "status": "error",
-        "checkedAt": "2026-12-18T19:49:42Z",
+        "checkedAt": "2026-12-19T09:19:15Z",
         "lastSuccessAt": null,
         "sourceUrl": "https://city-sightseeing.com/en/107/cape-town",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=CPT-W-citycompare&url=https://city-sightseeing.com/en/107/cape-town",
@@ -721,7 +721,7 @@
     "johannesburg": {
       "cs": {
         "status": "error",
-        "checkedAt": "2026-12-18T19:49:43Z",
+        "checkedAt": "2026-12-19T09:19:15Z",
         "lastSuccessAt": null,
         "sourceUrl": "https://city-sightseeing.com/en/108/johannesburg",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=JNB-W-citycompare&url=https://city-sightseeing.com/en/108/johannesburg",
@@ -731,8 +731,8 @@
     "bangkok": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:44Z",
-        "lastSuccessAt": "2026-12-18T19:49:44Z",
+        "checkedAt": "2026-12-19T09:19:17Z",
+        "lastSuccessAt": "2026-12-19T09:19:17Z",
         "sourceUrl": "https://city-sightseeing.com/en/163/bangkok",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=BKK-W-citycompare&url=https://city-sightseeing.com/en/163/bangkok",
         "currency": "£",
@@ -752,12 +752,12 @@
     "hanoi": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:45Z",
-        "lastSuccessAt": "2026-12-18T19:49:45Z",
+        "checkedAt": "2026-12-19T09:19:19Z",
+        "lastSuccessAt": "2026-12-19T09:19:19Z",
         "sourceUrl": "https://city-sightseeing.com/en/155/hanoi",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=HAN-W-citycompare&url=https://city-sightseeing.com/en/155/hanoi",
         "currency": "£",
-        "salePrice": 14.87,
+        "salePrice": 14.89,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -773,12 +773,12 @@
     "toronto": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:48Z",
-        "lastSuccessAt": "2026-12-18T19:49:48Z",
+        "checkedAt": "2026-12-19T09:19:21Z",
+        "lastSuccessAt": "2026-12-19T09:19:21Z",
         "sourceUrl": "https://city-sightseeing.com/en/13/toronto",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=YYZ-W-citycompare&url=https://city-sightseeing.com/en/13/toronto",
         "currency": "£",
-        "salePrice": 37.44,
+        "salePrice": 37.47,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -794,13 +794,13 @@
     "philadelphia": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:49Z",
-        "lastSuccessAt": "2026-12-18T19:49:49Z",
+        "checkedAt": "2026-12-19T09:19:22Z",
+        "lastSuccessAt": "2026-12-19T09:19:22Z",
         "sourceUrl": "https://city-sightseeing.com/en/35/philadelphia",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=PHL-W-citycompare&url=https://city-sightseeing.com/en/35/philadelphia",
         "currency": "£",
-        "salePrice": 38.45,
-        "regularPrice": 42.25,
+        "salePrice": 38.51,
+        "regularPrice": 42.32,
         "onsiteDiscountPercent": 9,
         "label": "Bus",
         "promoCode": "CJTRAVEL10",
@@ -815,12 +815,12 @@
     "new-orleans": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:50Z",
-        "lastSuccessAt": "2026-12-18T19:49:50Z",
+        "checkedAt": "2026-12-19T09:19:23Z",
+        "lastSuccessAt": "2026-12-19T09:19:23Z",
         "sourceUrl": "https://city-sightseeing.com/en/33/new-orleans",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=MSY-W-citycompare&url=https://city-sightseeing.com/en/33/new-orleans",
         "currency": "£",
-        "salePrice": 39.9,
+        "salePrice": 39.97,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -836,12 +836,12 @@
     "los-angeles": {
       "cs": {
         "status": "ok",
-        "checkedAt": "2026-12-18T19:49:52Z",
-        "lastSuccessAt": "2026-12-18T19:49:52Z",
+        "checkedAt": "2026-12-19T09:19:25Z",
+        "lastSuccessAt": "2026-12-19T09:19:25Z",
         "sourceUrl": "https://city-sightseeing.com/en/30/hollywood-los-angeles",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=LAX-W-citycompare&url=https://city-sightseeing.com/en/30/hollywood-los-angeles",
         "currency": "£",
-        "salePrice": 44.6,
+        "salePrice": 44.68,
         "regularPrice": null,
         "onsiteDiscountPercent": null,
         "label": "Bus",
@@ -857,7 +857,7 @@
     "seattle": {
       "cs": {
         "status": "stale",
-        "checkedAt": "2026-12-18T19:49:53Z",
+        "checkedAt": "2026-12-19T09:19:26Z",
         "lastSuccessAt": "2026-12-17T09:57:46Z",
         "sourceUrl": "https://city-sightseeing.com/en/142/seattle",
         "affiliateUrl": "https://www.jdoqocy.com/click-8754229-15734727?sid=SEA-W-citycompare&url=https://city-sightseeing.com/en/142/seattle",

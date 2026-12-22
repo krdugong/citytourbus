@@ -164,13 +164,13 @@ out['disclosure/index.html'] = page({
 // ---------- /guide/city-tour-bus-prices ----------
 const priceRows = (list) => list.sort((a, b) => a.city.localeCompare(b.city, 'ko')).map(p => {
   const t = p.tickets[0];
-  return [`${p.flag} ${link(p.slug, p.city)}`, esc(opName[p.operator] || (p.booking.label || '').replace(/ ?(공식 )?(예약|구매).*$/, '') || '지역 운영사'),
+  return [`${p.flag} ${link(p.slug, p.city)}`, esc(opName[p.operator] || (p.booking.label || '').replace(/ ?(공식 )?(예약|구매).*$/, '') || '지역 운영사') + `<small class="kw-fare-meta">${[p.routes.length && `노선 ${p.routes.length}개`, p.night && '야경 있음', `${p.verified} 확인`].filter(Boolean).join(' · ')}</small>`,
     t ? `${esc(t.name)}<br><b>${esc(t.price)}</b>` : '—', `${p.routes.length || '—'}`, p.night ? '있음' : '—', esc(p.verified)];
 });
 const priceSections = REGIONS.map(([key, name, flags]) => {
   const list = buses.filter(p => regionOf(p) === key);
   return list.length ? { id: `r-${key}`, label: name.toUpperCase ? 'REGION' : '', toc: name, h2: `${name} 시티투어버스 가격 (${list.length}개 도시)`,
-    html: table(['도시', '운영사', '기본 티켓 · 성인 가격', '노선', '야경', '확인일'], priceRows(list)) } : null;
+    html: `<div class="kw-fares">${table(['도시', '운영사', '기본 티켓 · 성인 가격', '노선', '야경', '확인일'], priceRows(list))}</div>` } : null;
 }).filter(Boolean);
 const PRICE_FAQ = [
   ['시티투어버스 가격은 원화로 얼마인가요?', '이 표는 운영사가 파는 통화 그대로 적었습니다. 결제일 환율과 카드 수수료에 따라 원화 청구액이 달라지니, 결제 화면에서 현지 통화로 결제하고 카드 명세서로 확인하세요.'],
@@ -184,6 +184,7 @@ out['guide/city-tour-bus-prices/index.html'] = page({
   h1: '전 세계 시티투어버스 가격표', h1Sub: `${buses.length}개 도시 · 지역별 한 표`,
   lead: `${countries}개 나라 ${buses.length}개 도시 시티투어버스의 기본 티켓 성인 가격을 한 표로 모았습니다. City Sightseeing ${opCount('city-sightseeing')}개 도시, Big Bus ${opCount('bigbus')}개 도시가 가장 많고, ${multiRoute}개 도시는 노선이 2개 이상, ${withNight}개 도시는 야경 투어가 따로 있습니다. 가격은 운영사 공식 사이트에서 확인한 원래 통화 그대로입니다.`,
   sections: [
+    ...priceSections,
     { id: 'how', label: 'HOW TO READ', toc: '보는 법', h2: '이 표를 보는 법', html:
       ul([
         '<b>기본 티켓</b>은 각 도시 페이지 가격 표의 첫 번째 티켓입니다. 대개 가장 짧은(24시간 또는 1일) 승하차권이고, 더 긴 권종과 명소 결합권은 도시 페이지에 있습니다.',
@@ -191,7 +192,6 @@ out['guide/city-tour-bus-prices/index.html'] = page({
         '<b>야경</b>이 "있음"인 도시는 승하차 없이 한 바퀴 도는 나이트 투어를 따로 팝니다. 낮 티켓에 포함되는지는 도시마다 다릅니다.',
         '<b>확인일</b>이 오래된 도시는 가격이 바뀌었을 수 있으니 예약 화면에서 다시 확인하세요.'
       ]) },
-    ...priceSections,
     { id: 'faq', label: 'FAQ', toc: 'FAQ', h2: '시티투어버스 가격 자주 묻는 질문', html: faqHtml(PRICE_FAQ) }
   ],
   ld: [article('/guide/city-tour-bus-prices', `전 세계 시티투어버스 가격 비교표 ${buses.length}개 도시`, '도시별 기본 티켓 성인 가격, 운영사, 노선 수, 야경 투어 여부', '2026-12-03'), faqLd(PRICE_FAQ)]

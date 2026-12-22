@@ -330,7 +330,7 @@
   $$('.speed button').forEach(b=>b.onclick=()=>{speed=+b.dataset.speed;$$('.speed button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
   $('#follow').onclick=()=>{follow=true;camBear=null;$('#follow').hidden=true};
   const shareUrl=extra=>location.origin+location.pathname+'#'+encodeState()+(extra||'');
-  const showLink=url=>{$('#now').innerHTML=`<label style="display:flex;gap:6px;align-items:center">링크 복사 <input readonly value="${esc(url)}" style="flex:1;min-width:0;font-size:11px;padding:4px 6px;border:1px solid var(--line);border-radius:6px" onfocus="this.select()"></label>`;$('#now input')?.select()};
+  const showLink=url=>{$('#now').innerHTML=`<label style="display:flex;gap:6px;align-items:center">링크 복사 <input readonly value="${esc(url)}" style="flex:1;min-width:0;font-size:12px;padding:4px 6px;border:1px solid var(--line);border-radius:6px" onfocus="this.select()"></label>`;$('#now input')?.select()};
   const copyText=url=>(navigator.clipboard?.writeText(url)||Promise.reject()).then(()=>{$('#shareBtn').textContent='복사됨 ✓';setTimeout(()=>$('#shareBtn').textContent='🔗 공유',1800)}).catch(()=>showLink(url));
   $('#shareBtn').onclick=async()=>{if(!plan)return;const url=shareUrl(`&play=1&v=${view}`);const data={title:`${C.ko} ${C.brand} 하루 코스 3D 시뮬레이션`,text:`${chosen.map(c=>c.ko).join(' → ')} 코스, 3D 지도에서 버스가 달리는 걸 보세요`,url};if(navigator.share&&navigator.canShare?.(data)){try{await navigator.share(data);return}catch(e){if(e?.name==='AbortError')return}}copyText(url)};
 

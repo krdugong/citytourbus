@@ -90,6 +90,14 @@ for (const key of Object.keys(out)) {
 }
 
 // --- pages ---
+// Same first render as renderQuick() in bus-simulator.js (QUICK_N = 9), so nothing below moves when the script runs.
+const QUICK_N = 9;
+const quickHtml = d => d.pois.slice(0, QUICK_N).map(p => `<button type="button" class="pick " data-id="${esc(p.id)}">${esc(p.ko)}</button>`).join('') + (d.pois.length > QUICK_N ? `<button type="button" class="pick more" id="quickMore">+${d.pois.length - QUICK_N} 더 보기</button>` : '');
+// Route and stop lists as plain HTML: the map is drawn by script, so without this the page has no stop text to read or index.
+const stopLists = d => `<section class="stops"><h2>${esc(d.ko)} ${esc(d.brand)} 노선별 정류장</h2>${Object.values(d.routes).map(r => {
+  const meta = [/\d:\d\d/.test(r.hours) && r.hours, r.loopMin && `한 바퀴 약 ${r.loopMin >= 60 ? `${Math.floor(r.loopMin / 60)}시간${r.loopMin % 60 ? ` ${r.loopMin % 60}분` : ''}` : `${r.loopMin}분`}`, `정류장 ${r.stops.length}곳`].filter(Boolean).join(' · ');
+  return `<h3><i style="background:${r.color}"></i>${esc(r.ko)}</h3><p class="stops-meta">${esc(meta)}</p><ol>${r.stops.map(s => `<li value="${esc(s.n)}"><b>${esc(s.ko)}</b>${s.addr ? `<span>${esc(s.addr)}</span>` : ''}${s.first && s.last ? `<span>첫차 ${esc(s.first)} · 막차 ${esc(s.last)}</span>` : ''}</li>`).join('')}</ol>`;
+}).join('')}<p class="stops-meta">정류장 정보 확인일 ${esc(d.verified)}. 요금과 예약은 <a href="${d.page.url}">${esc(d.page.title)} 총정리</a>에 있습니다.</p></section>`;
 // cache-buster for the page's js/css/data: changes whenever any of them changes
 const V = crypto.createHash('md5').update(fs.readFileSync('bus-simulator.js')).update(fs.readFileSync('bus-simulator.css')).update(JSON.stringify(out)).update(JSON.stringify(geo)).digest('hex').slice(0, 10);
 for (const [key, d] of Object.entries(out)) {
@@ -133,11 +141,11 @@ ${ICONS}
     <div class="kicker" data-n="1">가고 싶은 곳</div>
     <form class="search" id="placeForm" autocomplete="off"><input id="placeInput" placeholder="예: ${esc(poiExamples)}, 호텔 이름" aria-label="장소 검색"><button type="submit" id="placeBtn">지도에서 찾기</button><div class="suggest" id="suggest"></div></form>
     <div class="status" id="placeStatus"></div><div class="place-results" id="placeResults"></div>
-    <div class="quick" id="quick"></div>
+    <div class="quick" id="quick">${quickHtml(d)}</div>
   </div>
   <div class="panel-block">
     <div class="kicker" data-n="2">내 코스 <span id="count"></span></div>
-    <ol class="chosen" id="chosen"></ol>
+    <ol class="chosen" id="chosen"><li class="none">아직 고른 곳이 없습니다. 위에서 눌러 추가하세요.</li></ol>
     <div class="row"><label>출발 정류장 <select id="startSel"></select></label><label>출발 시각 <input type="time" id="startTime" value="09:30"></label></div>
     <button type="button" class="go" id="go">코스 만들기</button>
     <div class="hint">2곳 이상 고르면 적게 갈아타고 적게 걷는 순서로 정렬합니다.</div>
@@ -153,6 +161,7 @@ ${ICONS}
 </section>
 </div></main>
 <section class="about"><p>관광지·맛집·호텔을 고르면 <strong>어느 노선을 타고 어디서 내릴지</strong>를 순서대로 계산하고, 3D 지도 위에서 버스가 <strong>실제 도로를 따라</strong> 달리며 <strong>하차 정류장과 도보 거리</strong>를 보여줍니다. 버드뷰로 건물 위를 따라가거나 탑뷰로 전체 동선을 보세요. 노선: ${esc(routeList)}.</p><div class="source-note">정류장·노선: 공식 페이지 기준 ${esc(d.verified)} · <a href="${esc(d.source)}" target="_blank" rel="noopener nofollow">공식 노선 확인</a>${d.page.routeCheck ? ` · <a href="${d.page.routeCheck}">정류장만 찾기(루트체커)</a>` : ''}</div></section>
+${stopLists(d)}
 <section class="faq"><h2>${esc(d.ko)} ${esc(d.brand)} 시뮬레이터 자주 묻는 질문</h2>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></details>`).join('')}
 <p class="foot">이 시뮬레이터는 CITYTOURBUS.KR가 공식 정류장 정보를 바탕으로 만든 안내 도구입니다. 운행 시간·요금은 <a href="${d.page.url}">${esc(d.page.title)} 총정리</a>와 공식 사이트에서 다시 확인하세요. 다른 도시: ${Object.entries(out).filter(([k]) => k !== key).map(([k, o]) => `<a href="/${k}-bus-simulator">${esc(o.ko)}</a>`).join(' · ')}</p></section>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
@@ -193,7 +202,7 @@ ${TAG}<meta charset="UTF-8"><meta name="viewport" content="width=device-width,in
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="CITYTOURBUS"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/img/sim-3d-seoul.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 ${PRECONNECT}${fontLinks()}
 <link rel="stylesheet" href="/bus-simulator.css?v=${V}">
-<style>.hub{max-width:1280px;margin:0 auto;padding:0 28px 40px}.hub-hero{position:relative;display:block;border-radius:22px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px;aspect-ratio:40/13;background:#eef0f2}.hub-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}.hub-hero span{position:absolute;left:16px;bottom:16px;background:rgba(29,29,31,.9);color:#fff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:800}@media(max-width:600px){.hub-hero{aspect-ratio:16/9}}.hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.hub-card{text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;display:flex;flex-direction:column;gap:8px;transition:.16s}.hub-card:hover{transform:translateY(-2px);border-color:#bfc0c5;box-shadow:0 12px 30px rgba(0,0,0,.06)}.hub-city{font-size:20px;font-weight:900;letter-spacing:-.6px}.hub-city small{font-size:12px;color:var(--sub);font-weight:700;margin-left:4px}.hub-card p{margin:0;font-size:12px;line-height:1.7;color:var(--sub);word-break:keep-all}.hub-meta{font-size:10px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px;align-items:center}.hub-meta i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:3px}.hub-go{margin-top:auto;font-size:12px;font-weight:800;color:var(--brand)}.how{max-width:1280px;margin:0 auto;padding:0 28px 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.how div{background:var(--paper);border-radius:16px;padding:16px}.how b{display:block;font-size:14px;margin-bottom:5px}.how p{margin:0;font-size:12px;color:var(--sub);line-height:1.7}@media(max-width:900px){.hub-grid,.how{grid-template-columns:1fr 1fr}}@media(max-width:600px){.hub,.how{padding-left:16px;padding-right:16px}.hub-grid,.how{grid-template-columns:1fr}}</style>
+<style>.hub{max-width:1280px;margin:0 auto;padding:0 28px 40px}.hub-hero{position:relative;display:block;border-radius:22px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px;aspect-ratio:40/13;background:#eef0f2}.hub-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}.hub-hero span{position:absolute;left:16px;bottom:16px;background:rgba(29,29,31,.9);color:#fff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:800}@media(max-width:600px){.hub-hero{aspect-ratio:16/9}}.hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.hub-card{text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;display:flex;flex-direction:column;gap:8px;transition:.16s}.hub-card:hover{transform:translateY(-2px);border-color:#bfc0c5;box-shadow:0 12px 30px rgba(0,0,0,.06)}.hub-city{font-size:20px;font-weight:900;letter-spacing:-.6px}.hub-city small{font-size:12px;color:var(--sub);font-weight:700;margin-left:4px}.hub-card p{margin:0;font-size:12px;line-height:1.7;color:var(--sub);word-break:keep-all}.hub-meta{font-size:12px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px;align-items:center}.hub-meta i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:3px}.hub-go{margin-top:auto;font-size:12px;font-weight:800;color:var(--brand)}.how{max-width:1280px;margin:0 auto;padding:0 28px 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.how div{background:var(--paper);border-radius:16px;padding:16px}.how b{display:block;font-size:14px;margin-bottom:5px}.how p{margin:0;font-size:12px;color:var(--sub);line-height:1.7}@media(max-width:900px){.hub-grid,.how{grid-template-columns:1fr 1fr}}@media(max-width:600px){.hub,.how{padding-left:16px;padding-right:16px}.hub-grid,.how{grid-template-columns:1fr}}</style>
 ${ICONS}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head><body>

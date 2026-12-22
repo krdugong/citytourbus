@@ -20,6 +20,6 @@ export function alternates(slug) {
 export function langLinks(slug, current) {
   const out = [];
   if (current !== 'ko') out.push(`<a href="/${slug}" hreflang="ko" lang="ko">한국어</a>`);
-  for (const l of Object.keys(LANG_NAMES)) if (l !== current && has(l, slug)) out.push(`<a href="/${l}/${slug}" hreflang="${l}" lang="${l}">${LANG_NAMES[l]}</a>`);
+  for (const l of Object.keys(LANG_NAMES)) if (l !== current && has(l, slug)) out.push(`<a href="/${l}/${slug}" hreflang="${l}" lang="${l}">${current === 'ko' && l === 'en' ? '<span class="ll-full">English</span><span class="ll-short">EN</span>' : LANG_NAMES[l]}</a>`);
   return out.join('');
 }

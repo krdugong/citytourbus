@@ -18,8 +18,9 @@ export const ADS_TAG = ADSENSE_CLIENT
 export const ADS_RE = /<meta name="google-adsense-account" content="ca-pub-\d+">(?:<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-\d+" crossorigin="anonymous"><\/script>)?/g;
 
 // Fonts: only the three weights the CSS uses, loaded without blocking the first paint (media="print" swap with a
-// <noscript> fallback), plus preconnect to the host the font files come from.
-export const FONT_URL = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap';
+// <noscript> fallback), plus preconnect to the host the font files come from. display=optional: the web font is used
+// only when it is ready at once, so late font swaps never re-wrap lines and push the page down (layout shift).
+export const FONT_URL = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=optional';
 export const PRECONNECT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>';
 export const fontLinks = (href = FONT_URL) => `<link rel="stylesheet" href="${href}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="${href}"></noscript>`;
 

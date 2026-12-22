@@ -26,8 +26,8 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 
 const LANGS = {
   en: {
-    html: 'en', og: 'en_US', inLang: 'en-US', gyg: '', home: 'All cities', homeTitle: 'Korea Hop-On Hop-Off Bus & City Tour Bus Guide 2026: Seoul, Busan, Jeju | CITYTOURBUS',
-    homeDesc: 'Every hop-on hop-off and city tour bus in South Korea in one place: the Seoul Tiger Bus, Busan City Tour Bus, Jeju City Tour Bus and six more cities, with routes, maps, prices, night tours and where to board, plus ticket prices and how to get to Everland, Lotte World, Nami Island and other top sights, checked against the official sites.',
+    html: 'en', og: 'en_US', inLang: 'en-US', gyg: '', home: 'All cities', homeTitle: 'Korea Hop-On Hop-Off Buses 2026: Seoul, Busan, Jeju & More',
+    homeDesc: 'Routes, prices, night tours and boarding points for city tour buses in Seoul, Busan, Jeju and six more Korean cities, checked against the official sites.',
     homeH1: 'Korea hop-on hop-off & city tour buses', homeLead: 'Seoul, Busan, Jeju and six more Korean cities run their own city tour buses. Routes, stops, prices, night tours and where to board, checked against each operator\'s official site.',
     homeCities: 'City tour buses in Korea', homeMore: 'Route, prices and how to ride →',
     homeFaq: [
@@ -41,7 +41,7 @@ const LANGS = {
     price: 'Prices and tickets', booking: 'How to book', ride: 'How to ride', faq: 'FAQ', topics: 'Quick answers', topicsNote: 'Short answers to the questions people search for most, based on the official information on this page.', priceFirst: 'See prices first ↓',
     th: ['Ticket', 'Valid', 'Adult price', 'Includes', 'Best for'], nightLbl: ['Departs', 'From', 'Duration', 'Price'],
     eyebrow: (p) => `${p.flag} ${p.city} · Updated ${MONTHS[Number(p.updated.slice(5, 7)) - 1]} ${p.updated.slice(0, 4)}`,
-    verified: (p) => `Official info checked ${p.verified} · ${p.affiliate === false ? 'The booking button goes to the operator\'s official site; the GetYourGuide link below is an affiliate link.' : 'Booking links are affiliate links at no extra cost to you.'}`,
+    verified: (p) => `Official info checked ${p.verified} · ${p.affiliate === false ? 'The booking button goes to the operator\'s official site; GetYourGuide links are affiliate links.' : 'Booking links are affiliate links at no extra cost to you.'}`,
     routeIntro: (p) => `The ${p.keyword} runs ${p.routes.length > 1 ? `${p.routes.length} routes` : 'one route'}: ${p.routes.map(r => r.name).join(', ')}.`,
     more: (p) => `More tours and tickets in ${p.city}`, moreText: (p) => `Besides the city tour bus, you can compare day trips, guided tours and attraction tickets in ${p.city} on GetYourGuide.`,
     moreBtn: 'Browse more tours →', moreNote: 'GetYourGuide affiliate link, no extra cost to you.', related: 'Other city guides', relatedNo: 'MORE GUIDES',
@@ -57,6 +57,8 @@ const LANGS = {
     dur: (n, u) => `${n} ${{ h: n === '1' ? 'hour' : 'hours', m: 'min', d: n === '1' ? 'day' : 'days' }[u]}`,
     busH: (p, parent) => `${p.images.main.title.replace('\n', ' ')} and the ${parent.keyword}`, busEm: 'Route, prices and how to ride →',
     spotsH: (k) => `Sights you can pair with the ${k}`, spotsEm: 'Tickets and getting there →', spotsToc: 'Sights',
+    pickK: 'Start with this ticket', pickInc: 'Includes', pickMore: (n) => `Compare ${n} other ticket${n > 1 ? 's' : ''} ↓`, pickRoute: 'See route and stops ↓', pickTours: (p) => `Guided ${p.city} day tours on GetYourGuide →`,
+    homePopular: 'Popular sights',
     asidePrice: 'See prices →', homeSpots: 'Attractions and tickets in Korea', relatedSpots: 'More sights in Korea',
     homeSpotsNote: 'Ticket prices, how to book as a foreign visitor and how to get there, checked against the official sites.',
   },
@@ -68,7 +70,7 @@ const LANGS = {
     price: '料金・チケット', booking: '予約方法', ride: '乗り方', faq: 'よくある質問', topics: 'ポイント別まとめ', topicsNote: 'よく検索される質問に、このページの公式情報をもとに短く答えています。', priceFirst: '料金を先に見る ↓',
     th: ['チケット', '有効期間', '大人料金', '含まれるもの', 'おすすめ'], nightLbl: ['出発', '出発場所', '所要時間', '料金'],
     eyebrow: (p) => `${p.flag} ${p.city} · ${p.updated.slice(0, 4)}年${Number(p.updated.slice(5, 7))}月更新`,
-    verified: (p) => `公式情報確認日 ${p.verified} · ${p.affiliate === false ? '予約ボタンは運営会社の公式サイトにつながります。下のGetYourGuideリンクはアフィリエイトリンクです。' : '予約リンクはアフィリエイトリンクで、追加料金はかかりません。'}`,
+    verified: (p) => `公式情報確認日 ${p.verified} · ${p.affiliate === false ? '予約ボタンは運営会社の公式サイトにつながります。GetYourGuideのリンクはアフィリエイトリンクです。' : '予約リンクはアフィリエイトリンクで、追加料金はかかりません。'}`,
     routeIntro: (p) => `${p.keyword}は${p.routes.map(r => r.name).join('、')}の${p.routes.length > 1 ? `${p.routes.length}つのルート` : '1ルート'}で運行しています。`,
     more: (p) => `${p.city}のツアー・チケットをもっと見る`, moreText: (p) => `シティツアーバス以外にも、${p.city}発の日帰りツアーやガイドツアー、観光施設のチケットをGetYourGuideで比べられます。`,
     moreBtn: 'ほかのツアーを見る →', moreNote: 'GetYourGuideのアフィリエイトリンクです。追加料金はかかりません。', related: 'ほかの都市のガイド', relatedNo: 'MORE GUIDES',
@@ -84,6 +86,8 @@ const LANGS = {
     dur: (n, u) => `${n}${{ h: '時間', m: '分', d: '日' }[u]}`,
     busH: (p, parent) => `${p.images.main.title.replace('\n', '')}と${parent.keyword}`, busEm: 'ルート・料金・乗り方を見る →',
     spotsH: (k) => `${k}と組み合わせたい観光スポット`, spotsEm: 'チケット・行き方を見る →', spotsToc: '観光スポット',
+    pickK: 'まずはこのチケット', pickInc: '含まれるもの', pickMore: (n) => `ほかのチケット${n}種類と比べる ↓`, pickRoute: 'ルート・停留所を見る ↓', pickTours: (p) => `GetYourGuideで${p.city}のガイドツアーを見る →`,
+    homePopular: '人気の観光スポット',
     asidePrice: '料金を見る →', homeSpots: '韓国の観光スポット・チケット', relatedSpots: 'ほかの観光スポット',
     homeSpotsNote: '入場料、外国人旅行者の予約方法、行き方を公式情報で確認してまとめています。',
   },
@@ -184,8 +188,17 @@ function render(lang, p, all) {
   const spots = all.filter(o => o.kind === 'spot' && o.parent === p.slug);
   if (spots.length) sec('spots', 'SIGHTS', L.spotsH(k), L.spotsToc, `<div class="kw-kids">${spots.map(o => spotCard(lang, o)).join('')}</div>`);
   const loc = GYG.cities[p.slug.replace(/-(big-bus|city-tour-bus)$/, '')];
-  if (loc) sections.push(`<section class="card kw-more"><p class="section-no">MORE TOURS</p><h2>${esc(L.more(p))}</h2><p>${esc(L.moreText(p))}</p><a class="button kw-cta" href="https://www.getyourguide.com/${L.gyg}${loc}/?${esc(GYG.partner)}" target="_blank" rel="sponsored nofollow noopener">${L.moreBtn}</a><p class="small">${L.moreNote}</p></section>`);
+  if (loc) sections.push(`<section class="card kw-more"><p class="section-no">MORE TOURS</p><h2>${esc(L.more(p))}</h2><p>${esc(L.moreText(p))}</p><a class="button kw-cta" href="https://www.getyourguide.com/${L.gyg}${loc}/?${esc(GYG.partner)}&amp;cmp=citytourbuskr-${lang}-${p.slug}" target="_blank" rel="sponsored nofollow noopener">${L.moreBtn}</a><p class="small">${L.moreNote}</p></section>`);
   const others = all.filter(o => o.slug !== p.slug && o.kind !== 'spot');
+  // Same first-screen card as heroPick() in scripts/keyword-pages/build.mjs: one ticket with its price, then the booking button.
+  // GetYourGuide sells no Korean city tour bus ticket (checked 2026-12-23), so its button is labelled as guided tours.
+  const first = p.tickets[0], [fare, ...rest] = String(first.price).replace(/\s*[((]([^))]*)[))]/g, ' · $1').split(/\s*·\s*/);
+  const inc = (first.includes || []).filter(x => !/not included|は別/.test(x)).slice(0, 3).join(lang === 'ja' ? '、' : ', ');
+  const gygCity = loc && `https://www.getyourguide.com/${L.gyg}${loc}/?${GYG.partner}&cmp=citytourbuskr-${lang}-${p.slug}`;
+  const pick = `<div class="kw-pick"><p class="kw-pick-k">${L.pickK}</p><div class="kw-pick-row"><b>${esc(first.name)}</b><span>${esc(first.validity)}</span></div>`
+    + `<p class="kw-pick-price">${esc(fare)}${rest.length ? `<small>${esc(rest.join(' · '))}</small>` : ''}</p>${inc ? `<p class="kw-pick-why">${L.pickInc}: ${esc(inc)}</p>` : ''}${cta('pick')}`
+    + (gygCity ? `<a class="button kw-alt" href="${esc(gygCity)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.pickTours(p))}</a>` : '')
+    + `<div class="kw-pick-links"><a href="#price">${p.tickets.length > 1 ? L.pickMore(p.tickets.length - 1) : L.price}</a><a href="#route">${L.pickRoute}</a></div></div>`;
   if (others.length) sections.push(`<section class="card related"><p class="section-no">${L.relatedNo}</p><h2>${L.related}</h2><div class="related-links">${others.map(o => `<a href="/${lang}/${o.slug}">${esc(o.keyword)}</a>`).join('')}</div></section>`);
 
   const og = `${SITE}${imgBase(lang, p.slug)}-og.jpg`;
@@ -219,14 +232,14 @@ ${PRECONNECT}${fontLinks()}
 <header class="site-header"><div class="header-inner"><a class="logo" href="/${lang}"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="${L.menu}"><a href="/${lang}">${L.home}</a>${langLinks(p.slug, lang)}</nav></div></header>
 <main><div class="wrap">
 <nav class="breadcrumbs" aria-label="${L.crumbs}"><a href="/${lang}">${L.home}</a><span>›</span><span>${esc(k)}</span></nav>
-<section class="hero kw-hero"><div><p class="eyebrow">${esc(L.eyebrow(p))}</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p><div class="hero-actions">${cta('hero')}${loc ? `<a class="text-link" href="https://www.getyourguide.com/${L.gyg}${loc}/?${esc(GYG.partner)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.more(p))} →</a>` : ''}</div><p class="small kw-verified">${esc(L.verified(p))}</p></div><figure class="kw-figure"><img src="${imgBase(lang, p.slug)}-main.jpg" alt="${esc(p.images.main.alt)}" width="1080" height="1080" loading="eager" fetchpriority="high" decoding="async"><figcaption>${esc(p.images.main.alt)}</figcaption></figure></section>
+<section class="hero kw-hero kw-hero-pick"><div><p class="eyebrow">${esc(L.eyebrow(p))}</p><h1>${esc(k)}<br><span>${esc(p.h1Sub)}</span></h1><p class="lead">${esc(p.lead)}</p>${pick}<p class="small kw-verified">${esc(L.verified(p))}</p></div><figure class="kw-figure"><img src="${imgBase(lang, p.slug)}-main.jpg" alt="${esc(p.images.main.alt)}" width="1080" height="1080" loading="eager" fetchpriority="high" decoding="async"><figcaption>${esc(p.images.main.alt)}</figcaption></figure></section>
 <nav class="kw-toc" aria-label="${L.toc}">${toc.join('')}</nav>
 <div class="grid"><article class="main-content">
 ${sections.join('\n')}
 </article><aside><div class="aside-card"><strong>${esc(L.asideBook(p))}</strong><p>${esc(p.asideNote)}</p>${cta('aside')}<a class="aside-link" href="#route">${L.asideRoute}</a></div></aside></div>
 </div></main><footer><div class="wrap"><a href="/${lang}">CITYTOURBUS</a><p>${L.footer}</p><a href="/" hreflang="ko" lang="ko">한국어</a></div></footer>
 <div class="kw-sticky" id="kw-sticky" hidden><div class="kw-sticky-txt"><b>${esc(k)}</b><small>${esc(p.tickets[0].price)}</small></div><a class="button kw-cta" href="${esc(bookHref('sticky'))}" target="_blank" rel="${p.affiliate === false ? 'nofollow noopener' : 'sponsored nofollow noopener'}">${L.book}</a></div>
-<script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.hero-actions');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();</script>
+<script>(function(){var s=document.getElementById('kw-sticky'),h=document.querySelector('.kw-pick');if(!s||!h||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],show=!r.isIntersecting&&r.boundingClientRect.top<0;s.hidden=!show;document.body.classList.toggle('has-sticky',show)}).observe(h)})();</script>
 ${ZOOM_JS}
 </body></html>
 `;
@@ -322,6 +335,8 @@ ${ZOOM_JS}
 
 // Most-searched cities first, then the rest alphabetically.
 const HOME_FIRST = ['seoul-city-tour-bus', 'busan-city-tour-bus', 'jeju-city-tour-bus'];
+// Attraction pages linked right under the home headline (searched often, but Google had not indexed them by Dec 2026).
+const HOME_POPULAR = ['seoul-dmz-tour', 'seoul-lotte-world', 'seoul-han-river-cruise', 'daegu-eworld', 'gyeongju-world'];
 const homeOrder = (pages) => [...pages].sort((a, b) => ((HOME_FIRST.indexOf(a.slug) + 1) || 99) - ((HOME_FIRST.indexOf(b.slug) + 1) || 99) || a.slug.localeCompare(b.slug));
 
 function renderHome(lang, pages) {
@@ -330,6 +345,7 @@ function renderHome(lang, pages) {
   const other = Object.keys(LANGS).filter(l => l !== lang);
   const buses = pages.filter(p => p.kind !== 'spot');
   const spots = homeOrder(buses).flatMap(b => pages.filter(p => p.kind === 'spot' && p.parent === b.slug));
+  const popular = HOME_POPULAR.map(s => spots.find(o => o.slug === s)).filter(Boolean);
   const list = { '@type': 'ItemList', name: L.homeH1, itemListElement: [...homeOrder(buses), ...spots].map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${lang}/${p.slug}` })) };
   const ld = { '@context': 'https://schema.org', '@graph': [list, ...((L.homeFaq || []).length ? [{ '@type': 'FAQPage', mainEntity: L.homeFaq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])] };
   return `<!doctype html>
@@ -349,7 +365,7 @@ ${PRECONNECT}${fontLinks()}
 </head><body>
 <header class="site-header"><div class="header-inner"><a class="logo" href="/${lang}"><span>CITY</span>TOURBUS<small>.KR</small></a><nav aria-label="${L.menu}"><a href="/" hreflang="ko" lang="ko">한국어</a>${other.map(l => `<a href="/${l}" hreflang="${l}" lang="${l}">${LANGS[l].langName}</a>`).join('')}</nav></div></header>
 <main><div class="wrap">
-<section class="hero kw-hero"><div><h1>${esc(L.homeH1)}</h1><p class="lead">${esc(L.homeLead)}</p></div></section>
+<section class="hero kw-hero"><div><h1>${esc(L.homeH1)}</h1><p class="lead">${esc(L.homeLead)}</p>${popular.length ? `<p class="kw-home-pop"><b>${esc(L.homePopular)}</b>${popular.map(o => `<a href="/${lang}/${o.slug}">${esc(o.keyword)}</a>`).join('')}</p>` : ''}</div></section>
 <section class="card"><h2>${esc(L.homeCities || L.home)}</h2><div class="kw-kids">${homeOrder(buses).map(p => `<a class="kw-kid" href="/${lang}/${p.slug}"><b>${p.flag} ${esc(p.keyword)}</b><span>${esc(p.h1Sub)}</span><span>${esc(p.asideNote)}</span><em>${esc(L.homeMore || '→')}</em></a>`).join('')}</div></section>
 ${spots.length ? `<section class="card"><h2>${esc(L.homeSpots)}</h2><p class="small">${esc(L.homeSpotsNote)}</p><div class="kw-kids">${spots.map(o => spotCard(lang, o)).join('')}</div></section>` : ''}
 ${(L.homeFaq || []).length ? `<section class="card"><h2>${esc(L.faq)}</h2>${L.homeFaq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
